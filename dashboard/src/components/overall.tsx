@@ -9,7 +9,8 @@ type DesignBrief = { judges: string[]; sites: Record<string, { verdicts: Verdict
 const mean = (v: number[]) => (v.length ? v.reduce((a, b) => a + b, 0) / v.length : null);
 
 /** Builder-level results across held-out briefs: every run counts, with the spread shown. */
-export function Overall({ briefs, runs, design, builderKey, label }: {
+export function Overall({ briefs, runs, design, builderKey, label, excludeVendor }: {
+  excludeVendor?: string;
   briefs: { id: string; title: string; heldOut?: boolean }[];
   runs: Run[];
   design: Record<string, DesignBrief>;
@@ -25,7 +26,7 @@ export function Overall({ briefs, runs, design, builderKey, label }: {
       const values = Object.values(d?.sites ?? {}).flatMap((s) => Object.values(s.verdicts.find((v) => v.judge === judge)?.scores ?? {}));
       return values.length ? Math.max(...values) - Math.min(...values) : 0;
     };
-    const counted = (d?.judges ?? []).filter((j) => spread(j) > 0);
+    const counted = (d?.judges ?? []).filter((j) => spread(j) > 0 && !(excludeVendor && j.startsWith(excludeVendor)));
     for (const run of runs.filter((r) => r.brief === brief.id)) {
       const key = builderKey(run.tool);
       const row = rows.get(key) ?? { tech: [], design: [] };

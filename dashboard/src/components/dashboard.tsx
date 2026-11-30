@@ -99,6 +99,7 @@ export function Dashboard() {
   const [panel, setPanel] = useState<Panel | null>(null);
   const [scrolled, setScrolled] = useState(false);
   const [hoverCell, setHoverCell] = useState<string | null>(null);
+  const [judgeSet, setJudgeSet] = useState<"all" | "independent">("all");
   useEffect(() => {
     const on = () => setScrolled(window.scrollY > 24);
     on();
@@ -119,7 +120,7 @@ export function Dashboard() {
     const values = Object.values(design?.sites ?? {}).flatMap((s) => Object.values(s.verdicts.find((v) => v.judge === judge)?.scores ?? {}));
     return values.length ? Math.max(...values) - Math.min(...values) : 0;
   };
-  const counted = judges.filter((j) => spread(j) > 0);
+  const counted = judges.filter((j) => spread(j) > 0 && !(judgeSet === "independent" && j.startsWith("anthropic/")));
   const designScore = (tool: string, key?: string) => avg((design?.sites[tool]?.verdicts ?? []).filter((v) => counted.includes(v.judge)).flatMap((v) => (key ? [v.scores[key]] : Object.values(v.scores))));
   const techScore = (run: Run) => avg(CATEGORIES.map((c) => run.lighthouse.mobile.scores[c.key]));
   const anonToTool = Object.fromEntries(Object.entries(design?.sites ?? {}).map(([tool, s]) => [s.anonId, tool]));
@@ -189,7 +190,11 @@ export function Dashboard() {
       </section>
 
       <main className="mx-auto grid max-w-6xl gap-20 px-4 py-16 sm:px-6">
-        <Overall briefs={Object.values(data.briefs)} runs={data.runs} design={data.design} builderKey={builderKey} label={(key) => BUILDERS[key] ?? { name: key, color: "#8a93b8" }} />
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[var(--wb-line)] bg-white px-5 py-4">
+          <p className="max-w-2xl text-sm text-[var(--wb-muted)]">Radial Pulse generates with a Claude model, so Claude judging it could favour it. Switch to see every design score without the Claude judge.</p>
+          <Segmented label="Design judges" value={judgeSet} onChange={setJudgeSet} options={[{ value: "all", label: "All judges" }, { value: "independent", label: "Without Claude" }]} />
+        </div>
+        <Overall briefs={Object.values(data.briefs)} runs={data.runs} design={data.design} builderKey={builderKey} label={(key) => BUILDERS[key] ?? { name: key, color: "#8a93b8" }} excludeVendor={judgeSet === "independent" ? "anthropic/" : undefined} />
         {design && (
           <section className="grid gap-6">
             <div className="grid gap-2">

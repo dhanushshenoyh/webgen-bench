@@ -5,7 +5,7 @@
   "tool": "radialpulse",
   "generated": "2026-11-27",
   "notes": null,
-  "evaluatedAt": "2026-11-28T02:58:38.925Z",
+  "evaluatedAt": "2026-11-28T03:08:02.119Z",
   "siteHash": "24a51e026f6c6a83",
   "pages": [
     "index.html",
@@ -24,11 +24,11 @@
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 1505.222,
-        "fcpMs": 927.059,
+        "lcpMs": 1504.271,
+        "fcpMs": 906.449,
         "cls": 0,
         "tbtMs": 0,
-        "speedIndexMs": 927.059
+        "speedIndexMs": 906.449
       },
       "failedAudits": []
     },
@@ -44,11 +44,11 @@
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 363.635,
-        "fcpMs": 246.635,
+        "lcpMs": 362.788,
+        "fcpMs": 253.436,
         "cls": 0,
         "tbtMs": 0,
-        "speedIndexMs": 246.635
+        "speedIndexMs": 253.436
       },
       "failedAudits": []
     },
@@ -64,11 +64,11 @@
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 1353.543,
-        "fcpMs": 904.819,
+        "lcpMs": 1354.582,
+        "fcpMs": 904.582,
         "cls": 0,
         "tbtMs": 0,
-        "speedIndexMs": 904.819
+        "speedIndexMs": 904.582
       },
       "failedAudits": []
     },
@@ -84,11 +84,11 @@
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 323.353,
-        "fcpMs": 244.26,
+        "lcpMs": 323.012,
+        "fcpMs": 251.793,
         "cls": 0,
         "tbtMs": 0,
-        "speedIndexMs": 244.26
+        "speedIndexMs": 251.793
       },
       "failedAudits": []
     }
@@ -123,6 +123,7 @@
     "forbiddenFound": []
   },
   "checkedOn": "rendered DOM (text and HTML) after JavaScript runs",
+  "lighthouseUrl": "root",
   "environment": {
     "node": "v22.23.1",
     "platform": "linux"

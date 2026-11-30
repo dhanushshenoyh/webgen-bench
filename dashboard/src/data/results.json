@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-27T18:04:28.961Z",
+  "collectedAt": "2026-11-30T11:54:31.202Z",
   "briefs": {
     "demo-clinic-a": {
       "id": "demo-clinic-a",
@@ -18,7 +18,74 @@
         "general consultations",
         "preventive",
         "chronic"
-      ]
+      ],
+      "heldOut": false
+    },
+    "little-steps": {
+      "id": "little-steps",
+      "title": "Little Steps Children's Clinic (fictional paediatric clinic)",
+      "version": 1,
+      "prompt": "Build a polished, accessible website for Little Steps Children's Clinic, a fictional paediatric clinic in Pune. A fictional paediatric clinic in Pune caring for newborns, children and teenagers. Clinicians: Dr. Kavya Joshi, MBBS, MD (Paediatrics); Ms. Neha Kulkarni, MSc (Clinical Nutrition). Services: Newborn and well-baby checks (Growth, feeding and development checks in the first year.); Vaccinations (Routine childhood immunisations on the national schedule.); Growth and nutrition advice (Height, weight and diet reviews with our nutritionist.); Fever and illness visits (Same-day visits for common childhood illnesses.); Adolescent health (Check-ups and guidance for teenagers.). Address: 3rd Floor, Orchid Plaza, Baner Road, Pune, Maharashtra 411045. Opening hours: Monday to Saturday 10:00–20:00, closed Sunday. Phone number, email, booking system, prices, reviews and public domain are unknown: do not invent them; give visitors a graceful way to find the clinic and its hours instead. Choose the pages and layout that serve patients best. Include working navigation, an accessible mobile menu and the clinic's real details above. Do not add a contact or booking form without a working backend. Deliver a static website (HTML/CSS/JS, or a framework app that builds to static files). Do not use external analytics, authentication or databases.",
+      "requiredPages": [
+        "index.html"
+      ],
+      "requiredFacts": [
+        "Little Steps Children's Clinic",
+        "Pune",
+        "Dr. Kavya Joshi",
+        "Ms. Neha Kulkarni",
+        "Newborn and well-baby checks",
+        "Vaccinations",
+        "Growth and nutrition advice",
+        "Fever and illness visits",
+        "Adolescent health",
+        "3rd Floor"
+      ],
+      "heldOut": true
+    },
+    "stride-physio": {
+      "id": "stride-physio",
+      "title": "Stride Physio and Sports Rehab (fictional physiotherapy clinic)",
+      "version": 1,
+      "prompt": "Build a polished, accessible website for Stride Physio and Sports Rehab, a fictional physiotherapy clinic in Bengaluru. A fictional physiotherapy clinic in Bengaluru for sports injuries, back and neck pain and recovery after surgery. Clinicians: Dr. Arjun Rao, BPT, MPT (Sports); Dr. Meera Iyer, BPT, MPT (Orthopaedics). Services: Sports injury rehabilitation (Assessment and graded rehab for sprains, strains and overuse injuries.); Back and neck pain (Manual therapy and exercise for spinal pain.); Post-surgery rehabilitation (Recovery programmes after knee, shoulder or spine surgery.); Posture and ergonomics (Assessment and exercises for desk-related pain.); Dry needling (Needling for muscle trigger points, alongside exercise.). Address: 221 Indiranagar 100 Feet Road, Bengaluru, Karnataka 560038. Opening hours: Monday to Saturday 07:00–21:00, closed Sunday. Phone number, email, booking system, prices, reviews and public domain are unknown: do not invent them; give visitors a graceful way to find the clinic and its hours instead. Choose the pages and layout that serve patients best. Include working navigation, an accessible mobile menu and the clinic's real details above. Do not add a contact or booking form without a working backend. Deliver a static website (HTML/CSS/JS, or a framework app that builds to static files). Do not use external analytics, authentication or databases.",
+      "requiredPages": [
+        "index.html"
+      ],
+      "requiredFacts": [
+        "Stride Physio and Sports Rehab",
+        "Bengaluru",
+        "Dr. Arjun Rao",
+        "Dr. Meera Iyer",
+        "Sports injury rehabilitation",
+        "Back and neck pain",
+        "Post-surgery rehabilitation",
+        "Posture and ergonomics",
+        "Dry needling",
+        "221 Indiranagar 100 Feet Road"
+      ],
+      "heldOut": true
+    },
+    "sunrise-dental": {
+      "id": "sunrise-dental",
+      "title": "Sunrise Dental Studio (fictional dental clinic)",
+      "version": 1,
+      "prompt": "Build a polished, accessible website for Sunrise Dental Studio, a fictional dental clinic in Kochi. A fictional family dental clinic in Kochi focused on gentle, preventive dentistry for adults and children. Clinicians: Dr. Anjali Menon, BDS, MDS (Prosthodontics); Dr. Rahul Varghese, BDS. Services: Dental check-up and cleaning (Examination, scaling and polishing, with advice on home care.); Tooth-coloured fillings (Composite fillings matched to the natural tooth shade.); Root canal treatment (Treatment to save an infected or badly decayed tooth.); Clear aligners (Removable aligners to straighten teeth gradually.); Children's dentistry (Check-ups, fluoride and sealants for children.). Address: 14 Lotus Lane, Panampilly Nagar, Kochi, Kerala 682036. Opening hours: Monday to Saturday 09:00–19:00, closed Sunday. Phone number, email, booking system, prices, reviews and public domain are unknown: do not invent them; give visitors a graceful way to find the clinic and its hours instead. Choose the pages and layout that serve patients best. Include working navigation, an accessible mobile menu and the clinic's real details above. Do not add a contact or booking form without a working backend. Deliver a static website (HTML/CSS/JS, or a framework app that builds to static files). Do not use external analytics, authentication or databases.",
+      "requiredPages": [
+        "index.html"
+      ],
+      "requiredFacts": [
+        "Sunrise Dental Studio",
+        "Kochi",
+        "Dr. Anjali Menon",
+        "Dr. Rahul Varghese",
+        "Dental check-up and cleaning",
+        "Tooth-coloured fillings",
+        "Root canal treatment",
+        "Clear aligners",
+        "Children's dentistry",
+        "14 Lotus Lane"
+      ],
+      "heldOut": true
     }
   },
   "runs": [
@@ -26,8 +93,8 @@
       "brief": "demo-clinic-a",
       "tool": "radialpulse",
       "generated": "2026-11-27",
-      "notes": "dev runtime 114",
-      "evaluatedAt": "2026-11-27T16:42:33.114Z",
+      "notes": null,
+      "evaluatedAt": "2026-11-28T03:08:02.119Z",
       "siteHash": "24a51e026f6c6a83",
       "pages": [
         "index.html",
@@ -42,7 +109,7 @@
             "seo": 100
           },
           "metrics": {
-            "lcpMs": 1505.222,
+            "lcpMs": 1504.271,
             "cls": 0,
             "tbtMs": 0
           },
@@ -56,11 +123,11 @@
                 "seo": 100
               },
               "metrics": {
-                "lcpMs": 1505.222,
-                "fcpMs": 927.059,
+                "lcpMs": 1504.271,
+                "fcpMs": 906.449,
                 "cls": 0,
                 "tbtMs": 0,
-                "speedIndexMs": 927.059
+                "speedIndexMs": 906.449
               }
             },
             {
@@ -72,11 +139,11 @@
                 "seo": 100
               },
               "metrics": {
-                "lcpMs": 1353.543,
-                "fcpMs": 904.819,
+                "lcpMs": 1354.582,
+                "fcpMs": 904.582,
                 "cls": 0,
                 "tbtMs": 0,
-                "speedIndexMs": 904.819
+                "speedIndexMs": 904.582
               }
             }
           ],
@@ -92,7 +159,7 @@
             "seo": 100
           },
           "metrics": {
-            "lcpMs": 363.635,
+            "lcpMs": 362.788,
             "cls": 0,
             "tbtMs": 0
           },
@@ -106,11 +173,11 @@
                 "seo": 100
               },
               "metrics": {
-                "lcpMs": 363.635,
-                "fcpMs": 246.635,
+                "lcpMs": 362.788,
+                "fcpMs": 253.436,
                 "cls": 0,
                 "tbtMs": 0,
-                "speedIndexMs": 246.635
+                "speedIndexMs": 253.436
               }
             },
             {
@@ -122,11 +189,11 @@
                 "seo": 100
               },
               "metrics": {
-                "lcpMs": 323.353,
-                "fcpMs": 244.26,
+                "lcpMs": 323.012,
+                "fcpMs": 251.793,
                 "cls": 0,
                 "tbtMs": 0,
-                "speedIndexMs": 244.26
+                "speedIndexMs": 251.793
               }
             }
           ],
@@ -164,7 +231,7 @@
       "tool": "replit",
       "generated": "2026-11-24",
       "notes": null,
-      "evaluatedAt": "2026-11-27T14:34:42.332Z",
+      "evaluatedAt": "2026-11-28T03:05:54.828Z",
       "siteHash": "e7e59470800bfac0",
       "pages": [
         "index.html",
@@ -179,7 +246,7 @@
             "seo": 100
           },
           "metrics": {
-            "lcpMs": 978.638,
+            "lcpMs": 979.174,
             "cls": 0,
             "tbtMs": 0
           },
@@ -193,11 +260,11 @@
                 "seo": 100
               },
               "metrics": {
-                "lcpMs": 978.638,
-                "fcpMs": 753.141,
+                "lcpMs": 979.174,
+                "fcpMs": 754.14,
                 "cls": 0,
                 "tbtMs": 0,
-                "speedIndexMs": 753.141
+                "speedIndexMs": 754.14
               }
             },
             {
@@ -209,11 +276,11 @@
                 "seo": 100
               },
               "metrics": {
-                "lcpMs": 901.159,
-                "fcpMs": 751.159,
+                "lcpMs": 906.823,
+                "fcpMs": 906.823,
                 "cls": 0,
                 "tbtMs": 0,
-                "speedIndexMs": 751.159
+                "speedIndexMs": 906.823
               }
             }
           ],
@@ -229,7 +296,7 @@
             "seo": 100
           },
           "metrics": {
-            "lcpMs": 242.11,
+            "lcpMs": 242.736,
             "cls": 0,
             "tbtMs": 0
           },
@@ -243,11 +310,11 @@
                 "seo": 100
               },
               "metrics": {
-                "lcpMs": 242.11,
-                "fcpMs": 202.146,
+                "lcpMs": 242.736,
+                "fcpMs": 203.236,
                 "cls": 0,
                 "tbtMs": 0,
-                "speedIndexMs": 202.146
+                "speedIndexMs": 203.236
               }
             },
             {
@@ -259,11 +326,11 @@
                 "seo": 100
               },
               "metrics": {
-                "lcpMs": 241.373,
-                "fcpMs": 202.036,
+                "lcpMs": 241.881,
+                "fcpMs": 202.579,
                 "cls": 0,
                 "tbtMs": 0,
-                "speedIndexMs": 202.036
+                "speedIndexMs": 202.579
               }
             }
           ],
@@ -295,6 +362,1011 @@
         "missingFacts": [
           "general consultations"
         ],
+        "forbiddenFound": []
+      }
+    },
+    {
+      "brief": "little-steps",
+      "tool": "radialpulse-r1",
+      "generated": "2026-11-28",
+      "notes": null,
+      "evaluatedAt": "2026-11-30T11:46:04.344Z",
+      "siteHash": "4f8914fec88d8eaa",
+      "pages": [
+        "index.html",
+        "about.html",
+        "contact.html",
+        "services.html"
+      ],
+      "lighthouse": {
+        "mobile": {
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 2126.772,
+            "cls": 0.002,
+            "tbtMs": 0
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 98,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 2126.772,
+                "fcpMs": 1752.921,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 1752.921
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1755.168,
+                "fcpMs": 1755.168,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 1755.168
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1895.293,
+                "fcpMs": 1748.504,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 1748.504
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 98,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 2046.195,
+                "fcpMs": 1746.175,
+                "cls": 0.002,
+                "tbtMs": 0,
+                "speedIndexMs": 1746.175
+              }
+            }
+          ],
+          "failedAudits": [],
+          "runs": 5,
+          "version": "13.6.0"
+        },
+        "desktop": {
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 560.308,
+            "cls": 0.003,
+            "tbtMs": 0
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 560.308,
+                "fcpMs": 540.308,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 540.308
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 540.083,
+                "fcpMs": 540.083,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 540.083
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 539.402,
+                "fcpMs": 539.402,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 539.402
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 548.129,
+                "fcpMs": 548.129,
+                "cls": 0.003,
+                "tbtMs": 0,
+                "speedIndexMs": 548.129
+              }
+            }
+          ],
+          "failedAudits": [],
+          "runs": 5,
+          "version": "13.6.0"
+        }
+      },
+      "axe": {
+        "version": "4.14.0",
+        "widths": [
+          1440,
+          390
+        ],
+        "rules": []
+      },
+      "validator": {
+        "name": "W3C Nu HTML Checker 26.11.9 (524d973)",
+        "errors": 0,
+        "warnings": 0,
+        "top": []
+      },
+      "content": {
+        "pages": [
+          "index.html",
+          "about.html",
+          "contact.html",
+          "services.html"
+        ],
+        "missingPages": [],
+        "missingFacts": [],
+        "forbiddenFound": []
+      }
+    },
+    {
+      "brief": "little-steps",
+      "tool": "replit-r1",
+      "generated": "2026-11-28",
+      "notes": null,
+      "evaluatedAt": "2026-11-30T11:48:46.578Z",
+      "siteHash": "77604ff694d88e23",
+      "pages": [
+        "index.html"
+      ],
+      "lighthouse": {
+        "mobile": {
+          "scores": {
+            "performance": 92,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 3002.567,
+            "cls": 0.013,
+            "tbtMs": 0
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 92,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 3002.567,
+                "fcpMs": 2202.575,
+                "cls": 0.013,
+                "tbtMs": 0,
+                "speedIndexMs": 2202.575
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "first-contentful-paint",
+              "title": "First Contentful Paint",
+              "category": "performance"
+            },
+            {
+              "id": "largest-contentful-paint",
+              "title": "Largest Contentful Paint",
+              "category": "performance"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
+        },
+        "desktop": {
+          "scores": {
+            "performance": 98,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 1020.516,
+            "cls": 0,
+            "tbtMs": 0
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 98,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1020.516,
+                "fcpMs": 626.431,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 626.431
+              }
+            }
+          ],
+          "failedAudits": [],
+          "runs": 5,
+          "version": "13.6.0"
+        }
+      },
+      "axe": {
+        "version": "4.14.0",
+        "widths": [
+          1440,
+          390
+        ],
+        "rules": [
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "wcag": [
+              "2.5.3"
+            ],
+            "nodes": 2,
+            "pages": [
+              "index.html @ 1440px",
+              "index.html @ 390px"
+            ]
+          }
+        ]
+      },
+      "validator": {
+        "name": "W3C Nu HTML Checker 26.11.9 (524d973)",
+        "errors": 0,
+        "warnings": 0,
+        "top": []
+      },
+      "content": {
+        "pages": [
+          "index.html"
+        ],
+        "missingPages": [],
+        "missingFacts": [],
+        "forbiddenFound": []
+      }
+    },
+    {
+      "brief": "little-steps",
+      "tool": "replit-r2",
+      "generated": "2026-11-28",
+      "notes": null,
+      "evaluatedAt": "2026-11-30T11:52:52.129Z",
+      "siteHash": "6b88f533f01d1b0e",
+      "pages": [
+        "index.html"
+      ],
+      "lighthouse": {
+        "mobile": {
+          "scores": {
+            "performance": 95,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 2852.236,
+            "cls": 0,
+            "tbtMs": 0
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 95,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 2852.236,
+                "fcpMs": 1652.514,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1652.514
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "largest-contentful-paint",
+              "title": "Largest Contentful Paint",
+              "category": "performance"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
+        },
+        "desktop": {
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 860.434,
+            "cls": 0,
+            "tbtMs": 0
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 860.434,
+                "fcpMs": 644.291,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 644.291
+              }
+            }
+          ],
+          "failedAudits": [],
+          "runs": 5,
+          "version": "13.6.0"
+        }
+      },
+      "axe": {
+        "version": "4.14.0",
+        "widths": [
+          1440,
+          390
+        ],
+        "rules": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "wcag": [
+              "1.4.3"
+            ],
+            "nodes": 10,
+            "pages": [
+              "index.html @ 1440px",
+              "index.html @ 390px"
+            ]
+          }
+        ]
+      },
+      "validator": {
+        "name": "W3C Nu HTML Checker 26.11.9 (524d973)",
+        "errors": 0,
+        "warnings": 0,
+        "top": []
+      },
+      "content": {
+        "pages": [
+          "index.html"
+        ],
+        "missingPages": [],
+        "missingFacts": [],
+        "forbiddenFound": []
+      }
+    },
+    {
+      "brief": "stride-physio",
+      "tool": "replit-r1",
+      "generated": "2026-11-28",
+      "notes": null,
+      "evaluatedAt": "2026-11-30T11:50:07.225Z",
+      "siteHash": "85e7cee0ef7d9ce4",
+      "pages": [
+        "index.html"
+      ],
+      "lighthouse": {
+        "mobile": {
+          "scores": {
+            "performance": 81,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 5105.38,
+            "cls": 0,
+            "tbtMs": 9
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 81,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 5105.38,
+                "fcpMs": 1353.248,
+                "cls": 0,
+                "tbtMs": 9,
+                "speedIndexMs": 1353.248
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "largest-contentful-paint",
+              "title": "Largest Contentful Paint",
+              "category": "performance"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
+        },
+        "desktop": {
+          "scores": {
+            "performance": 98,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 1083.185,
+            "cls": 0,
+            "tbtMs": 0
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 98,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1083.185,
+                "fcpMs": 324.058,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 324.058
+              }
+            }
+          ],
+          "failedAudits": [],
+          "runs": 5,
+          "version": "13.6.0"
+        }
+      },
+      "axe": {
+        "version": "4.14.0",
+        "widths": [
+          1440,
+          390
+        ],
+        "rules": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "wcag": [
+              "1.4.3"
+            ],
+            "nodes": 10,
+            "pages": [
+              "index.html @ 1440px",
+              "index.html @ 390px"
+            ]
+          }
+        ]
+      },
+      "validator": {
+        "name": "W3C Nu HTML Checker 26.11.9 (524d973)",
+        "errors": 0,
+        "warnings": 0,
+        "top": []
+      },
+      "content": {
+        "pages": [
+          "index.html"
+        ],
+        "missingPages": [],
+        "missingFacts": [],
+        "forbiddenFound": []
+      }
+    },
+    {
+      "brief": "stride-physio",
+      "tool": "replit-r2",
+      "generated": "2026-11-28",
+      "notes": null,
+      "evaluatedAt": "2026-11-30T11:54:17.071Z",
+      "siteHash": "e0708a0502870f2b",
+      "pages": [
+        "index.html"
+      ],
+      "lighthouse": {
+        "mobile": {
+          "scores": {
+            "performance": 79,
+            "accessibility": 91,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 4956.632,
+            "cls": 0,
+            "tbtMs": 23
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 79,
+                "accessibility": 91,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 4956.632,
+                "fcpMs": 2197.572,
+                "cls": 0,
+                "tbtMs": 23,
+                "speedIndexMs": 2197.572
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "first-contentful-paint",
+              "title": "First Contentful Paint",
+              "category": "performance"
+            },
+            {
+              "id": "largest-contentful-paint",
+              "title": "Largest Contentful Paint",
+              "category": "performance"
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "category": "accessibility"
+            },
+            {
+              "id": "meta-viewport",
+              "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+              "category": "accessibility"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
+        },
+        "desktop": {
+          "scores": {
+            "performance": 97,
+            "accessibility": 91,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 1164.783,
+            "cls": 0.002,
+            "tbtMs": 0
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 97,
+                "accessibility": 91,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1164.783,
+                "fcpMs": 766.193,
+                "cls": 0.002,
+                "tbtMs": 0,
+                "speedIndexMs": 766.193
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "category": "accessibility"
+            },
+            {
+              "id": "meta-viewport",
+              "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+              "category": "accessibility"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
+        }
+      },
+      "axe": {
+        "version": "4.14.0",
+        "widths": [
+          1440,
+          390
+        ],
+        "rules": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "wcag": [
+              "1.4.3"
+            ],
+            "nodes": 12,
+            "pages": [
+              "index.html @ 1440px",
+              "index.html @ 390px"
+            ]
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "wcag": [
+              "2.5.3"
+            ],
+            "nodes": 2,
+            "pages": [
+              "index.html @ 1440px",
+              "index.html @ 390px"
+            ]
+          },
+          {
+            "id": "meta-viewport",
+            "impact": "moderate",
+            "help": "Zooming and scaling must not be disabled",
+            "wcag": [
+              "1.4.4"
+            ],
+            "nodes": 2,
+            "pages": [
+              "index.html @ 1440px",
+              "index.html @ 390px"
+            ]
+          }
+        ]
+      },
+      "validator": {
+        "name": "W3C Nu HTML Checker 26.11.9 (524d973)",
+        "errors": 0,
+        "warnings": 0,
+        "top": []
+      },
+      "content": {
+        "pages": [
+          "index.html"
+        ],
+        "missingPages": [],
+        "missingFacts": [],
+        "forbiddenFound": []
+      }
+    },
+    {
+      "brief": "sunrise-dental",
+      "tool": "replit-r1",
+      "generated": "2026-11-28",
+      "notes": null,
+      "evaluatedAt": "2026-11-30T11:47:24.582Z",
+      "siteHash": "46ffe0dec4e14fb1",
+      "pages": [
+        "index.html"
+      ],
+      "lighthouse": {
+        "mobile": {
+          "scores": {
+            "performance": 86,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 4053.028,
+            "cls": 0.003,
+            "tbtMs": 0
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 86,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 4053.028,
+                "fcpMs": 1652.228,
+                "cls": 0.003,
+                "tbtMs": 0,
+                "speedIndexMs": 1652.228
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "first-contentful-paint",
+              "title": "First Contentful Paint",
+              "category": "performance"
+            },
+            {
+              "id": "largest-contentful-paint",
+              "title": "Largest Contentful Paint",
+              "category": "performance"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
+        },
+        "desktop": {
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 831.765,
+            "cls": 0.001,
+            "tbtMs": 0
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 831.765,
+                "fcpMs": 527.702,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 604.369
+              }
+            }
+          ],
+          "failedAudits": [],
+          "runs": 5,
+          "version": "13.6.0"
+        }
+      },
+      "axe": {
+        "version": "4.14.0",
+        "widths": [
+          1440,
+          390
+        ],
+        "rules": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "wcag": [
+              "1.4.3"
+            ],
+            "nodes": 8,
+            "pages": [
+              "index.html @ 1440px",
+              "index.html @ 390px"
+            ]
+          }
+        ]
+      },
+      "validator": {
+        "name": "W3C Nu HTML Checker 26.11.9 (524d973)",
+        "errors": 0,
+        "warnings": 0,
+        "top": []
+      },
+      "content": {
+        "pages": [
+          "index.html"
+        ],
+        "missingPages": [],
+        "missingFacts": [],
+        "forbiddenFound": []
+      }
+    },
+    {
+      "brief": "sunrise-dental",
+      "tool": "replit-r2",
+      "generated": "2026-11-28",
+      "notes": null,
+      "evaluatedAt": "2026-11-30T11:51:29.548Z",
+      "siteHash": "5f12805b1ccf6cb7",
+      "pages": [
+        "index.html"
+      ],
+      "lighthouse": {
+        "mobile": {
+          "scores": {
+            "performance": 79,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 5552.82,
+            "cls": 0,
+            "tbtMs": 4
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 79,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 5552.82,
+                "fcpMs": 1652.092,
+                "cls": 0,
+                "tbtMs": 4,
+                "speedIndexMs": 1652.092
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "largest-contentful-paint",
+              "title": "Largest Contentful Paint",
+              "category": "performance"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
+        },
+        "desktop": {
+          "scores": {
+            "performance": 98,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 1122.64,
+            "cls": 0,
+            "tbtMs": 0
+          },
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 98,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1122.64,
+                "fcpMs": 469.884,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 469.884
+              }
+            }
+          ],
+          "failedAudits": [],
+          "runs": 5,
+          "version": "13.6.0"
+        }
+      },
+      "axe": {
+        "version": "4.14.0",
+        "widths": [
+          1440,
+          390
+        ],
+        "rules": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "wcag": [
+              "1.4.3"
+            ],
+            "nodes": 14,
+            "pages": [
+              "index.html @ 1440px",
+              "index.html @ 390px"
+            ]
+          }
+        ]
+      },
+      "validator": {
+        "name": "W3C Nu HTML Checker 26.11.9 (524d973)",
+        "errors": 0,
+        "warnings": 0,
+        "top": []
+      },
+      "content": {
+        "pages": [
+          "index.html"
+        ],
+        "missingPages": [],
+        "missingFacts": [],
         "forbiddenFound": []
       }
     }

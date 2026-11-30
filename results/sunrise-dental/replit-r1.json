@@ -5,7 +5,7 @@
   "tool": "replit-r1",
   "generated": "2026-11-28",
   "notes": null,
-  "evaluatedAt": "2026-11-28T02:58:57.879Z",
+  "evaluatedAt": "2026-11-30T11:47:24.582Z",
   "siteHash": "46ffe0dec4e14fb1",
   "pages": [
     "index.html"
@@ -17,19 +17,24 @@
       "runs": 5,
       "lighthouseVersion": "13.6.0",
       "scores": {
-        "performance": 84,
+        "performance": 86,
         "accessibility": 100,
         "best-practices": 100,
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 4353.309,
-        "fcpMs": 1654.414,
+        "lcpMs": 4053.028,
+        "fcpMs": 1652.228,
         "cls": 0.003,
         "tbtMs": 0,
-        "speedIndexMs": 1654.414
+        "speedIndexMs": 1652.228
       },
       "failedAudits": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "category": "performance"
+        },
         {
           "id": "largest-contentful-paint",
           "title": "Largest Contentful Paint",
@@ -49,11 +54,11 @@
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 963.172,
-        "fcpMs": 507.232,
+        "lcpMs": 831.765,
+        "fcpMs": 527.702,
         "cls": 0.001,
         "tbtMs": 0,
-        "speedIndexMs": 507.232
+        "speedIndexMs": 604.369
       },
       "failedAudits": []
     }
@@ -109,6 +114,7 @@
     "forbiddenFound": []
   },
   "checkedOn": "rendered DOM (text and HTML) after JavaScript runs",
+  "lighthouseUrl": "root",
   "environment": {
     "node": "v22.23.1",
     "platform": "linux"

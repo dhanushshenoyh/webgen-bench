@@ -5,7 +5,7 @@
   "tool": "replit-r1",
   "generated": "2026-11-28",
   "notes": null,
-  "evaluatedAt": "2026-11-28T02:59:08.797Z",
+  "evaluatedAt": "2026-11-30T11:50:07.225Z",
   "siteHash": "85e7cee0ef7d9ce4",
   "pages": [
     "index.html"
@@ -17,23 +17,23 @@
       "runs": 5,
       "lighthouseVersion": "13.6.0",
       "scores": {
-        "performance": 94,
-        "accessibility": 95,
+        "performance": 81,
+        "accessibility": 100,
         "best-practices": 100,
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 3001.447,
-        "fcpMs": 1352.519,
+        "lcpMs": 5105.38,
+        "fcpMs": 1353.248,
         "cls": 0,
-        "tbtMs": 0,
-        "speedIndexMs": 1352.519
+        "tbtMs": 9,
+        "speedIndexMs": 1353.248
       },
       "failedAudits": [
         {
-          "id": "color-contrast",
-          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
-          "category": "accessibility"
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "category": "performance"
         }
       ]
     },
@@ -43,25 +43,19 @@
       "runs": 5,
       "lighthouseVersion": "13.6.0",
       "scores": {
-        "performance": 100,
-        "accessibility": 95,
+        "performance": 98,
+        "accessibility": 100,
         "best-practices": 100,
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 601.559,
-        "fcpMs": 322.172,
+        "lcpMs": 1083.185,
+        "fcpMs": 324.058,
         "cls": 0,
         "tbtMs": 0,
-        "speedIndexMs": 322.172
+        "speedIndexMs": 324.058
       },
-      "failedAudits": [
-        {
-          "id": "color-contrast",
-          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
-          "category": "accessibility"
-        }
-      ]
+      "failedAudits": []
     }
   ],
   "axe": {
@@ -78,7 +72,7 @@
         "id": "color-contrast",
         "impact": "serious",
         "help": "Elements must meet minimum color contrast ratio thresholds",
-        "nodes": 1,
+        "nodes": 5,
         "page": "index.html",
         "width": 1440,
         "wcag": [
@@ -89,7 +83,7 @@
         "id": "color-contrast",
         "impact": "serious",
         "help": "Elements must meet minimum color contrast ratio thresholds",
-        "nodes": 1,
+        "nodes": 5,
         "page": "index.html",
         "width": 390,
         "wcag": [
@@ -97,8 +91,8 @@
         ]
       }
     ],
-    "passes": 36,
-    "incomplete": 0
+    "passes": 51,
+    "incomplete": 1
   },
   "validator": {
     "validator": "W3C Nu HTML Checker 26.11.9 (524d973)",
@@ -111,21 +105,11 @@
       "index.html"
     ],
     "missingPages": [],
-    "missingFacts": [
-      "Stride Physio and Sports Rehab",
-      "Bengaluru",
-      "Dr. Arjun Rao",
-      "Dr. Meera Iyer",
-      "Sports injury rehabilitation",
-      "Back and neck pain",
-      "Post-surgery rehabilitation",
-      "Posture and ergonomics",
-      "Dry needling",
-      "221 Indiranagar 100 Feet Road"
-    ],
+    "missingFacts": [],
     "forbiddenFound": []
   },
   "checkedOn": "rendered DOM (text and HTML) after JavaScript runs",
+  "lighthouseUrl": "root",
   "environment": {
     "node": "v22.23.1",
     "platform": "linux"

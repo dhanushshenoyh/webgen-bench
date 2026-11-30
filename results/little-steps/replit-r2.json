@@ -5,7 +5,7 @@
   "tool": "replit-r2",
   "generated": "2026-11-28",
   "notes": null,
-  "evaluatedAt": "2026-11-28T03:01:41.638Z",
+  "evaluatedAt": "2026-11-30T11:52:52.129Z",
   "siteHash": "6b88f533f01d1b0e",
   "pages": [
     "index.html"
@@ -23,11 +23,11 @@
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 2858.474,
-        "fcpMs": 1652.226,
+        "lcpMs": 2852.236,
+        "fcpMs": 1652.514,
         "cls": 0,
         "tbtMs": 0,
-        "speedIndexMs": 1652.226
+        "speedIndexMs": 1652.514
       },
       "failedAudits": [
         {
@@ -43,17 +43,17 @@
       "runs": 5,
       "lighthouseVersion": "13.6.0",
       "scores": {
-        "performance": 100,
+        "performance": 99,
         "accessibility": 100,
         "best-practices": 100,
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 766.375,
-        "fcpMs": 460.903,
+        "lcpMs": 860.434,
+        "fcpMs": 644.291,
         "cls": 0,
         "tbtMs": 0,
-        "speedIndexMs": 460.903
+        "speedIndexMs": 644.291
       },
       "failedAudits": []
     }
@@ -67,8 +67,31 @@
     "pages": [
       "index.html"
     ],
-    "violations": [],
-    "passes": 44,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 5,
+        "page": "index.html",
+        "width": 1440,
+        "wcag": [
+          "1.4.3"
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 5,
+        "page": "index.html",
+        "width": 390,
+        "wcag": [
+          "1.4.3"
+        ]
+      }
+    ],
+    "passes": 58,
     "incomplete": 0
   },
   "validator": {
@@ -82,18 +105,11 @@
       "index.html"
     ],
     "missingPages": [],
-    "missingFacts": [
-      "Dr. Kavya Joshi",
-      "Ms. Neha Kulkarni",
-      "Newborn and well-baby checks",
-      "Vaccinations",
-      "Growth and nutrition advice",
-      "Fever and illness visits",
-      "Adolescent health"
-    ],
+    "missingFacts": [],
     "forbiddenFound": []
   },
   "checkedOn": "rendered DOM (text and HTML) after JavaScript runs",
+  "lighthouseUrl": "root",
   "environment": {
     "node": "v22.23.1",
     "platform": "linux"

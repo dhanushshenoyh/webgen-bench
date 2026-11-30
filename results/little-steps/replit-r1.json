@@ -5,7 +5,7 @@
   "tool": "replit-r1",
   "generated": "2026-11-28",
   "notes": null,
-  "evaluatedAt": "2026-11-28T02:59:03.745Z",
+  "evaluatedAt": "2026-11-30T11:48:46.578Z",
   "siteHash": "77604ff694d88e23",
   "pages": [
     "index.html"
@@ -23,11 +23,11 @@
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 3002.822,
-        "fcpMs": 2204.026,
-        "cls": 0.005,
+        "lcpMs": 3002.567,
+        "fcpMs": 2202.575,
+        "cls": 0.013,
         "tbtMs": 0,
-        "speedIndexMs": 2204.026
+        "speedIndexMs": 2202.575
       },
       "failedAudits": [
         {
@@ -48,17 +48,17 @@
       "runs": 5,
       "lighthouseVersion": "13.6.0",
       "scores": {
-        "performance": 99,
+        "performance": 98,
         "accessibility": 100,
         "best-practices": 100,
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 705.502,
-        "fcpMs": 625.144,
-        "cls": 0.009,
+        "lcpMs": 1020.516,
+        "fcpMs": 626.431,
+        "cls": 0,
         "tbtMs": 0,
-        "speedIndexMs": 625.144
+        "speedIndexMs": 626.431
       },
       "failedAudits": []
     }
@@ -96,8 +96,8 @@
         ]
       }
     ],
-    "passes": 40,
-    "incomplete": 0
+    "passes": 44,
+    "incomplete": 1
   },
   "validator": {
     "validator": "W3C Nu HTML Checker 26.11.9 (524d973)",
@@ -110,18 +110,11 @@
       "index.html"
     ],
     "missingPages": [],
-    "missingFacts": [
-      "Dr. Kavya Joshi",
-      "Ms. Neha Kulkarni",
-      "Newborn and well-baby checks",
-      "Vaccinations",
-      "Growth and nutrition advice",
-      "Fever and illness visits",
-      "Adolescent health"
-    ],
+    "missingFacts": [],
     "forbiddenFound": []
   },
   "checkedOn": "rendered DOM (text and HTML) after JavaScript runs",
+  "lighthouseUrl": "root",
   "environment": {
     "node": "v22.23.1",
     "platform": "linux"

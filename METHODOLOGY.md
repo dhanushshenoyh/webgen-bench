@@ -17,6 +17,11 @@ This answers the "different sections" objection: content is fixed by the brief, 
 | Accessibility rules | axe-core 4.14 (Deque) | WCAG 2.0, 2.1, 2.2 at levels A and AA | Each page at 1440 px and 390 px |
 | HTML conformance | W3C Nu HTML Checker (vnu.jar), offline | WHATWG HTML Living Standard | Each page |
 | Brief coverage | webgen-bench (our script) | The brief's required pages and facts | Visible text of all pages |
+| Functional checks: navigation, phone menu, keyboard, links, images, reflow, console errors | WCAG 2.1.1, 2.4.1, 2.4.4, 2.4.7, 4.1.2, 1.4.10; ISO/IEC 25010 | Pass / partial / fail, as in WebGen-Bench | Playwright in Chromium, Firefox and WebKit |
+| Brief-derived tasks: address, hours, services, clinicians, directions, no fake form, no invented phone | WebGen-Bench task cases; ISO/IEC 25010 functional suitability | Pass / partial / fail | Rendered page |
+| Metadata: titles, descriptions, language, one main heading, zoom allowed, Open Graph, no insecure resources | WCAG 2.4.2, 3.1.1, 1.4.4; Lighthouse SEO; OWASP | Pass / partial / fail | Rendered page |
+
+Coverage is organised by the ISO/IEC 25010:2023 product quality model, tested the way W3C WCAG-EM 2.0 recommends (every page and key states such as an open menu), across the engines GOV.UK browser guidance calls for (Chromium, Firefox, WebKit; WebKit runs from Playwright's official Docker image). The dashboard's [What we check](https://webgen-bench.vercel.app/coverage) page lists every check, its standard, and what still needs a person or is not covered.
 
 Every site is served by the same local static server, so hosting differences do not affect scores. The home page is loaded at the site root (`/`), the address a visitor uses; client-side routers in framework apps show a not-found page at `/index.html`. Brief coverage and HTML conformance are checked on the rendered page after JavaScript runs, so framework apps are judged on what visitors see, not their empty HTML shell. Published framework apps are mirrored from their public URL with all JavaScript, CSS and images they reference; scripts the platform injects (for example Replit's `i.replit.com/script.js`) are kept, because visitors receive them too.
 

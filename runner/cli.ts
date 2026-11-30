@@ -8,12 +8,13 @@ import { checkBrief, sitePages, type Brief } from "./brief.ts";
 import { runLighthouse } from "./lighthouse.ts";
 import { pageUrl, serveSite } from "./serve.ts";
 import { runValidator } from "./validator.ts";
+import { runFunctional, type EngineName } from "./functional.ts";
 import { captureSite } from "./capture.ts";
 import { judgeSite, krippendorffAlpha, type Rubric, type Verdict } from "./judge.ts";
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { judges: { type: "string" }, rubric: { type: "string", default: "design-v1" }, brief: { type: "string" }, tool: { type: "string" }, site: { type: "string" }, runs: { type: "string", default: "5" }, generated: { type: "string" }, notes: { type: "string" } },
+  options: { engines: { type: "string", default: "chromium,firefox,webkit" }, judges: { type: "string" }, rubric: { type: "string", default: "design-v1" }, brief: { type: "string" }, tool: { type: "string" }, site: { type: "string" }, runs: { type: "string", default: "5" }, generated: { type: "string" }, notes: { type: "string" } },
 });
 
 async function hashDir(dir: string): Promise<string> {
@@ -121,7 +122,24 @@ async function design() {
   console.log(`agreement (Krippendorff alpha): all ${result.agreement.allJudges?.toFixed(2)}, without Anthropic ${result.agreement.withoutAnthropic?.toFixed(2)}`);
 }
 
-const commands: Record<string, () => Promise<void>> = { run, design };
+/** Standards-mapped functional checks (navigation, links, reflow, brief tasks, metadata) across browser engines. */
+async function functional() {
+  if (!values.brief || !values.tool || !values.site) throw new Error("Usage: pnpm bench functional --brief <id> --tool <name> --site <dir> [--engines chromium,firefox,webkit]");
+  const brief = JSON.parse(await readFile(`briefs/${values.brief}.json`, "utf8")) as Brief;
+  const dir = resolve(values.site);
+  const server = await serveSite(dir);
+  try {
+    const result = await runFunctional(server.origin, await sitePages(dir), brief, (values.engines ?? "").split(",").filter(Boolean) as EngineName[]);
+    await mkdir(`results/${brief.id}`, { recursive: true });
+    await writeFile(`results/${brief.id}/${values.tool}.functional.json`, JSON.stringify({ schema: 1, brief: brief.id, tool: values.tool, siteHash: await hashDir(dir), evaluatedAt: new Date().toISOString(), ...result }, null, 2));
+    const fails = result.checks.filter((c) => c.verdict === "no" || c.verdict === "partial");
+    console.log(`  functional ${result.score}/100 on ${result.engines.join(", ")}; ${fails.length} not fully passed${fails.length ? ": " + fails.map((c) => `${c.id}${c.engine ? "@" + c.engine : ""}=${c.verdict}`).join(", ") : ""}`);
+  } finally {
+    await server.close();
+  }
+}
+
+const commands: Record<string, () => Promise<void>> = { run, design, functional };
 const command = commands[positionals[0] ?? ""];
 if (command) command().catch((error) => { console.error(error); process.exit(1); });
-else console.log("Commands: run, design");
+else console.log("Commands: run, design, functional");

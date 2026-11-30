@@ -15,6 +15,7 @@ import { RadarLabels } from "@/components/charts/radar-labels";
 import { RadarArea } from "@/components/charts/radar-area";
 import { ArcGauge, Bullet, CountUp, JudgeDots, Mark, ScrollProgress, Segmented, TiltCard } from "@/components/viz";
 import { Overall } from "@/components/overall";
+import { FunctionalSection } from "@/components/functional-section";
 import raw from "@/data/results.json";
 
 type Rule = { id: string; impact: string | null; help: string; wcag: string[]; nodes: number; pages: string[] };
@@ -138,7 +139,7 @@ export function Dashboard() {
           <div className="flex items-center gap-1 text-sm">
             <a href="#technical" className="hidden rounded-md px-3 py-1.5 text-white/75 hover:text-white sm:block">Technical</a>
             <a href="#design" className="hidden rounded-md px-3 py-1.5 text-white/75 hover:text-white sm:block">Design</a>
-            <a href="https://github.com/dhanushshenoyh/webgen-bench/blob/main/METHODOLOGY.md" className="hidden rounded-md px-3 py-1.5 text-white/75 hover:text-white sm:block">Method</a>
+            <a href="/coverage" className="hidden rounded-md px-3 py-1.5 text-white/75 hover:text-white sm:block">What we check</a>
             <a href="/rate" className="wb-press ml-2 rounded-full bg-[var(--wb-signal)] px-4 py-1.5 font-semibold text-[var(--wb-ink)]">Rate the sites</a>
           </div>
         </nav>
@@ -298,6 +299,8 @@ export function Dashboard() {
             </div>
           </div>
         </section>
+
+        <FunctionalSection runs={runs as never} name={(tool) => builder(tool).name} color={(tool) => builder(tool).color} />
 
         {design && (
           <section id="design" className="grid scroll-mt-8 gap-6">

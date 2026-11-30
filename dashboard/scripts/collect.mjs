@@ -36,7 +36,7 @@ for (const brief of await readdir(join(root, "results")).catch(() => [])) {
 const runs = [];
 for (const brief of await readdir(join(root, "results")).catch(() => [])) {
   for (const file of await readdir(join(root, "results", brief))) {
-    if (!file.endsWith(".json") || file === "design.json") continue;
+    if (!file.endsWith(".json") || file === "design.json" || file.endsWith(".functional.json")) continue;
     const result = JSON.parse(await readFile(join(root, "results", brief, file), "utf8"));
     const lighthouse = {};
     for (const formFactor of ["mobile", "desktop"]) {
@@ -68,6 +68,7 @@ for (const brief of await readdir(join(root, "results")).catch(() => [])) {
       validator: { name: result.validator.validator, errors: result.validator.errors, warnings: result.validator.warnings,
         top: [...new Map(result.validator.messages.filter((m) => m.type === "error").map((m) => [m.message, m])).values()].slice(0, 8).map((m) => ({ page: m.page, message: m.message })) },
       content: result.content,
+      functional: await readFile(join(root, "results", brief, file.replace(/\.json$/, ".functional.json")), "utf8").then((t) => { const f = JSON.parse(t); return { score: f.score, engines: f.engines, byCategory: f.byCategory, checks: f.checks }; }).catch(() => null),
     });
   }
 }

@@ -18,7 +18,8 @@ export async function serveSite(dir: string): Promise<{ origin: string; close: (
       const file = normalize(join(root, path));
       if (!file.startsWith(root)) throw new Error("outside root");
       const info = await stat(file).catch(() => null);
-      const target = info?.isDirectory() ? join(file, "index.html") : file;
+      // Like static hosts configured for single-page apps: an extensionless path that is not a file falls back to index.html.
+      const target = info?.isDirectory() ? join(file, "index.html") : !info && !extname(file) ? join(root, "index.html") : file;
       const body = await readFile(target);
       res.writeHead(200, { "content-type": TYPES[extname(target).toLowerCase()] ?? "application/octet-stream" });
       res.end(body);

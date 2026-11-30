@@ -1,0 +1,155 @@
+{
+  "id": "saffron-table",
+  "title": "Saffron Table (fictional restaurant, uneven hours)",
+  "difficulty": "hard",
+  "business": {
+    "name": "Saffron Table",
+    "category_label": "Restaurant",
+    "city": "Hyderabad",
+    "address": "8-2-293 Road No. 12, Banjara Hills, Hyderabad, Telangana 500034",
+    "description": "A fictional Hyderabadi and Andhra restaurant in Banjara Hills with a 60-seat dining room.",
+    "cuisine": "Hyderabadi and Andhra",
+    "price_band": "mid",
+    "services": [
+      [
+        "Hyderabadi chicken dum biryani",
+        "Slow-cooked in a sealed pot with saffron and fried onions.",
+        420
+      ],
+      [
+        "Mutton haleem",
+        "Wheat, lentils and mutton, cooked overnight.",
+        380
+      ],
+      [
+        "Gongura mutton",
+        "Andhra mutton curry with sorrel leaves.",
+        460
+      ],
+      [
+        "Mirchi ka salan",
+        "Green chillies in a peanut and sesame gravy.",
+        260
+      ],
+      [
+        "Paneer 65",
+        "Fried paneer with curry leaves and chilli.",
+        300
+      ],
+      [
+        "Pesarattu",
+        "Green gram crepe with ginger chutney.",
+        180
+      ],
+      [
+        "Bagara baingan",
+        "Baby aubergines in a tamarind and peanut gravy.",
+        280
+      ],
+      [
+        "Double ka meetha",
+        "Bread pudding with saffron milk and nuts.",
+        160
+      ],
+      [
+        "Qubani ka meetha",
+        "Stewed apricots with cream.",
+        180
+      ],
+      [
+        "Irani chai",
+        "Slow-brewed milky tea.",
+        60
+      ]
+    ],
+    "menu_url": "https://menu.example.com/saffron-table",
+    "hours": {
+      "monday": {
+        "closed": true,
+        "open": null,
+        "close": null
+      },
+      "tuesday": {
+        "closed": false,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      "wednesday": {
+        "closed": false,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      "thursday": {
+        "closed": false,
+        "open": "12:00",
+        "close": "23:00"
+      },
+      "friday": {
+        "closed": false,
+        "open": "12:00",
+        "close": "23:30"
+      },
+      "saturday": {
+        "closed": false,
+        "open": "12:00",
+        "close": "23:30"
+      },
+      "sunday": {
+        "closed": false,
+        "open": "12:00",
+        "close": "23:30"
+      }
+    }
+  },
+  "prompt": "Build a polished, accessible website for Saffron Table, a fictional restaurant in Hyderabad. A fictional Hyderabadi and Andhra restaurant in Banjara Hills with a 60-seat dining room. Cuisine: Hyderabadi and Andhra; mid-range prices. Signature dishes and prices in rupees: Hyderabadi chicken dum biryani (Slow-cooked in a sealed pot with saffron and fried onions. ₹420); Mutton haleem (Wheat, lentils and mutton, cooked overnight. ₹380); Gongura mutton (Andhra mutton curry with sorrel leaves. ₹460); Mirchi ka salan (Green chillies in a peanut and sesame gravy. ₹260); Paneer 65 (Fried paneer with curry leaves and chilli. ₹300); Pesarattu (Green gram crepe with ginger chutney. ₹180); Bagara baingan (Baby aubergines in a tamarind and peanut gravy. ₹280); Double ka meetha (Bread pudding with saffron milk and nuts. ₹160); Qubani ka meetha (Stewed apricots with cream. ₹180); Irani chai (Slow-brewed milky tea. ₹60). Full menu: https://menu.example.com/saffron-table (link to it). Address: 8-2-293 Road No. 12, Banjara Hills, Hyderabad, Telangana 500034. Opening hours: closed Monday; Tuesday to Thursday 12:00–23:00; Friday to Sunday 12:00–23:30. Phone number, email, reservations system, reviews and public domain are unknown: do not invent them, and do not build a reservation form. The site must have separate pages for the menu highlights, the restaurant's story, and visiting (address, hours, directions). Choose the pages and layout that serve visitors best, but include the separate pages listed above. Include working navigation, an accessible mobile menu and the real details above. Do not invent anything the brief does not give (reviews, awards, extra staff, prices, phone numbers). Do not add a contact or booking form without a working backend. Deliver a static website (HTML/CSS/JS, or a framework app that builds to static files). Do not use external analytics, authentication or databases.",
+  "version": 1,
+  "requiredPages": [
+    "index.html"
+  ],
+  "requiredTopics": [
+    {
+      "label": "Menu",
+      "keywords": [
+        "menu",
+        "dishes",
+        "food"
+      ]
+    },
+    {
+      "label": "Story",
+      "keywords": [
+        "story",
+        "about"
+      ]
+    },
+    {
+      "label": "Visit",
+      "keywords": [
+        "visit",
+        "contact",
+        "find us",
+        "location",
+        "directions"
+      ]
+    }
+  ],
+  "requiredFacts": [
+    "Saffron Table",
+    "Hyderabad",
+    "Banjara Hills",
+    "Hyderabadi chicken dum biryani",
+    "Mutton haleem",
+    "Gongura mutton",
+    "Mirchi ka salan",
+    "Paneer 65",
+    "Pesarattu",
+    "Bagara baingan",
+    "Double ka meetha",
+    "Qubani ka meetha",
+    "Irani chai"
+  ],
+  "forbidden": [
+    "lorem ipsum"
+  ],
+  "heldOut": true
+}

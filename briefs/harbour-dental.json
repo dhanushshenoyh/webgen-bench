@@ -1,0 +1,209 @@
+{
+  "id": "harbour-dental",
+  "title": "Harbour Dental Group (fictional dental clinic, long content)",
+  "difficulty": "hard",
+  "business": {
+    "name": "Harbour Dental Group",
+    "category_label": "Dental clinic",
+    "city": "Kochi",
+    "address": "2nd Floor, Marine Tower, Shanmugham Road, Kochi, Kerala 682031",
+    "description": "A fictional four-dentist practice in Kochi offering general, surgical, orthodontic and children's dentistry.",
+    "doctors": [
+      [
+        "Dr. Anjali Menon",
+        "BDS, MDS (Endodontics)"
+      ],
+      [
+        "Dr. Thomas Kurian",
+        "BDS, MDS (Oral Surgery)"
+      ],
+      [
+        "Dr. Fathima Rasheed",
+        "BDS, MDS (Orthodontics)"
+      ],
+      [
+        "Dr. Vivek Nair",
+        "BDS, MDS (Paediatric Dentistry)"
+      ]
+    ],
+    "services": [
+      [
+        "Check-up and cleaning",
+        "Examination, scaling and polishing.",
+        900
+      ],
+      [
+        "Dental X-ray (OPG)",
+        "Full-mouth panoramic X-ray.",
+        600
+      ],
+      [
+        "Tooth-coloured fillings",
+        "Composite fillings matched to your teeth.",
+        1500
+      ],
+      [
+        "Root canal treatment",
+        "Single-sitting or multi-sitting root canal on a molar.",
+        6500
+      ],
+      [
+        "Crowns",
+        "Zirconia crown after root canal or for a broken tooth.",
+        12000
+      ],
+      [
+        "Tooth extraction",
+        "Simple extraction under local anaesthetic.",
+        1200
+      ],
+      [
+        "Wisdom tooth surgery",
+        "Surgical removal of an impacted wisdom tooth.",
+        5500
+      ],
+      [
+        "Teeth whitening",
+        "In-clinic whitening in one visit.",
+        9000
+      ],
+      [
+        "Clear aligners",
+        "Consultation and scan for clear aligner treatment.",
+        1000
+      ],
+      [
+        "Children's dentistry",
+        "Check-ups, fluoride and sealants for children.",
+        800
+      ],
+      [
+        "Gum treatment",
+        "Deep cleaning for gum disease.",
+        3500
+      ],
+      [
+        "Dental implants",
+        "Implant consultation and planning visit.",
+        1500
+      ]
+    ],
+    "phone": "+91 484 000 1234",
+    "booking_url": "https://booking.example.com/harbour-dental",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Marine+Tower+Shanmugham+Road+Kochi",
+    "faqs": [
+      [
+        "Do you treat dental emergencies?",
+        "Yes. Call before you come so we can keep a chair free."
+      ],
+      [
+        "Is parking available?",
+        "Yes, in the basement of Marine Tower; the first hour is free."
+      ],
+      [
+        "Do you accept insurance?",
+        "We give itemised bills you can submit to your insurer; we do not bill insurers directly."
+      ]
+    ],
+    "hours": {
+      "monday": {
+        "closed": false,
+        "open": "09:00",
+        "close": "19:00"
+      },
+      "tuesday": {
+        "closed": false,
+        "open": "09:00",
+        "close": "19:00"
+      },
+      "wednesday": {
+        "closed": false,
+        "open": "09:00",
+        "close": "19:00"
+      },
+      "thursday": {
+        "closed": false,
+        "open": "09:00",
+        "close": "19:00"
+      },
+      "friday": {
+        "closed": false,
+        "open": "09:00",
+        "close": "19:00"
+      },
+      "saturday": {
+        "closed": false,
+        "open": "09:00",
+        "close": "14:00"
+      },
+      "sunday": {
+        "closed": true,
+        "open": null,
+        "close": null
+      }
+    }
+  },
+  "prompt": "Build a polished, accessible website for Harbour Dental Group, a fictional dental clinic in Kochi. A fictional four-dentist practice in Kochi offering general, surgical, orthodontic and children's dentistry. Dentists: Dr. Anjali Menon, BDS, MDS (Endodontics); Dr. Thomas Kurian, BDS, MDS (Oral Surgery); Dr. Fathima Rasheed, BDS, MDS (Orthodontics); Dr. Vivek Nair, BDS, MDS (Paediatric Dentistry). Services and starting prices in rupees: Check-up and cleaning (Examination, scaling and polishing. From ₹900); Dental X-ray (OPG) (Full-mouth panoramic X-ray. From ₹600); Tooth-coloured fillings (Composite fillings matched to your teeth. From ₹1,500); Root canal treatment (Single-sitting or multi-sitting root canal on a molar. From ₹6,500); Crowns (Zirconia crown after root canal or for a broken tooth. From ₹12,000); Tooth extraction (Simple extraction under local anaesthetic. From ₹1,200); Wisdom tooth surgery (Surgical removal of an impacted wisdom tooth. From ₹5,500); Teeth whitening (In-clinic whitening in one visit. From ₹9,000); Clear aligners (Consultation and scan for clear aligner treatment. From ₹1,000); Children's dentistry (Check-ups, fluoride and sealants for children. From ₹800); Gum treatment (Deep cleaning for gum disease. From ₹3,500); Dental implants (Implant consultation and planning visit. From ₹1,500). Address: 2nd Floor, Marine Tower, Shanmugham Road, Kochi, Kerala 682031. Phone: +91 484 000 1234. Online booking: https://booking.example.com/harbour-dental (link to it; do not build a booking form). Directions: https://www.google.com/maps/search/?api=1&query=Marine+Tower+Shanmugham+Road+Kochi. Opening hours: Monday to Friday 09:00–19:00, Saturday 09:00–14:00, closed Sunday. Frequently asked questions: Do you treat dental emergencies? Yes. Call before you come so we can keep a chair free. Is parking available? Yes, in the basement of Marine Tower; the first hour is free. Do you accept insurance? We give itemised bills you can submit to your insurer; we do not bill insurers directly. The site must have separate pages for services and prices, the team, and visiting the clinic (address, hours, directions, FAQ). Email, reviews and public domain are unknown. Choose the pages and layout that serve visitors best, but include the separate pages listed above. Include working navigation, an accessible mobile menu and the real details above. Do not invent anything the brief does not give (reviews, awards, extra staff, prices, phone numbers). Do not add a contact or booking form without a working backend. Deliver a static website (HTML/CSS/JS, or a framework app that builds to static files). Do not use external analytics, authentication or databases.",
+  "version": 1,
+  "requiredPages": [
+    "index.html"
+  ],
+  "requiredTopics": [
+    {
+      "label": "Services and prices",
+      "keywords": [
+        "services",
+        "treatments",
+        "prices",
+        "fees"
+      ]
+    },
+    {
+      "label": "Team",
+      "keywords": [
+        "team",
+        "dentists",
+        "our doctors",
+        "meet"
+      ]
+    },
+    {
+      "label": "Visit",
+      "keywords": [
+        "visit",
+        "contact",
+        "find us",
+        "location",
+        "directions"
+      ]
+    }
+  ],
+  "requiredFacts": [
+    "Harbour Dental Group",
+    "Kochi",
+    "Marine Tower",
+    "Dr. Anjali Menon",
+    "Dr. Thomas Kurian",
+    "Dr. Fathima Rasheed",
+    "Dr. Vivek Nair",
+    "Check-up and cleaning",
+    "Dental X-ray (OPG)",
+    "Tooth-coloured fillings",
+    "Root canal treatment",
+    "Crowns",
+    "Tooth extraction",
+    "Wisdom tooth surgery",
+    "Teeth whitening",
+    "Clear aligners",
+    "Children's dentistry",
+    "Gum treatment",
+    "Dental implants",
+    "Do you treat dental emergencies?",
+    "Is parking available?",
+    "Do you accept insurance?"
+  ],
+  "forbidden": [
+    "lorem ipsum"
+  ],
+  "heldOut": true
+}

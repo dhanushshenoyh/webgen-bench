@@ -10,11 +10,12 @@ import { pageUrl, serveSite } from "./serve.ts";
 import { runValidator } from "./validator.ts";
 import { runFunctional, type EngineName } from "./functional.ts";
 import { captureSite } from "./capture.ts";
+import { compare, loadGeneration, summarize, type GateSet } from "./gate.ts";
 import { judgeSite, krippendorffAlpha, type Rubric, type Verdict } from "./judge.ts";
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { engines: { type: "string", default: "chromium,firefox,webkit" }, judges: { type: "string" }, rubric: { type: "string", default: "design-v1" }, brief: { type: "string" }, tool: { type: "string" }, site: { type: "string" }, runs: { type: "string", default: "5" }, generated: { type: "string" }, notes: { type: "string" } },
+  options: { engines: { type: "string", default: "chromium,firefox,webkit" }, judges: { type: "string" }, rubric: { type: "string", default: "design-v1" }, brief: { type: "string" }, tool: { type: "string" }, site: { type: "string" }, runs: { type: "string", default: "5" }, generated: { type: "string" }, notes: { type: "string" }, set: { type: "string", default: "gate-v1" }, label: { type: "string" }, baseline: { type: "string" }, allow: { type: "string", default: "1" }, "write-baseline": { type: "boolean" } },
 });
 
 async function hashDir(dir: string): Promise<string> {
@@ -139,7 +140,26 @@ async function functional() {
   }
 }
 
-const commands: Record<string, () => Promise<void>> = { run, design, functional };
+/** Headline metric: share of generations in a fixed held-out set that pass every hard check. Exits 1 on regression. */
+async function gate() {
+  if (!values.tool) throw new Error("Usage: pnpm bench gate --tool <run prefix, e.g. radialpulse-b5142269> [--set gate-v1] [--label text] [--baseline gate/baseline-<set>.json] [--allow 1] [--write-baseline]");
+  const set = (JSON.parse(await readFile("gate/sets.json", "utf8")) as Record<string, GateSet>)[values.set!];
+  if (!set) throw new Error(`unknown set ${values.set}`);
+  const generations = [];
+  for (const brief of set.briefs) for (let r = 1; r <= set.runs; r++) generations.push(await loadGeneration(brief, `${values.tool}-r${r}`));
+  const report = summarize(values.set!, values.label ?? values.tool, generations);
+  const baselinePath = values.baseline ?? `gate/baseline-${values.set}.json`;
+  const baseline = JSON.parse(await readFile(baselinePath, "utf8").catch(() => "null"));
+  const reasons = compare(report, baseline, Number(values.allow));
+  for (const g of generations) console.log(`  ${g.passed ? "pass" : "FAIL"} ${g.brief} ${g.run}${g.failures.length ? ": " + g.failures.join(", ") : ""}`);
+  console.log(`${report.label}: ${report.passed}/${report.total} generations pass all hard checks (${Math.round(report.passRate * 100)}%)` + (baseline ? `; baseline ${baseline.label} ${Math.round(baseline.passRate * 100)}%` : "; no baseline"));
+  await mkdir("gate/reports", { recursive: true });
+  await writeFile(`gate/reports/${report.label}.json`, JSON.stringify({ schema: 1, evaluatedAt: new Date().toISOString(), regression: reasons, ...report }, null, 2));
+  if (values["write-baseline"]) { await writeFile(baselinePath, JSON.stringify(report, null, 2)); console.log(`  wrote ${baselinePath}`); }
+  if (reasons.length) { for (const reason of reasons) console.error(`  regression: ${reason}`); process.exit(1); }
+}
+
+const commands: Record<string, () => Promise<void>> = { run, design, functional, gate };
 const command = commands[positionals[0] ?? ""];
 if (command) command().catch((error) => { console.error(error); process.exit(1); });
-else console.log("Commands: run, design, functional");
+else console.log("Commands: run, design, functional, gate");

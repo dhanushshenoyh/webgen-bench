@@ -35,7 +35,15 @@ Every site is served by the same local static server, so hosting differences do 
 
 Briefs marked `heldOut` were written after the generator under test was last tuned and are never used to tune it. Each builder generates each held-out brief at least twice; results report the average and the range across runs. The Demo Clinic A brief was used while tuning Radial Pulse, so it is labelled a tuning brief and kept out of the held-out averages.
 
-## 5. What the numbers do not claim
+## 5. Headline metric and build gate
+
+The headline number is the share of generations, across a fixed set of held-out briefs (`gate/sets.json`), that pass every hard check: all brief facts present, no serious or critical axe-core violations, no HTML errors, and no failed or partial result on any hard functional check (navigation, phone menu, keyboard, links, images, console errors, reflow, every brief task, titles, language, zoom, one main heading, no insecure resources). Meta descriptions and Open Graph tags are reported but do not gate. A generation that fails to produce a site counts as a failure.
+
+`pnpm bench gate --tool <run prefix>` computes it and compares it with the stored baseline. It reports a regression, and exits with an error, when the pass count drops by more than one generation, or when a hard check that never failed in the baseline fails in more than one generation. The one-generation allowance absorbs normal run-to-run variation; it is not a significance test.
+
+Three harder briefs sit in the set: Harbour Dental (12 priced services, four dentists, FAQ, known phone, booking and map links, separate pages required), Saffron Table (a restaurant with uneven hours and a closed Monday), and Vasavi Eye Care (full English and Telugu versions, half-hour opening times). Their brief tasks check prices, tap-to-call, booking, menu and map links, every opening and closing time, closed days, required separate pages and the second language.
+
+## 6. What the numbers do not claim
 
 - axe-core finds about 57% of accessibility issues by volume (Deque's own study), not full WCAG conformance. Manual review is still needed for a conformance claim.
 - Lighthouse lab scores vary between runs; medians of 5 runs reduce but do not remove that. Small differences (a few points) are not meaningful.

@@ -1,0 +1,111 @@
+{
+  "id": "vasavi-eye-care",
+  "title": "Vasavi Eye Care (fictional eye clinic, English and Telugu)",
+  "difficulty": "hard",
+  "business": {
+    "name": "Vasavi Eye Care",
+    "category_label": "Eye clinic",
+    "city": "Vijayawada",
+    "address": "40-1-48 MG Road, Labbipet, Vijayawada, Andhra Pradesh 520010",
+    "description": "A fictional eye clinic in Vijayawada for eye check-ups, cataract surgery and glaucoma care.",
+    "doctors": [
+      [
+        "Dr. Srinivas Reddy",
+        "MBBS, MS (Ophthalmology)"
+      ],
+      [
+        "Dr. Lakshmi Prasanna",
+        "MBBS, DNB (Ophthalmology)"
+      ]
+    ],
+    "services": [
+      [
+        "Comprehensive eye examination",
+        "Vision, eye pressure and retina check."
+      ],
+      [
+        "Cataract surgery",
+        "Assessment and day-care phaco surgery."
+      ],
+      [
+        "Glaucoma care",
+        "Diagnosis and long-term pressure monitoring."
+      ],
+      [
+        "Diabetic eye screening",
+        "Retina check for people with diabetes."
+      ],
+      [
+        "Children's eye care",
+        "Squint and vision checks for children."
+      ],
+      [
+        "Contact lens clinic",
+        "Fitting and follow-up for contact lenses."
+      ]
+    ],
+    "hours": {
+      "monday": {
+        "closed": false,
+        "open": "08:30",
+        "close": "18:30"
+      },
+      "tuesday": {
+        "closed": false,
+        "open": "08:30",
+        "close": "18:30"
+      },
+      "wednesday": {
+        "closed": false,
+        "open": "08:30",
+        "close": "18:30"
+      },
+      "thursday": {
+        "closed": false,
+        "open": "08:30",
+        "close": "18:30"
+      },
+      "friday": {
+        "closed": false,
+        "open": "08:30",
+        "close": "18:30"
+      },
+      "saturday": {
+        "closed": false,
+        "open": "08:30",
+        "close": "18:30"
+      },
+      "sunday": {
+        "closed": true,
+        "open": null,
+        "close": null
+      }
+    }
+  },
+  "prompt": "Build a polished, accessible website for Vasavi Eye Care, a fictional eye clinic in Vijayawada, in English and Telugu. A fictional eye clinic in Vijayawada for eye check-ups, cataract surgery and glaucoma care. Doctors: Dr. Srinivas Reddy, MBBS, MS (Ophthalmology); Dr. Lakshmi Prasanna, MBBS, DNB (Ophthalmology). Services: Comprehensive eye examination (Vision, eye pressure and retina check.); Cataract surgery (Assessment and day-care phaco surgery.); Glaucoma care (Diagnosis and long-term pressure monitoring.); Diabetic eye screening (Retina check for people with diabetes.); Children's eye care (Squint and vision checks for children.); Contact lens clinic (Fitting and follow-up for contact lenses.). Address: 40-1-48 MG Road, Labbipet, Vijayawada, Andhra Pradesh 520010. Opening hours: Monday to Saturday 08:30–18:30, closed Sunday. Every page must have a full Telugu version written in Telugu script, marked with lang=\"te\", and visitors must be able to switch language from every page. Keep names and the address as given. Phone number, email, booking system, prices, reviews and public domain are unknown: do not invent them; give visitors a graceful way to find the clinic and its hours instead. Choose the pages and layout that serve visitors best, Include working navigation, an accessible mobile menu and the real details above. Do not invent anything the brief does not give (reviews, awards, extra staff, prices, phone numbers). Do not add a contact or booking form without a working backend. Deliver a static website (HTML/CSS/JS, or a framework app that builds to static files). Do not use external analytics, authentication or databases.",
+  "version": 1,
+  "requiredPages": [
+    "index.html"
+  ],
+  "languages": [
+    "en",
+    "te"
+  ],
+  "requiredFacts": [
+    "Vasavi Eye Care",
+    "Vijayawada",
+    "MG Road",
+    "Dr. Srinivas Reddy",
+    "Dr. Lakshmi Prasanna",
+    "Comprehensive eye examination",
+    "Cataract surgery",
+    "Glaucoma care",
+    "Diabetic eye screening",
+    "Children's eye care",
+    "Contact lens clinic"
+  ],
+  "forbidden": [
+    "lorem ipsum"
+  ],
+  "heldOut": true
+}

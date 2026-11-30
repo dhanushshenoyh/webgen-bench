@@ -174,6 +174,34 @@ async function engineChecks(engine: EngineName, origin: string, pages: string[])
 }
 
 const norm = (s: string) => s.toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, " ");
+const digits = (s: string) => s.replace(/\D/g, "");
+const SCRIPTS: Record<string, RegExp> = { te: /[\u0C00-\u0C7F]/g, hi: /[\u0900-\u097F]/g };
+const DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"];
+
+/** Forms a visitor might see for a 24-hour time: 07:00, 7:00 am, 7 am, 7.00 a.m., 19:00, 7:00 pm. */
+export function timeForms(hhmm: string): RegExp {
+  const [h, m] = hhmm.split(":").map(Number);
+  const h12 = h % 12 || 12, ap = h < 12 ? "a" : "p", mm = String(m).padStart(2, "0");
+  const minutes = m ? `[:.]${mm}` : `(?:[:.]00)?`;
+  return new RegExp(`\\b(?:${String(h).padStart(2, "0")}:${mm}|${h}:${mm}|${h12}${minutes}\\s?${ap}\\.?\\s?m\\b\\.?)`, "i");
+}
+
+export function priceShown(text: string, price: number): boolean {
+  const plain = String(price), grouped = price.toLocaleString("en-IN");
+  return new RegExp(`(₹|rs\\.?|inr)\\s?(${plain}|${grouped.replace(/,/g, ",?")})\\b`, "i").test(text);
+}
+
+/** Opening hours: every distinct opening and closing time appears, and every closed day is said to be closed. */
+export function hoursCheck(hours: Record<string, { closed: boolean; open: string | null; close: string | null }>, text: string): Check {
+  const times = [...new Set(DAYS.flatMap((d) => (hours[d].closed ? [] : [hours[d].open!, hours[d].close!])))];
+  const shown = times.filter((t) => timeForms(t).test(text));
+  const closed = DAYS.filter((d) => hours[d].closed);
+  const said = closed.filter((d) => new RegExp(`${d.slice(0, 3)}[a-z]*[^.\\n]{0,40}closed|closed[^.\\n]{0,40}${d.slice(0, 3)}`, "i").test(text)
+    || (d === "sunday" && closed.length === 1 && /mon(day)?\s*(–|-|to)\s*sat(urday)?/i.test(text)));
+  const ok = shown.length === times.length && said.length === closed.length;
+  return { id: "task-hours", category: "Brief tasks", title: "A visitor can find opening hours, including closed days", standard: "WebGen-Bench task case", verdict: ok ? "yes" : shown.length || said.length ? "partial" : "no",
+    detail: `${shown.length}/${times.length} times, ${said.length}/${closed.length} closed days${times.length - shown.length ? `; missing ${times.filter((t) => !shown.includes(t)).join(", ")}` : ""}` };
+}
 
 /** Content and metadata checks derived from the brief (engine-independent, run in Chromium on the rendered DOM). */
 async function briefChecks(origin: string, pages: string[], brief: Brief & { business?: any }): Promise<Check[]> {
@@ -181,14 +209,18 @@ async function briefChecks(origin: string, pages: string[], brief: Brief & { bus
   const browser = await launch("chromium");
   try {
     const texts: string[] = []; const meta: any[] = []; const htmls: string[] = [];
-    for (const p of pages) {
-      const t = await open(browser, pageUrl(origin, p), 1440);
+    const crawl = !!((brief as any).requiredTopics || (brief as any).languages);
+    const urls = pages.map((p) => pageUrl(origin, p));
+    for (let n = 0; n < urls.length && n < 30; n++) {
+      const t = await open(browser, urls[n], 1440);
+      if (crawl) for (const link of await t.page.evaluate(() => [...document.querySelectorAll("a[href]")].map((a) => (a as HTMLAnchorElement).href)))
+        { const u = link.split("#")[0]; if (u.startsWith(origin) && !urls.some((x) => x === u || x === u.replace(/\/index\.html$/, "/"))) urls.push(u); }
       texts.push(norm(await t.page.evaluate(() => document.body.innerText)));
       htmls.push(await t.page.content());
       meta.push(await t.page.evaluate(() => ({
         title: document.title.trim(), description: document.querySelector('meta[name="description"]')?.getAttribute("content")?.trim() ?? "",
         lang: document.documentElement.lang, viewport: document.querySelector('meta[name="viewport"]')?.getAttribute("content") ?? "",
-        h1: document.querySelectorAll("h1").length, og: !!document.querySelector('meta[property="og:title"]'),
+        h1: document.querySelectorAll("h1").length, h1text: document.querySelector("h1")?.textContent?.trim() ?? "", og: !!document.querySelector('meta[property="og:title"]'),
         forms: [...document.querySelectorAll("form")].map((f) => ({ action: f.getAttribute("action") ?? "", inputs: f.querySelectorAll("input,textarea,select").length })),
         insecure: [...document.querySelectorAll("img[src],script[src],link[href],iframe[src]")].map((e) => e.getAttribute("src") ?? e.getAttribute("href") ?? "").filter((u) => u.startsWith("http://")).length,
       })));
@@ -199,24 +231,52 @@ async function briefChecks(origin: string, pages: string[], brief: Brief & { bus
     const add = (c: Check) => checks.push(c);
     if (b) {
       const addr = norm(b.address.split(",")[0]);
-      add({ id: "task-address", category: "Brief tasks", title: "A visitor can find the clinic's address", standard: "WebGen-Bench task case; ISO functional completeness", verdict: all.includes(addr) ? "yes" : all.includes(norm(b.city)) ? "partial" : "no", detail: addr });
-      const open_ = b.hours.monday.open as string; const hour = String(Number(open_.split(":")[0]));
-      const hasTime = all.includes(open_) || new RegExp(`\\b${hour}(:00)?\\s?(am|a\\.m\\.)`).test(all);
-      const sunday = /sunday[^.\n]{0,40}closed|closed[^.\n]{0,40}sunday|sun[^a-z][^.\n]{0,20}closed|mon(day)?\s*(–|-|to)\s*sat(urday)?/i.test(all);
-      add({ id: "task-hours", category: "Brief tasks", title: "A visitor can find opening hours, including that Sunday is closed", standard: "WebGen-Bench task case", verdict: hasTime && sunday ? "yes" : hasTime || sunday ? "partial" : "no", detail: `opening time ${hasTime}, Sunday closed ${sunday}` });
-      const svc = (b.services as [string, string][]).map(([n]) => n);
-      const found = svc.filter((n) => all.includes(norm(n)));
+      add({ id: "task-address", category: "Brief tasks", title: "A visitor can find the address", standard: "WebGen-Bench task case; ISO functional completeness", verdict: all.includes(addr) ? "yes" : all.includes(norm(b.city)) ? "partial" : "no", detail: addr });
+      add(hoursCheck(b.hours, all));
+      const svc = (b.services as [string, string, number?][]);
+      const found = svc.filter(([n]) => all.includes(norm(n)));
       add({ id: "task-services", category: "Brief tasks", title: "Every service in the brief is described", standard: "WebGen-Bench task case; ISO functional completeness", verdict: found.length === svc.length ? "yes" : found.length >= svc.length / 2 ? "partial" : "no", detail: `${found.length}/${svc.length}` });
-      const docs = (b.doctors as [string, string][]);
-      const named = docs.filter(([n]) => all.includes(norm(n)));
-      const qualified = docs.filter(([n, q]) => all.includes(norm(n)) && all.includes(norm(q.split(",")[0])));
-      add({ id: "task-clinicians", category: "Brief tasks", title: "Every clinician is named with their qualifications", standard: "WebGen-Bench task case", verdict: qualified.length === docs.length ? "yes" : named.length ? "partial" : "no", detail: `${named.length}/${docs.length} named, ${qualified.length} with qualifications` });
-      const directions = htmls.some((h) => /google\.[a-z.]+\/maps|maps\.app\.goo\.gl|maps\.google/i.test(h));
-      add({ id: "task-directions", category: "Brief tasks", title: "A visitor can get directions (map or maps link)", standard: "WebGen-Bench task case", verdict: directions ? "yes" : "no", detail: directions ? "maps link or embed found" : "none" });
+      const priced = svc.filter(([, , price]) => typeof price === "number");
+      if (priced.length) {
+        const shown = priced.filter(([, , price]) => priceShown(all, price!));
+        add({ id: "task-prices", category: "Brief tasks", title: "Every price in the brief is shown", standard: "WebGen-Bench task case; ISO functional correctness", verdict: shown.length === priced.length ? "yes" : shown.length >= priced.length / 2 ? "partial" : "no", detail: `${shown.length}/${priced.length}` });
+      }
+      const docs = (b.doctors ?? []) as [string, string][];
+      if (docs.length) {
+        const named = docs.filter(([n]) => all.includes(norm(n)));
+        const qualified = docs.filter(([n, q]) => all.includes(norm(n)) && all.includes(norm(q.split(",")[0])));
+        add({ id: "task-clinicians", category: "Brief tasks", title: "Every clinician is named with their qualifications", standard: "WebGen-Bench task case", verdict: qualified.length === docs.length ? "yes" : named.length ? "partial" : "no", detail: `${named.length}/${docs.length} named, ${qualified.length} with qualifications` });
+      }
+      const hrefs = htmls.flatMap((h) => [...h.matchAll(/href=["']([^"']+)["']/gi)].map((m) => m[1].replace(/&amp;/g, "&")));
+      const directions = b.maps_url ? hrefs.includes(b.maps_url) : htmls.some((h) => /google\.[a-z.]+\/maps|maps\.app\.goo\.gl|maps\.google/i.test(h));
+      add({ id: "task-directions", category: "Brief tasks", title: b.maps_url ? "Directions link goes to the clinic's own map listing" : "A visitor can get directions (map or maps link)", standard: "WebGen-Bench task case", verdict: directions ? "yes" : "no", detail: directions ? "maps link or embed found" : "none" });
+      for (const [key, id, title] of [["booking_url", "task-booking", "Booking link goes to the booking page in the brief"], ["menu_url", "task-menu", "Menu link goes to the menu in the brief"]] as const) {
+        if (b[key]) add({ id, category: "Brief tasks", title, standard: "WebGen-Bench task case; ISO functional correctness", verdict: hrefs.includes(b[key]) ? "yes" : "no", detail: b[key] });
+      }
       const fakeForm = meta.some((m) => m.forms.some((f: any) => f.inputs > 1 && (!f.action || f.action === "#")));
       add({ id: "no-fake-form", category: "Brief tasks", title: "No contact or booking form without a working backend (brief rule)", standard: "Brief requirement; NN/g error prevention", verdict: fakeForm ? "no" : "yes", detail: fakeForm ? "form with no real submission target" : "none" });
-      const phone = /(\+91[\s-]?\d{5}[\s-]?\d{5}|\b0\d{2,4}[\s-]\d{6,8}\b|\b[6-9]\d{4}[\s-]?\d{5}\b)/.test(all) || htmls.some((h) => /href=["']tel:/i.test(h));
-      add({ id: "no-invented-phone", category: "Brief tasks", title: "No invented phone number (the brief says it is unknown)", standard: "Brief requirement; ISO functional correctness", verdict: phone ? "no" : "yes", detail: phone ? "a phone number or tel: link appears" : "none" });
+      if (b.phone) {
+        const want = digits(b.phone).slice(-10);
+        const tels = hrefs.filter((h) => /^tel:/i.test(h)).map((h) => digits(h).slice(-10));
+        add({ id: "task-phone", category: "Brief tasks", title: "Phone number is shown and can be tapped to call", standard: "WebGen-Bench task case; ISO functional correctness", verdict: tels.length && tels.every((t) => t === want) ? "yes" : tels.includes(want) || digits(all).includes(want) ? "partial" : "no", detail: `${tels.length} tel: links` });
+      } else {
+        const phone = /(\+91[\s-]?\d{5}[\s-]?\d{5}|\b0\d{2,4}[\s-]\d{6,8}\b|\b[6-9]\d{4}[\s-]?\d{5}\b)/.test(all) || htmls.some((h) => /href=["']tel:/i.test(h));
+        add({ id: "no-invented-phone", category: "Brief tasks", title: "No invented phone number (the brief says it is unknown)", standard: "Brief requirement; ISO functional correctness", verdict: phone ? "no" : "yes", detail: phone ? "a phone number or tel: link appears" : "none" });
+      }
+    }
+    const topics = (brief as any).requiredTopics as { label: string; keywords: string[] }[] | undefined;
+    if (topics?.length) {
+      const own = urls.slice(1).map((_, i) => norm(`${meta[i + 1].title} ${meta[i + 1].h1text}`));
+      const hit = topics.filter((t) => own.some((head) => t.keywords.some((k) => head.includes(norm(k)))));
+      add({ id: "task-pages", category: "Brief tasks", title: "Each page the brief asks for exists as its own page", standard: "Brief requirement; WebGen-Bench navigation cases", verdict: hit.length === topics.length ? "yes" : hit.length >= topics.length / 2 ? "partial" : "no", detail: `${hit.length}/${topics.length}: ${topics.filter((t) => !hit.includes(t)).map((t) => t.label).join(", ") || "all found"}` });
+    }
+    const langs = ((brief as any).languages ?? []) as string[];
+    for (const lang of langs.filter((l) => l !== "en")) {
+      const idx = meta.map((m, i) => (m.lang.toLowerCase().startsWith(lang) ? i : -1)).filter((i) => i >= 0);
+      const script = SCRIPTS[lang];
+      const native = idx.filter((i) => (texts[i].match(script) ?? []).length >= 200);
+      const switcher = htmls[0] ? new RegExp(`hreflang=["']${lang}|lang=["']${lang}`, "i").test(htmls[0]) || (texts[0].match(script) ?? []).length > 0 : false;
+      add({ id: `task-language-${lang}`, category: "Brief tasks", title: `A ${lang} version exists, is marked with its language and is reachable from the home page`, standard: "Brief requirement; WCAG 3.1.1, 3.1.2", verdict: native.length && switcher ? "yes" : native.length || idx.length ? "partial" : "no", detail: `${idx.length} pages marked ${lang}, ${native.length} with native text, switcher on home ${!!switcher}` });
     }
     const titles = meta.map((m) => m.title);
     add({ id: "seo-title", category: "SEO and metadata", title: "Every page has a distinct title", standard: "WCAG 2.4.2 Page Titled; Lighthouse SEO", verdict: titles.every(Boolean) && new Set(titles).size === titles.length ? "yes" : titles.every(Boolean) ? "partial" : "no", detail: titles.join(" | ").slice(0, 160) });

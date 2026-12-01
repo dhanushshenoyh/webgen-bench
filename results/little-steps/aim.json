@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "tool": "Aalto Interface Metrics",
+  "commit": "89cee07f5809a7fb26d11d16822ed0738318b377",
+  "screenshot": "home page, first 1280 x 800 screen, reduced motion",
+  "evaluatedAt": "2026-12-01T14:29:25.474Z",
+  "sites": {
+    "radialpulse-r1": {
+      "pngFileSize": 285335,
+      "contourDensity": 0.0279951171875,
+      "figureGroundContrast": 0.6643188620699124,
+      "subbandEntropy": 2.4661626443953337,
+      "featureCongestion": 4.125230226138919,
+      "luminanceSd": 64.79864565659791,
+      "colorfulness": 22.07362762179738
+    },
+    "radialpulse-rt125-r1": {
+      "pngFileSize": 506137,
+      "contourDensity": 0.0443232421875,
+      "figureGroundContrast": 0.5954869670972619,
+      "subbandEntropy": 2.8960131702993723,
+      "featureCongestion": 4.670138086034685,
+      "luminanceSd": 69.09580514290941,
+      "colorfulness": 28.92835752585047
+    },
+    "radialpulse-rt125-r2": {
+      "pngFileSize": 288949,
+      "contourDensity": 0.0337119140625,
+      "figureGroundContrast": 0.555162758842962,
+      "subbandEntropy": 2.628552753753203,
+      "featureCongestion": 4.357316224879376,
+      "luminanceSd": 58.6811301147553,
+      "colorfulness": 22.80907902123938
+    },
+    "radialpulse-rt126-r1": {
+      "pngFileSize": 358748,
+      "contourDensity": 0.039392578125,
+      "figureGroundContrast": 0.5489723749736403,
+      "subbandEntropy": 2.8591046826339803,
+      "featureCongestion": 4.774953647514498,
+      "luminanceSd": 60.331536680453326,
+      "colorfulness": 23.938677664900073
+    },
+    "radialpulse-rt126-r2": {
+      "pngFileSize": 381525,
+      "contourDensity": 0.0431533203125,
+      "figureGroundContrast": 0.529921078844533,
+      "subbandEntropy": 3.1974310188988144,
+      "featureCongestion": 5.0995729521258095,
+      "luminanceSd": 79.85343972904506,
+      "colorfulness": 63.18583080349343
+    },
+    "replit-r1": {
+      "pngFileSize": 264132,
+      "contourDensity": 0.0280166015625,
+      "figureGroundContrast": 0.3763768950297448,
+      "subbandEntropy": 2.8808269378111353,
+      "featureCongestion": 4.7300502010531105,
+      "luminanceSd": 46.82261668391216,
+      "colorfulness": 33.562746316496856
+    },
+    "replit-r2": {
+      "pngFileSize": 499775,
+      "contourDensity": 0.0259111328125,
+      "figureGroundContrast": 0.4092369011686402,
+      "subbandEntropy": 3.185551674364896,
+      "featureCongestion": 4.523173769852034,
+      "luminanceSd": 80.50800756020773,
+      "colorfulness": 33.66975042212926
+    }
+  }
+}

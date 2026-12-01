@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "tool": "Aalto Interface Metrics",
+  "commit": "89cee07f5809a7fb26d11d16822ed0738318b377",
+  "screenshot": "home page, first 1280 x 800 screen, reduced motion",
+  "evaluatedAt": "2026-12-01T14:29:25.475Z",
+  "sites": {
+    "radialpulse-rt125-r1": {
+      "pngFileSize": 484706,
+      "contourDensity": 0.0547216796875,
+      "figureGroundContrast": 0.568605176896123,
+      "subbandEntropy": 3.205133747185645,
+      "featureCongestion": 5.5816424241640705,
+      "luminanceSd": 69.67704450806636,
+      "colorfulness": 31.703501902041083
+    },
+    "radialpulse-rt125-r2": {
+      "pngFileSize": 450723,
+      "contourDensity": 0.0397080078125,
+      "figureGroundContrast": 0.6333141996125422,
+      "subbandEntropy": 2.927322195215682,
+      "featureCongestion": 4.5409401064587165,
+      "luminanceSd": 64.55918766225743,
+      "colorfulness": 33.76171694579498
+    },
+    "radialpulse-rt126-r1": {
+      "pngFileSize": 557388,
+      "contourDensity": 0.04102734375,
+      "figureGroundContrast": 0.6969135266120235,
+      "subbandEntropy": 2.9501171806268,
+      "featureCongestion": 4.574464587933301,
+      "luminanceSd": 77.37556232193401,
+      "colorfulness": 33.30405777277401
+    },
+    "radialpulse-rt126-r2": {
+      "pngFileSize": 424454,
+      "contourDensity": 0.0434814453125,
+      "figureGroundContrast": 0.6604246094042012,
+      "subbandEntropy": 3.004040498434594,
+      "featureCongestion": 5.185184873451573,
+      "luminanceSd": 75.70321908271177,
+      "colorfulness": 36.273892847069945
+    },
+    "replit-r1": {
+      "pngFileSize": 868485,
+      "contourDensity": 0.046912109375,
+      "figureGroundContrast": 0.5511790927961343,
+      "subbandEntropy": 3.6413534326114796,
+      "featureCongestion": 5.544129554398705,
+      "luminanceSd": 70.99785008624143,
+      "colorfulness": 46.79425957665808
+    },
+    "replit-r2": {
+      "pngFileSize": 1081276,
+      "contourDensity": 0.047853515625,
+      "figureGroundContrast": 0.4721162377994677,
+      "subbandEntropy": 3.8429095054992026,
+      "featureCongestion": 6.286089093759031,
+      "luminanceSd": 71.14624916108019,
+      "colorfulness": 43.87743439100742
+    }
+  }
+}

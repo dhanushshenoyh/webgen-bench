@@ -206,8 +206,11 @@ export function Dashboard() {
   const allFailures = [...new Set(tallies.flatMap((t) => Object.keys(t.failures)))].sort((a, b) => Math.max(...tallies.map((t) => t.failures[b] ?? 0)) - Math.max(...tallies.map((t) => t.failures[a] ?? 0)));
   const maxFail = Math.max(1, ...tallies.map((t) => t.total));
   const design = data.design["demo-clinic-a"];
+  // Compare versions only on briefs every measured version attempted, so averages cover the same businesses.
+  const aimVersions = tallies.map((t) => t.version).filter((v) => set.briefs.some((b) => Object.keys(data.aim?.[b]?.sites ?? {}).some((tool) => versionOf(tool) === v)));
+  const aimBriefs = set.briefs.filter((b) => aimVersions.every((v) => Object.keys(data.aim?.[b]?.sites ?? {}).some((tool) => versionOf(tool) === v)));
   const aimRows = tallies.map((t) => {
-    const sites = set.briefs.flatMap((b) => Object.entries(data.aim?.[b]?.sites ?? {}).filter(([tool]) => versionOf(tool) === t.version).map(([, v]) => v));
+    const sites = aimBriefs.flatMap((b) => Object.entries(data.aim?.[b]?.sites ?? {}).filter(([tool]) => versionOf(tool) === t.version).map(([, v]) => v));
     const values = Object.fromEntries(AIM_MEASURES.map((m) => { const v = sites.map((s) => s[m.key]).filter((x): x is number => typeof x === "number"); return [m.key, v.length ? v.reduce((a, b) => a + b, 0) / v.length : null]; }));
     return { version: t.version, count: sites.length, values };
   }).filter((r) => r.count > 0);
@@ -325,10 +328,29 @@ export function Dashboard() {
           <div className="grid max-w-3xl gap-2">
             <h2 id="design-title" className="wb-display text-3xl font-bold tracking-tight">Design</h2>
             <p className="text-[var(--wb-muted)]">
-              Design is not part of the pass rate. It is measured separately with published instruments: the VisAWI-S and UEQ-S questionnaires answered by people, and next, Aalto Interface Metrics for visual complexity and colour. AI judges are a supporting signal only, so far on the tuning brief.
+              Design is not part of the pass rate. It is measured separately with published instruments: Aalto Interface Metrics for visual clutter and colour, and the VisAWI-S and UEQ-S questionnaires answered by people. AI judges are a supporting signal only, so far on the tuning brief.
             </p>
           </div>
           <div className="grid gap-6 lg:grid-cols-2">
+            {aimRows.length > 0 && (
+              <div className="wb-panel p-5 sm:p-6 lg:col-span-2">
+                <h3 className="wb-display font-bold">Aalto Interface Metrics</h3>
+                <p className="mt-1 text-sm text-[var(--wb-muted)]">Computed by AIM&apos;s published code, unchanged, on the first desktop screen of each home page; averaged over the {aimBriefs.length} briefs every builder here attempted. These are measurements, not grades: AIM sets no pass mark. Lower clutter (feature congestion, subband entropy) and higher figure-ground contrast generally mean an easier-to-scan page.</p>
+                <div className="mt-4 overflow-x-auto">
+                  <table className="w-full min-w-[34rem] text-sm">
+                    <thead><tr className="text-left text-[var(--wb-muted)]"><th scope="col" className="pb-2 font-medium">Measure</th>{aimRows.map((r) => <th key={r.version} scope="col" className="pb-2 font-medium">{fullName(r.version)}</th>)}</tr></thead>
+                    <tbody>
+                      {AIM_MEASURES.map((m) => (
+                        <tr key={m.key} className="border-t border-[var(--wb-line)]">
+                          <th scope="row" className="py-2 pr-3 text-left font-normal">{m.label}{m.source && <span className="block text-xs text-[var(--wb-muted)]">{m.source}</span>}</th>
+                          {aimRows.map((r) => <td key={r.version} className="wb-num py-2 font-semibold">{r.values[m.key] == null ? "none" : r.values[m.key]!.toFixed(2)}</td>)}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )}
             {design && (
               <div className="wb-panel p-5 sm:p-6">
                 <h3 className="wb-display font-bold">AI judges on Demo Clinic A</h3>
@@ -347,25 +369,6 @@ export function Dashboard() {
                     ))}
                   </tbody>
                 </table>
-              </div>
-            )}
-            {aimRows.length > 0 && (
-              <div className="wb-panel p-5 sm:p-6 lg:col-span-2">
-                <h3 className="wb-display font-bold">Aalto Interface Metrics</h3>
-                <p className="mt-1 text-sm text-[var(--wb-muted)]">Computed by AIM&apos;s published code, unchanged, on the first desktop screen of each home page; averages over the held-out briefs. These are measurements, not grades: AIM sets no pass mark.</p>
-                <div className="mt-4 overflow-x-auto">
-                  <table className="w-full min-w-[34rem] text-sm">
-                    <thead><tr className="text-left text-[var(--wb-muted)]"><th scope="col" className="pb-2 font-medium">Measure</th>{aimRows.map((r) => <th key={r.version} scope="col" className="pb-2 font-medium">{fullName(r.version)}</th>)}</tr></thead>
-                    <tbody>
-                      {AIM_MEASURES.map((m) => (
-                        <tr key={m.key} className="border-t border-[var(--wb-line)]">
-                          <th scope="row" className="py-2 pr-3 text-left font-normal">{m.label}{m.source && <span className="block text-xs text-[var(--wb-muted)]">{m.source}</span>}</th>
-                          {aimRows.map((r) => <td key={r.version} className="wb-num py-2 font-semibold">{r.values[m.key] == null ? "none" : r.values[m.key]!.toFixed(2)}</td>)}
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
               </div>
             )}
             <div className="wb-panel wb-panel-ultra grid content-start gap-4 p-5 sm:p-6">

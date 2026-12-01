@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import { createHash } from "node:crypto";
 import { join, resolve } from "node:path";
 import { parseArgs, promisify } from "node:util";
-import { execFile } from "node:child_process";
+import { execFile, spawn } from "node:child_process";
 import { chromium } from "playwright-core";
 import { chromePath } from "./browser.ts";
 import { runAxe } from "./axe.ts";
@@ -198,7 +198,15 @@ async function aim() {
   }
   await writeFile(join(shots, "manifest.json"), JSON.stringify(manifest));
   const python = ["run", "--quiet", "--python", "3.12", ...AIM_PACKAGES.flatMap((p) => ["--with", p]), "python", "runner/aim.py", dir, join(shots, "manifest.json")];
-  const { stdout } = await execFileAsync("uv", python, { maxBuffer: 64 * 1024 * 1024 });
+  console.log(`measuring ${names.length} screenshots with AIM (the clutter metrics take a few seconds per site)`);
+  const stdout = await new Promise<string>((done, fail) => {
+    // Progress lines from the Python side go straight to the terminal; only stdout (the JSON) is captured.
+    const child = spawn("uv", python, { stdio: ["ignore", "pipe", "inherit"] });
+    let out = "";
+    child.stdout.on("data", (chunk) => (out += chunk));
+    child.on("error", fail);
+    child.on("close", (code) => (code === 0 ? done(out) : fail(new Error(`AIM exited with code ${code}`))));
+  });
   const measured = JSON.parse(stdout) as Record<string, Record<string, number | null>>;
   const byBrief: Record<string, Record<string, Record<string, number | null>>> = {};
   for (const [name, metrics] of Object.entries(measured)) {

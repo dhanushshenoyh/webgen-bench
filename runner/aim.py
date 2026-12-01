@@ -28,7 +28,7 @@ def main():
     with open(manifest_path) as handle:
         manifest = json.load(handle)
     out = {}
-    for item, png in manifest.items():
+    for index, (item, png) in enumerate(manifest.items(), 1):
         with open(png, "rb") as handle:
             image = base64.b64encode(handle.read()).decode()
         out[item] = {}
@@ -38,7 +38,7 @@ def main():
             except Exception as error:  # one failing metric must not drop the others
                 out[item][key] = None
                 print(f"{item} {key}: {type(error).__name__}: {error}", file=sys.stderr)
-        print(f"measured {item}", file=sys.stderr)
+        print(f"  [{index}/{len(manifest)}] {item}", file=sys.stderr, flush=True)
     json.dump(out, sys.stdout)
 
 

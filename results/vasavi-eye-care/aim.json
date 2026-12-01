@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "tool": "Aalto Interface Metrics",
+  "commit": "89cee07f5809a7fb26d11d16822ed0738318b377",
+  "screenshot": "home page, first 1280 x 800 screen, reduced motion",
+  "evaluatedAt": "2026-12-01T14:29:25.475Z",
+  "sites": {
+    "radialpulse-rt126-r1": {
+      "pngFileSize": 366013,
+      "contourDensity": 0.0302236328125,
+      "figureGroundContrast": 0.689748201438849,
+      "subbandEntropy": 2.770607580500139,
+      "featureCongestion": 4.032370323340209,
+      "luminanceSd": 89.21087835163335,
+      "colorfulness": 23.819367732776847
+    },
+    "radialpulse-rt126-r2": {
+      "pngFileSize": 386415,
+      "contourDensity": 0.0442802734375,
+      "figureGroundContrast": 0.6249536742905549,
+      "subbandEntropy": 3.1095486198977462,
+      "featureCongestion": 5.146391241657936,
+      "luminanceSd": 96.10312444259999,
+      "colorfulness": 24.92783266838029
+    }
+  }
+}

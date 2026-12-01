@@ -43,7 +43,7 @@ for (const brief of await readdir(join(root, "results")).catch(() => [])) {
 const runs = [];
 for (const brief of await readdir(join(root, "results")).catch(() => [])) {
   for (const file of await readdir(join(root, "results", brief))) {
-    if (!file.endsWith(".json") || file === "design.json" || file.endsWith(".functional.json")) continue;
+    if (!file.endsWith(".json") || file === "design.json" || file === "aim.json" || file.endsWith(".functional.json")) continue;
     const result = JSON.parse(await readFile(join(root, "results", brief, file), "utf8"));
     const functionalRaw = await readFile(join(root, "results", brief, file.replace(/\.json$/, ".functional.json")), "utf8").then(JSON.parse).catch(() => null);
     // Every stored site is published so the dashboard can open it; blind rating uses the separate anonymous copies.

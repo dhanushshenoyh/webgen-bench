@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T18:19:27.873Z",
+  "collectedAt": "2026-12-01T19:28:07.396Z",
   "briefs": {
     "demo-clinic-a": {
       "id": "demo-clinic-a",
@@ -3940,7 +3940,7 @@
       "tool": "radialpulse-rt137-r1",
       "generated": "2026-12-01",
       "notes": "runtime 137, request from benchmark-brief-request.py",
-      "evaluatedAt": "2026-12-01T17:34:40.450Z",
+      "evaluatedAt": "2026-12-01T18:32:37.861Z",
       "siteHash": "aab98fa5d3333b27",
       "pages": [
         "index.html",
@@ -3951,37 +3951,167 @@
       "lighthouse": {
         "mobile": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 1954.12,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1954.12,
+                "fcpMs": 1416.843,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1416.843
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1414.07,
+                "fcpMs": 1414.07,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1414.07
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1414.383,
+                "fcpMs": 1414.383,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1414.383
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1526.293,
+                "fcpMs": 1418.802,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1418.802
+              }
+            }
+          ],
           "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "runs": 5,
+          "version": "13.6.0"
         },
         "desktop": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 517.07,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 481.493,
+                "fcpMs": 425.395,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 425.395
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 422.678,
+                "fcpMs": 422.678,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 422.678
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 428.046,
+                "fcpMs": 428.046,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 428.046
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 517.07,
+                "fcpMs": 424.48,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 424.48
+              }
+            }
+          ],
           "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "runs": 5,
+          "version": "13.6.0"
         }
       },
       "axe": {
@@ -4394,7 +4524,7 @@
       "tool": "radialpulse-rt137-r2",
       "generated": "2026-12-01",
       "notes": "runtime 137, request from benchmark-brief-request.py",
-      "evaluatedAt": "2026-12-01T17:36:47.189Z",
+      "evaluatedAt": "2026-12-01T18:36:52.880Z",
       "siteHash": "4acff8b7f855539e",
       "pages": [
         "index.html",
@@ -4405,37 +4535,178 @@
       "lighthouse": {
         "mobile": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 1952.774,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
-          "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1952.774,
+                "fcpMs": 1414.874,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1414.874
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1417.477,
+                "fcpMs": 1417.477,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1417.477
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1414.133,
+                "fcpMs": 1414.133,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1414.133
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1518.041,
+                "fcpMs": 1416.957,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1416.957
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "largest-contentful-paint",
+              "title": "Largest Contentful Paint",
+              "category": "performance"
+            },
+            {
+              "id": "cumulative-layout-shift",
+              "title": "Cumulative Layout Shift",
+              "category": "performance"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
         },
         "desktop": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 524.928,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 475.43,
+                "fcpMs": 431.789,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 431.789
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 427.842,
+                "fcpMs": 427.842,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 427.842
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 427.977,
+                "fcpMs": 427.977,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 427.977
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 524.928,
+                "fcpMs": 426.423,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 426.423
+              }
+            }
+          ],
           "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "runs": 5,
+          "version": "13.6.0"
         }
       },
       "axe": {
@@ -8749,7 +9020,7 @@
       "tool": "radialpulse-rt137-r1",
       "generated": "2026-12-01",
       "notes": "runtime 137, request from benchmark-brief-request.py",
-      "evaluatedAt": "2026-12-01T17:38:58.998Z",
+      "evaluatedAt": "2026-12-01T18:41:09.153Z",
       "siteHash": "b04dd3c2f7d0866e",
       "pages": [
         "index.html",
@@ -8760,37 +9031,167 @@
       "lighthouse": {
         "mobile": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 1878.717,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1878.717,
+                "fcpMs": 1415.137,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1415.137
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1418.887,
+                "fcpMs": 1418.887,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1418.887
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1414.874,
+                "fcpMs": 1414.874,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1414.874
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1517.496,
+                "fcpMs": 1417.465,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1417.465
+              }
+            }
+          ],
           "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "runs": 5,
+          "version": "13.6.0"
         },
         "desktop": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 454.409,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 454.409,
+                "fcpMs": 425.942,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 425.942
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 436.658,
+                "fcpMs": 433.109,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 433.109
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 423.042,
+                "fcpMs": 423.042,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 423.042
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 431.488,
+                "fcpMs": 431.488,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 431.488
+              }
+            }
+          ],
           "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "runs": 5,
+          "version": "13.6.0"
         }
       },
       "axe": {
@@ -9172,7 +9573,7 @@
       "tool": "radialpulse-rt137-r2",
       "generated": "2026-12-01",
       "notes": "runtime 137, request from benchmark-brief-request.py",
-      "evaluatedAt": "2026-12-01T17:41:07.645Z",
+      "evaluatedAt": "2026-12-01T18:45:21.701Z",
       "siteHash": "8ebdfd320edbf53c",
       "pages": [
         "index.html",
@@ -9183,37 +9584,173 @@
       "lighthouse": {
         "mobile": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 1803.65,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
-          "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1803.65,
+                "fcpMs": 1422.412,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1422.412
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1653.108,
+                "fcpMs": 1414.779,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1414.779
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1419.495,
+                "fcpMs": 1419.495,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1419.495
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1508.956,
+                "fcpMs": 1414.465,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1414.465
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "cumulative-layout-shift",
+              "title": "Cumulative Layout Shift",
+              "category": "performance"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
         },
         "desktop": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 435.866,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 435.866,
+                "fcpMs": 429.202,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 429.202
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 425.572,
+                "fcpMs": 425.572,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 425.572
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 423.876,
+                "fcpMs": 423.876,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 423.876
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 426.574,
+                "fcpMs": 426.574,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 426.574
+              }
+            }
+          ],
           "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "runs": 5,
+          "version": "13.6.0"
         }
       },
       "axe": {
@@ -13414,7 +13951,7 @@
       "tool": "radialpulse-rt137-r1",
       "generated": "2026-12-01",
       "notes": "runtime 137, request from benchmark-brief-request.py",
-      "evaluatedAt": "2026-12-01T17:43:19.648Z",
+      "evaluatedAt": "2026-12-01T18:49:38.181Z",
       "siteHash": "0793ebfd4277a7ec",
       "pages": [
         "index.html",
@@ -13425,37 +13962,167 @@
       "lighthouse": {
         "mobile": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 2493.341,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1877.869,
+                "fcpMs": 1415.896,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1415.896
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1414.722,
+                "fcpMs": 1414.722,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1414.722
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1527.036,
+                "fcpMs": 1418.153,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1418.153
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 97,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 2493.341,
+                "fcpMs": 1417.958,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1417.958
+              }
+            }
+          ],
           "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "runs": 5,
+          "version": "13.6.0"
         },
         "desktop": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 519.537,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 456.176,
+                "fcpMs": 429.834,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 429.834
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 427.751,
+                "fcpMs": 427.751,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 443.647
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 519.537,
+                "fcpMs": 425.491,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 425.491
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 427.926,
+                "fcpMs": 427.926,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 427.926
+              }
+            }
+          ],
           "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "runs": 5,
+          "version": "13.6.0"
         }
       },
       "axe": {
@@ -13853,7 +14520,7 @@
       "tool": "radialpulse-rt137-r2",
       "generated": "2026-12-01",
       "notes": "runtime 137, request from benchmark-brief-request.py",
-      "evaluatedAt": "2026-12-01T17:45:31.821Z",
+      "evaluatedAt": "2026-12-01T18:53:51.690Z",
       "siteHash": "3fec40af9f671f67",
       "pages": [
         "index.html",
@@ -13864,37 +14531,178 @@
       "lighthouse": {
         "mobile": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 2553.317,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
-          "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 97,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 2553.317,
+                "fcpMs": 1414.282,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1414.282
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1418.806,
+                "fcpMs": 1418.806,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1418.806
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1415.196,
+                "fcpMs": 1415.196,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1415.196
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1419.134,
+                "fcpMs": 1419.134,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1419.134
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "largest-contentful-paint",
+              "title": "Largest Contentful Paint",
+              "category": "performance"
+            },
+            {
+              "id": "cumulative-layout-shift",
+              "title": "Cumulative Layout Shift",
+              "category": "performance"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
         },
         "desktop": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 542.339,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 542.339,
+                "fcpMs": 423.19,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 423.19
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 426.139,
+                "fcpMs": 426.139,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 426.139
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 424.651,
+                "fcpMs": 424.651,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 424.651
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 425.416,
+                "fcpMs": 425.416,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 425.416
+              }
+            }
+          ],
           "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "runs": 5,
+          "version": "13.6.0"
         }
       },
       "axe": {
@@ -17674,7 +18482,7 @@
       "tool": "radialpulse-rt137-r1",
       "generated": "2026-12-01",
       "notes": "runtime 137, request from benchmark-brief-request.py",
-      "evaluatedAt": "2026-12-01T17:47:39.411Z",
+      "evaluatedAt": "2026-12-01T18:58:04.203Z",
       "siteHash": "d6647d1b12848a56",
       "pages": [
         "index.html",
@@ -17685,37 +18493,167 @@
       "lighthouse": {
         "mobile": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 1502.977,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1502.977,
+                "fcpMs": 1414.772,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1414.772
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1415.123,
+                "fcpMs": 1415.123,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1415.123
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1421.42,
+                "fcpMs": 1421.42,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1421.42
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1415.025,
+                "fcpMs": 1415.025,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1415.025
+              }
+            }
+          ],
           "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "runs": 5,
+          "version": "13.6.0"
         },
         "desktop": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 430.469,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 430.469,
+                "fcpMs": 430.469,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 430.469
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 426.88,
+                "fcpMs": 426.88,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 426.88
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 425.67,
+                "fcpMs": 425.67,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 425.67
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 425.809,
+                "fcpMs": 425.809,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 425.809
+              }
+            }
+          ],
           "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "runs": 5,
+          "version": "13.6.0"
         }
       },
       "axe": {
@@ -18097,7 +19035,7 @@
       "tool": "radialpulse-rt137-r2",
       "generated": "2026-12-01",
       "notes": "runtime 137, request from benchmark-brief-request.py",
-      "evaluatedAt": "2026-12-01T17:49:50.040Z",
+      "evaluatedAt": "2026-12-01T19:02:17.217Z",
       "siteHash": "da975e37eaa1f2d5",
       "pages": [
         "index.html",
@@ -18108,37 +19046,179 @@
       "lighthouse": {
         "mobile": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 98
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 2478.501,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
-          "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 97,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 2478.501,
+                "fcpMs": 1415.351,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1415.351
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 98,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 2252.849,
+                "fcpMs": 1419.99,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1419.99
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1415.064,
+                "fcpMs": 1415.064,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1415.064
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1415.626,
+                "fcpMs": 1415.626,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1415.626
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "category": "seo"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
         },
         "desktop": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 98
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 562.659,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
-          "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 562.659,
+                "fcpMs": 427.945,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 427.945
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 562.409,
+                "fcpMs": 425.108,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 425.108
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 426.323,
+                "fcpMs": 426.323,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 426.323
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 426.008,
+                "fcpMs": 426.008,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 426.008
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "category": "seo"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
         }
       },
       "axe": {
@@ -22867,7 +23947,7 @@
       "tool": "radialpulse-rt137-r1",
       "generated": "2026-12-01",
       "notes": "runtime 137, request from benchmark-brief-request.py",
-      "evaluatedAt": "2026-12-01T17:52:00.521Z",
+      "evaluatedAt": "2026-12-01T19:06:32.438Z",
       "siteHash": "63c0031de69c1f6b",
       "pages": [
         "index.html",
@@ -22878,37 +23958,173 @@
       "lighthouse": {
         "mobile": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 86,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 2102.924,
+            "cls": 0.276,
+            "tbtMs": 0
           },
-          "pages": [],
-          "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 85,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 2102.924,
+                "fcpMs": 1420.59,
+                "cls": 0.273,
+                "tbtMs": 0,
+                "speedIndexMs": 1420.59
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 86,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1417.93,
+                "fcpMs": 1417.93,
+                "cls": 0.276,
+                "tbtMs": 0,
+                "speedIndexMs": 1417.93
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 86,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1417.408,
+                "fcpMs": 1417.408,
+                "cls": 0.276,
+                "tbtMs": 0,
+                "speedIndexMs": 1417.408
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 86,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1417.753,
+                "fcpMs": 1417.753,
+                "cls": 0.276,
+                "tbtMs": 0,
+                "speedIndexMs": 1417.753
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "cumulative-layout-shift",
+              "title": "Cumulative Layout Shift",
+              "category": "performance"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
         },
         "desktop": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 501.777,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 501.777,
+                "fcpMs": 428.01,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 428.01
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 429.766,
+                "fcpMs": 429.766,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 429.766
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 425.218,
+                "fcpMs": 425.218,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 425.218
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 426.572,
+                "fcpMs": 426.572,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 426.572
+              }
+            }
+          ],
           "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "runs": 5,
+          "version": "13.6.0"
         }
       },
       "axe": {
@@ -23290,7 +24506,7 @@
       "tool": "radialpulse-rt137-r2",
       "generated": "2026-12-01",
       "notes": "runtime 137, request from benchmark-brief-request.py",
-      "evaluatedAt": "2026-12-01T17:54:06.886Z",
+      "evaluatedAt": "2026-12-01T19:10:45.362Z",
       "siteHash": "fe58996cd805d743",
       "pages": [
         "index.html",
@@ -23301,37 +24517,179 @@
       "lighthouse": {
         "mobile": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 98
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 1878.03,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
-          "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 1878.03,
+                "fcpMs": 1416.432,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1416.432
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1414.397,
+                "fcpMs": 1414.397,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1414.397
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1418,
+                "fcpMs": 1418,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1418
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 1524.377,
+                "fcpMs": 1416.048,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1416.048
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "category": "seo"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
         },
         "desktop": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 98
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 435.216,
+            "cls": 0,
+            "tbtMs": 0
           },
-          "pages": [],
-          "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 435.216,
+                "fcpMs": 427.968,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 427.968
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 427.48,
+                "fcpMs": 427.48,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 427.48
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 425.325,
+                "fcpMs": 425.325,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 425.325
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 100
+              },
+              "metrics": {
+                "lcpMs": 429.339,
+                "fcpMs": 429.339,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 429.339
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "category": "seo"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
         }
       },
       "axe": {
@@ -27470,7 +28828,7 @@
       "tool": "radialpulse-rt137-r1",
       "generated": "2026-12-01",
       "notes": "runtime 137, request from benchmark-brief-request.py",
-      "evaluatedAt": "2026-12-01T17:56:27.354Z",
+      "evaluatedAt": "2026-12-01T19:19:17.802Z",
       "siteHash": "34f357f72d9c1b21",
       "pages": [
         "index.html",
@@ -27485,37 +28843,307 @@
       "lighthouse": {
         "mobile": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 91
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 2401.881,
+            "cls": 0.022,
+            "tbtMs": 0
           },
-          "pages": [],
-          "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 98,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 2253.543,
+                "fcpMs": 1420.016,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1420.016
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 1653.372,
+                "fcpMs": 1419.044,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1419.044
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 90
+              },
+              "metrics": {
+                "lcpMs": 1418.854,
+                "fcpMs": 1418.854,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1418.854
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 1417.508,
+                "fcpMs": 1417.508,
+                "cls": 0.02,
+                "tbtMs": 0,
+                "speedIndexMs": 1417.508
+              }
+            },
+            {
+              "page": "te-about.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 1653.466,
+                "fcpMs": 1418.779,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 1418.779
+              }
+            },
+            {
+              "page": "te-contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 90
+              },
+              "metrics": {
+                "lcpMs": 1433.566,
+                "fcpMs": 1433.566,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 1433.566
+              }
+            },
+            {
+              "page": "te-index.html",
+              "scores": {
+                "performance": 97,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 2401.881,
+                "fcpMs": 1567.057,
+                "cls": 0.022,
+                "tbtMs": 0,
+                "speedIndexMs": 1567.057
+              }
+            },
+            {
+              "page": "te-services.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 1570.039,
+                "fcpMs": 1570.039,
+                "cls": 0.019,
+                "tbtMs": 0,
+                "speedIndexMs": 1570.039
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "hreflang",
+              "title": "Document doesn't have a valid `hreflang`",
+              "category": "seo"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
         },
         "desktop": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 91
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 582.574,
+            "cls": 0.015,
+            "tbtMs": 0
           },
-          "pages": [],
-          "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 542.194,
+                "fcpMs": 425.493,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 425.493
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 427.398,
+                "fcpMs": 427.398,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 427.398
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 90
+              },
+              "metrics": {
+                "lcpMs": 424.837,
+                "fcpMs": 424.837,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 424.837
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 431.659,
+                "fcpMs": 431.659,
+                "cls": 0.003,
+                "tbtMs": 0,
+                "speedIndexMs": 431.659
+              }
+            },
+            {
+              "page": "te-about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 431.421,
+                "fcpMs": 431.421,
+                "cls": 0.002,
+                "tbtMs": 0,
+                "speedIndexMs": 431.421
+              }
+            },
+            {
+              "page": "te-contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 90
+              },
+              "metrics": {
+                "lcpMs": 426.55,
+                "fcpMs": 426.55,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 426.55
+              }
+            },
+            {
+              "page": "te-index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 582.574,
+                "fcpMs": 470.383,
+                "cls": 0.015,
+                "tbtMs": 0,
+                "speedIndexMs": 470.383
+              }
+            },
+            {
+              "page": "te-services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 481.548,
+                "fcpMs": 481.548,
+                "cls": 0.002,
+                "tbtMs": 0,
+                "speedIndexMs": 481.548
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "hreflang",
+              "title": "Document doesn't have a valid `hreflang`",
+              "category": "seo"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
         }
       },
       "axe": {
@@ -27909,7 +29537,7 @@
       "tool": "radialpulse-rt137-r2",
       "generated": "2026-12-01",
       "notes": "runtime 137, request from benchmark-brief-request.py",
-      "evaluatedAt": "2026-12-01T18:00:21.161Z",
+      "evaluatedAt": "2026-12-01T19:27:49.850Z",
       "siteHash": "c1fad5120b1c7582",
       "pages": [
         "index.html",
@@ -27924,37 +29552,317 @@
       "lighthouse": {
         "mobile": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 89
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 2252.73,
+            "cls": 0.001,
+            "tbtMs": 0
           },
-          "pages": [],
-          "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 82
+              },
+              "metrics": {
+                "lcpMs": 2102.412,
+                "fcpMs": 1418.745,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1418.745
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 90
+              },
+              "metrics": {
+                "lcpMs": 1416.211,
+                "fcpMs": 1416.211,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1416.211
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 90
+              },
+              "metrics": {
+                "lcpMs": 1417.124,
+                "fcpMs": 1417.124,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1417.124
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 1415.142,
+                "fcpMs": 1415.142,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1415.142
+              }
+            },
+            {
+              "page": "te-about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 90
+              },
+              "metrics": {
+                "lcpMs": 1429.477,
+                "fcpMs": 1429.477,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 1429.477
+              }
+            },
+            {
+              "page": "te-contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 90
+              },
+              "metrics": {
+                "lcpMs": 1419.522,
+                "fcpMs": 1419.522,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 1419.522
+              }
+            },
+            {
+              "page": "te-index.html",
+              "scores": {
+                "performance": 98,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 2252.73,
+                "fcpMs": 1571.614,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 1571.614
+              }
+            },
+            {
+              "page": "te-services.html",
+              "scores": {
+                "performance": 99,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 1573.389,
+                "fcpMs": 1573.389,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 1573.389
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "category": "seo"
+            },
+            {
+              "id": "hreflang",
+              "title": "Document doesn't have a valid `hreflang`",
+              "category": "seo"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
         },
         "desktop": {
           "scores": {
-            "performance": null,
-            "accessibility": null,
-            "best-practices": null,
-            "seo": null
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 89
           },
           "metrics": {
-            "lcpMs": null,
-            "cls": null,
-            "tbtMs": null
+            "lcpMs": 692.086,
+            "cls": 0.001,
+            "tbtMs": 0
           },
-          "pages": [],
-          "failedAudits": [],
-          "runs": 0,
-          "version": ""
+          "pages": [
+            {
+              "page": "index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 82
+              },
+              "metrics": {
+                "lcpMs": 502.407,
+                "fcpMs": 424.404,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 424.404
+              }
+            },
+            {
+              "page": "about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 90
+              },
+              "metrics": {
+                "lcpMs": 424.345,
+                "fcpMs": 424.345,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 424.345
+              }
+            },
+            {
+              "page": "contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 90
+              },
+              "metrics": {
+                "lcpMs": 426,
+                "fcpMs": 426,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 426
+              }
+            },
+            {
+              "page": "services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 692.086,
+                "fcpMs": 425.241,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 425.241
+              }
+            },
+            {
+              "page": "te-about.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 90
+              },
+              "metrics": {
+                "lcpMs": 429.415,
+                "fcpMs": 429.415,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 429.415
+              }
+            },
+            {
+              "page": "te-contact.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 90
+              },
+              "metrics": {
+                "lcpMs": 428.434,
+                "fcpMs": 428.434,
+                "cls": 0,
+                "tbtMs": 0,
+                "speedIndexMs": 428.434
+              }
+            },
+            {
+              "page": "te-index.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 472.117,
+                "fcpMs": 472.117,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 472.117
+              }
+            },
+            {
+              "page": "te-services.html",
+              "scores": {
+                "performance": 100,
+                "accessibility": 100,
+                "best-practices": 100,
+                "seo": 91
+              },
+              "metrics": {
+                "lcpMs": 470.033,
+                "fcpMs": 470.033,
+                "cls": 0.001,
+                "tbtMs": 0,
+                "speedIndexMs": 470.033
+              }
+            }
+          ],
+          "failedAudits": [
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "category": "seo"
+            },
+            {
+              "id": "hreflang",
+              "title": "Document doesn't have a valid `hreflang`",
+              "category": "seo"
+            }
+          ],
+          "runs": 5,
+          "version": "13.6.0"
         }
       },
       "axe": {

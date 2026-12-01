@@ -73,9 +73,12 @@ type Cell = { brief: string; tool: string; run: Run | null };
 function useBoard() {
   return useMemo(() => {
     const inSet = data.runs.filter((r) => set.briefs.includes(r.brief) && /-r\d+$/.test(r.tool));
-    const versions = [...new Set(inSet.map((r) => versionOf(r.tool)))]
-      .filter((v) => v !== "radialpulse")
-      .sort((a, b) => (a.startsWith("radialpulse") === b.startsWith("radialpulse") ? b.localeCompare(a) : a.startsWith("radialpulse") ? -1 : 1));
+    const all = [...new Set(inSet.map((r) => versionOf(r.tool)))].filter((v) => v !== "radialpulse");
+    // Our latest runtime and the gate baseline, then every other builder; older runtimes stay in the repository.
+    const ours = all.filter((v) => v.startsWith("radialpulse-rt")).sort((a, b) => b.localeCompare(a, undefined, { numeric: true }));
+    const baseline = data.gate.baselines[SET];
+    const versions = [...new Set([ours[0], ours.includes(baseline) ? baseline : undefined].filter((v): v is string => Boolean(v))),
+      ...all.filter((v) => !v.startsWith("radialpulse")).sort()];
     const cells = (version: string, brief: string): Cell[] => Array.from({ length: set.runs }, (_, i) => {
       const tool = `${version}-r${i + 1}`;
       return { brief, tool, run: inSet.find((r) => r.brief === brief && r.tool === tool) ?? null };
@@ -240,7 +243,7 @@ export function Dashboard() {
                     {tallies.map((t) => (
                       <th key={t.version} scope="col" className="pb-3 text-left align-bottom">
                         <span className="wb-display block font-bold leading-tight">{versionName(t.version).name}</span>
-                        <span className="block text-xs font-normal text-[var(--wb-muted)]">{versionName(t.version).detail || " "}</span>
+                        <span className="block text-xs font-normal text-[var(--wb-muted)]">{versionName(t.version).detail ? `${versionName(t.version).detail}${t.version === data.gate.baselines[SET] ? ", baseline" : ""}` : "\u00a0"}</span>
                       </th>
                     ))}
                   </tr>

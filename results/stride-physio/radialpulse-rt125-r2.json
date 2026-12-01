@@ -5,7 +5,7 @@
   "tool": "radialpulse-rt125-r2",
   "generated": "2026-12-01",
   "notes": "runtime 125, request from benchmark-brief-request.py",
-  "evaluatedAt": "2026-12-01T09:34:28.065Z",
+  "evaluatedAt": "2026-12-01T15:06:36.570Z",
   "siteHash": "9925c06b157ad26f",
   "pages": [
     "index.html",
@@ -13,7 +13,196 @@
     "contact.html",
     "services.html"
   ],
-  "lighthouse": [],
+  "lighthouse": [
+    {
+      "page": "index.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 2552.739,
+        "fcpMs": 1443.111,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1443.111
+      },
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "category": "performance"
+        },
+        {
+          "id": "cumulative-layout-shift",
+          "title": "Cumulative Layout Shift",
+          "category": "performance"
+        },
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 562.291,
+        "fcpMs": 453.903,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 453.903
+      },
+      "failedAudits": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "about.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 86,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1953.055,
+        "fcpMs": 1442.901,
+        "cls": 0.254,
+        "tbtMs": 0,
+        "speedIndexMs": 1442.901
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "about.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 482.944,
+        "fcpMs": 451.847,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 451.847
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "contact.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1447.643,
+        "fcpMs": 1447.643,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1447.643
+      },
+      "failedAudits": [
+        {
+          "id": "cumulative-layout-shift",
+          "title": "Cumulative Layout Shift",
+          "category": "performance"
+        }
+      ]
+    },
+    {
+      "page": "contact.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 449.454,
+        "fcpMs": 449.454,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 449.454
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "services.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1445.813,
+        "fcpMs": 1444.54,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1444.54
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "services.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 453.315,
+        "fcpMs": 453.126,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 453.126
+      },
+      "failedAudits": []
+    }
+  ],
   "axe": {
     "axeVersion": "4.14.0",
     "widths": [

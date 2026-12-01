@@ -5,7 +5,7 @@
   "tool": "radialpulse-rt126-r1",
   "generated": "2026-12-01",
   "notes": "runtime 126, request from benchmark-brief-request.py",
-  "evaluatedAt": "2026-12-01T11:33:36.710Z",
+  "evaluatedAt": "2026-12-01T14:23:41.664Z",
   "siteHash": "7920b9d1ace6fc8c",
   "pages": [
     "index.html",
@@ -13,7 +13,168 @@
     "contact.html",
     "services.html"
   ],
-  "lighthouse": [],
+  "lighthouse": [
+    {
+      "page": "index.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1653.646,
+        "fcpMs": 1448.863,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1448.863
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "index.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 460.29,
+        "fcpMs": 460.29,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 460.29
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "about.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1455.03,
+        "fcpMs": 1455.03,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1455.03
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "about.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 462.04,
+        "fcpMs": 462.04,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 462.04
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "contact.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1459.048,
+        "fcpMs": 1459.048,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1459.048
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "contact.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 458.288,
+        "fcpMs": 458.288,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 458.288
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "services.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1802.295,
+        "fcpMs": 1450.317,
+        "cls": 0.002,
+        "tbtMs": 0,
+        "speedIndexMs": 1450.317
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "services.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 455.4,
+        "fcpMs": 455.4,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 455.4
+      },
+      "failedAudits": []
+    }
+  ],
   "axe": {
     "axeVersion": "4.14.0",
     "widths": [

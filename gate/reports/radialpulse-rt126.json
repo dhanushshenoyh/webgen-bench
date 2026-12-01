@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "evaluatedAt": "2026-12-01T12:02:17.123Z",
+  "evaluatedAt": "2026-12-01T15:45:18.962Z",
   "regression": [
     "html-errors now fails in 3 generations (0 in baseline)",
     "reflow now fails in 2 generations (0 in baseline)"

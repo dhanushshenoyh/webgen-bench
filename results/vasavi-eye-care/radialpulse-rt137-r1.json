@@ -5,7 +5,7 @@
   "tool": "radialpulse-rt137-r1",
   "generated": "2026-12-01",
   "notes": "runtime 137, request from benchmark-brief-request.py",
-  "evaluatedAt": "2026-12-01T17:56:27.354Z",
+  "evaluatedAt": "2026-12-01T19:19:17.802Z",
   "siteHash": "34f357f72d9c1b21",
   "pages": [
     "index.html",
@@ -17,7 +17,424 @@
     "te-index.html",
     "te-services.html"
   ],
-  "lighthouse": [],
+  "lighthouse": [
+    {
+      "page": "index.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 98,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 2253.543,
+        "fcpMs": 1420.016,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1420.016
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 542.194,
+        "fcpMs": 425.493,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 425.493
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "about.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 1653.372,
+        "fcpMs": 1419.044,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1419.044
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "about.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 427.398,
+        "fcpMs": 427.398,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 427.398
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "contact.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 90
+      },
+      "metrics": {
+        "lcpMs": 1418.854,
+        "fcpMs": 1418.854,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1418.854
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "contact.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 90
+      },
+      "metrics": {
+        "lcpMs": 424.837,
+        "fcpMs": 424.837,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 424.837
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "services.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 1417.508,
+        "fcpMs": 1417.508,
+        "cls": 0.02,
+        "tbtMs": 0,
+        "speedIndexMs": 1417.508
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "services.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 431.659,
+        "fcpMs": 431.659,
+        "cls": 0.003,
+        "tbtMs": 0,
+        "speedIndexMs": 431.659
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "te-about.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 1653.466,
+        "fcpMs": 1418.779,
+        "cls": 0.001,
+        "tbtMs": 0,
+        "speedIndexMs": 1418.779
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "te-about.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 431.421,
+        "fcpMs": 431.421,
+        "cls": 0.002,
+        "tbtMs": 0,
+        "speedIndexMs": 431.421
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "te-contact.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 90
+      },
+      "metrics": {
+        "lcpMs": 1433.566,
+        "fcpMs": 1433.566,
+        "cls": 0.001,
+        "tbtMs": 0,
+        "speedIndexMs": 1433.566
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "te-contact.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 90
+      },
+      "metrics": {
+        "lcpMs": 426.55,
+        "fcpMs": 426.55,
+        "cls": 0.001,
+        "tbtMs": 0,
+        "speedIndexMs": 426.55
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "te-index.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 2401.881,
+        "fcpMs": 1567.057,
+        "cls": 0.022,
+        "tbtMs": 0,
+        "speedIndexMs": 1567.057
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "te-index.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 582.574,
+        "fcpMs": 470.383,
+        "cls": 0.015,
+        "tbtMs": 0,
+        "speedIndexMs": 470.383
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "te-services.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 1570.039,
+        "fcpMs": 1570.039,
+        "cls": 0.019,
+        "tbtMs": 0,
+        "speedIndexMs": 1570.039
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    },
+    {
+      "page": "te-services.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 91
+      },
+      "metrics": {
+        "lcpMs": 481.548,
+        "fcpMs": 481.548,
+        "cls": 0.002,
+        "tbtMs": 0,
+        "speedIndexMs": 481.548
+      },
+      "failedAudits": [
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "category": "seo"
+        }
+      ]
+    }
+  ],
   "axe": {
     "axeVersion": "4.14.0",
     "widths": [

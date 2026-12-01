@@ -5,7 +5,7 @@
   "tool": "radialpulse-rt131-r1",
   "generated": "2026-12-01",
   "notes": "runtime 131, request from benchmark-brief-request.py",
-  "evaluatedAt": "2026-12-01T15:47:48.913Z",
+  "evaluatedAt": "2026-12-01T16:45:00.847Z",
   "siteHash": "730146322685a363",
   "pages": [
     "index.html",
@@ -13,7 +13,174 @@
     "contact.html",
     "services.html"
   ],
-  "lighthouse": [],
+  "lighthouse": [
+    {
+      "page": "index.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1652.946,
+        "fcpMs": 1442.112,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1442.112
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "index.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 452.451,
+        "fcpMs": 452.451,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 452.451
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "about.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1652.113,
+        "fcpMs": 1441.485,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1441.485
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "about.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 451.802,
+        "fcpMs": 451.802,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 451.802
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "contact.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1442.544,
+        "fcpMs": 1442.544,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1442.544
+      },
+      "failedAudits": [
+        {
+          "id": "cumulative-layout-shift",
+          "title": "Cumulative Layout Shift",
+          "category": "performance"
+        }
+      ]
+    },
+    {
+      "page": "contact.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 450.681,
+        "fcpMs": 450.681,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 450.681
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "services.html",
+      "formFactor": "mobile",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1441.786,
+        "fcpMs": 1440.995,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1440.995
+      },
+      "failedAudits": []
+    },
+    {
+      "page": "services.html",
+      "formFactor": "desktop",
+      "runs": 5,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 524.86,
+        "fcpMs": 455.353,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 455.353
+      },
+      "failedAudits": []
+    }
+  ],
   "axe": {
     "axeVersion": "4.14.0",
     "widths": [

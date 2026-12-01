@@ -1,12 +1,13 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
+import { SiteHeader } from "@/components/site-header";
+import { useState } from "react";
 import raw from "@/data/results.json";
+import { AGREEMENT, ITEMS } from "@/lib/questionnaires";
 
-type Criterion = { key: string; label: string; question: string; anchors: Record<string, string> };
 const data = raw as unknown as {
   briefs: Record<string, { id: string; title: string; prompt: string }>;
-  rubric: { criteria: Criterion[] };
   panel: Record<string, { anonId: string; pages: string[] }[]>;
 };
 const ROLES = [
@@ -32,7 +33,7 @@ export function RatePanel() {
   const briefIds = Object.keys(data.panel);
   const [briefId] = useState(briefIds[0]);
   const [order, setOrder] = useState<{ anonId: string; pages: string[] }[]>([]);
-  const [step, setStep] = useState(-1);
+  const [step, setStepState] = useState(-1);
   const [role, setRole] = useState("");
   const [initials, setInitials] = useState("");
   const [scores, setScores] = useState<Record<string, Record<string, number>>>({});
@@ -42,16 +43,15 @@ export function RatePanel() {
   const [device, setDevice] = useState<"desktop" | "phone">("desktop");
   const [status, setStatus] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [error, setError] = useState("");
-  const criteria = data.rubric.criteria;
   const brief = data.briefs[briefId];
-
-  useEffect(() => { setOrder(shuffle(data.panel[briefId] ?? [])); }, [briefId]);
-  useEffect(() => { setPage("index.html"); }, [step]);
+  const siteCount = data.panel[briefId]?.length ?? 0;
+  const setStep = (next: number) => { setStepState(next); setPage("index.html"); };
+  const start = () => { setOrder(shuffle(data.panel[briefId] ?? [])); setStep(0); };
 
   const site = step >= 0 && step < order.length ? order[step] : null;
   const letter = (anonId: string) => LETTERS[order.findIndex((s) => s.anonId === anonId)] ?? "?";
-  const complete = (anonId: string) => criteria.every((c) => scores[anonId]?.[c.key]);
-  const allComplete = useMemo(() => order.length > 0 && order.every((s) => complete(s.anonId)), [order, scores]);
+  const complete = (anonId: string) => ITEMS.every((item) => scores[anonId]?.[item.key]);
+  const allComplete = order.length > 0 && order.every((s) => complete(s.anonId));
 
   async function submit() {
     setStatus("sending");
@@ -73,19 +73,19 @@ export function RatePanel() {
       <main className="mx-auto grid max-w-2xl gap-4 px-4 py-16">
         <h1 className="text-3xl font-semibold tracking-tight">Thank you</h1>
         <p className="text-muted-foreground">Your ratings were saved. They are combined with other raters&apos; scores; individual submissions are not shown.</p>
-        <a href="/" className="w-fit rounded-md border px-4 py-2 text-sm hover:bg-muted">See the results</a>
+        <Link href="/" className="w-fit rounded-md border px-4 py-2 text-sm hover:bg-muted">See the results</Link>
       </main>
     );
   }
 
   return (
     <>
-    <div className="wb-hero text-white"><div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-5 sm:px-6"><a href="/" className="wb-display flex items-center gap-2 text-lg font-bold tracking-tight"><svg aria-hidden viewBox="0 0 24 24" className="size-6"><rect x="2" y="4" width="20" height="3" rx="1.5" fill="#ffd23f" /><rect x="2" y="10.5" width="14" height="3" rx="1.5" fill="#ff5e3a" /><rect x="2" y="17" width="17" height="3" rx="1.5" fill="#16b39e" /></svg>webgen-bench</a><a href="/" className="text-sm text-white/75 hover:text-white">Back to results</a></div></div>
+    <SiteHeader current="rate" />
     <main className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-10 sm:px-6">
       <header className="grid gap-3">
-                <h1 className="wb-display text-4xl font-extrabold tracking-tight text-balance">Rate {order.length} clinic websites</h1>
+                <h1 className="wb-display text-4xl font-extrabold tracking-tight text-balance">Rate {siteCount} clinic websites</h1>
         <p className="max-w-3xl text-muted-foreground">
-          Each website was built by a different AI tool from the same brief. The tools are hidden and the order is random. Browse each site, then score it on its own. It takes about 5 minutes per site.
+          Each website was built by a different AI tool from the same brief. The tools are hidden and the order is random. Browse each site, then answer two short published questionnaires about it: VisAWI-S on visual appeal and UEQ-S on the experience. It takes about 5 minutes per site.
         </p>
       </header>
 
@@ -110,7 +110,7 @@ export function RatePanel() {
             <span className="font-medium">Initials (optional)</span>
             <input id="initials" value={initials} maxLength={8} onChange={(e) => setInitials(e.target.value)} className="w-32 rounded-md border bg-background px-3 py-1.5" />
           </label>
-          <button disabled={!role || order.length === 0} onClick={() => setStep(0)} className="w-fit rounded-md bg-[var(--wb-ink)] px-5 py-2.5 text-sm font-semibold text-white rounded-full disabled:opacity-40">Start rating</button>
+          <button disabled={!role || siteCount === 0} onClick={start} className="w-fit rounded-md bg-[var(--wb-ink)] px-5 py-2.5 text-sm font-semibold text-white rounded-full disabled:opacity-40">Start rating</button>
         </section>
       )}
 
@@ -136,23 +136,42 @@ export function RatePanel() {
                 className="mx-auto block h-[70vh] w-full bg-white" style={{ maxWidth: device === "phone" ? 390 : "100%" }} />
             </div>
           </div>
-          <form className="grid content-start gap-4" onSubmit={(e) => { e.preventDefault(); step < order.length - 1 ? setStep(step + 1) : setStep(order.length); }}>
-            {criteria.map((c) => (
-              <fieldset key={c.key} className="grid gap-1.5">
-                <legend className="text-sm font-medium">{c.label}</legend>
-                <p className="text-xs text-muted-foreground">{c.question}</p>
-                <div className="flex gap-1.5">
-                  {[1, 2, 3, 4, 5].map((n) => (
-                    <label key={n} title={c.anchors[String(n)] ?? ""} className={`flex h-9 w-9 cursor-pointer items-center justify-center rounded-md border text-sm tabular-nums ${scores[site.anonId]?.[c.key] === n ? "border-foreground bg-foreground text-background" : "hover:bg-muted"}`}>
-                      <input type="radio" className="sr-only" name={`${site.anonId}-${c.key}`} value={n} checked={scores[site.anonId]?.[c.key] === n}
-                        onChange={() => setScores((prev) => ({ ...prev, [site.anonId]: { ...prev[site.anonId], [c.key]: n } }))} />
-                      {n}
-                    </label>
-                  ))}
+          <form className="grid content-start gap-4" onSubmit={(e) => { e.preventDefault(); setStep(step < order.length - 1 ? step + 1 : order.length); }}>
+            <fieldset className="grid gap-3">
+              <legend className="text-sm font-semibold">How much do you agree?</legend>
+              {ITEMS.filter((item) => item.instrument === "visawi-s").map((item) => item.instrument === "visawi-s" && (
+                <div key={item.key} role="radiogroup" aria-label={item.statement} className="grid gap-1.5">
+                  <p className="text-sm">{item.statement}</p>
+                  <div className="flex gap-1">
+                    {AGREEMENT.map((label, i) => (
+                      <label key={label} title={label} className={`flex h-9 w-9 cursor-pointer items-center justify-center rounded-md border text-sm tabular-nums ${scores[site.anonId]?.[item.key] === i + 1 ? "border-foreground bg-foreground text-background" : "hover:bg-muted"}`}>
+                        <input type="radio" className="sr-only" name={`${site.anonId}-${item.key}`} value={i + 1} aria-label={label} checked={scores[site.anonId]?.[item.key] === i + 1}
+                          onChange={() => setScores((prev) => ({ ...prev, [site.anonId]: { ...prev[site.anonId], [item.key]: i + 1 } }))} />
+                        {i + 1}
+                      </label>
+                    ))}
+                  </div>
                 </div>
-                <p className="text-[11px] text-muted-foreground">1: {c.anchors["1"]} · 5: {c.anchors["5"]}</p>
-              </fieldset>
-            ))}
+              ))}
+              <p className="text-[11px] text-muted-foreground">1 is strongly disagree, 4 is neutral, 7 is strongly agree.</p>
+            </fieldset>
+            <fieldset className="grid gap-3">
+              <legend className="text-sm font-semibold">This website is</legend>
+              {ITEMS.filter((item) => item.instrument === "ueq-s").map((item) => item.instrument === "ueq-s" && (
+                <div key={item.key} role="radiogroup" aria-label={`${item.left} to ${item.right}`} className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-2 text-sm">
+                  <span className="text-right text-muted-foreground">{item.left}</span>
+                  <span className="flex gap-1">
+                    {[1, 2, 3, 4, 5, 6, 7].map((n) => (
+                      <label key={n} className={`flex h-7 w-7 cursor-pointer items-center justify-center rounded-full border ${scores[site.anonId]?.[item.key] === n ? "border-foreground bg-foreground" : "hover:bg-muted"}`}>
+                        <input type="radio" className="sr-only" name={`${site.anonId}-${item.key}`} value={n} aria-label={`${n} of 7, from ${item.left} to ${item.right}`} checked={scores[site.anonId]?.[item.key] === n}
+                          onChange={() => setScores((prev) => ({ ...prev, [site.anonId]: { ...prev[site.anonId], [item.key]: n } }))} />
+                      </label>
+                    ))}
+                  </span>
+                  <span className="text-muted-foreground">{item.right}</span>
+                </div>
+              ))}
+            </fieldset>
             <label className="grid gap-1 text-sm" htmlFor={`comment-${site.anonId}`}>
               <span className="font-medium">Anything else? (optional)</span>
               <textarea id={`comment-${site.anonId}`} rows={3} maxLength={600} value={comments[site.anonId] ?? ""} onChange={(e) => setComments((prev) => ({ ...prev, [site.anonId]: e.target.value }))} className="rounded-md border bg-background px-3 py-2" />

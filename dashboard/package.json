@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "collect": "node scripts/collect.mjs"
+    "collect": "node --import tsx scripts/collect.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

@@ -29,8 +29,8 @@ Every site is served by the same local static server, so hosting differences do 
 
 - **Absolute rubric per site:** each site is scored on its own against a fixed checklist, using screenshots at desktop, tablet and phone widths. The method follows ArtifactsBench (Tencent Hunyuan, 2025), which reported over 90% agreement with human experts.
 - **Several judges:** models from different vendors (currently Claude and GPT). A judge from the same vendor as a tool's own model is reported separately. Agreement between judges is reported as Krippendorff's alpha. Gemini was dropped as a judge on 2026-12-01: it gave near-identical high scores to every site, so it added no signal.
-- **Supporting signal only:** model-judge scores never gate a build and are not the headline. Design claims rest on outside instruments: Aalto Interface Metrics (computational visual complexity and colour measures, run unchanged from the published code), and the standard VisAWI-S, UEQ-S and SUS questionnaires for people.
-- **Blind human panel:** raters see sites without tool names, in random order, and score them with the 4-item VisAWI-S visual aesthetics scale plus a short task check. Pairwise preferences are combined with a Bradley–Terry model with confidence intervals, the method used by Arena.
+- **Supporting signal only:** model-judge scores never gate a build and are not the headline. Design claims rest on outside instruments: the published VisAWI-S (Moshagen and Thielsch, 2013) and UEQ-S (Schrepp et al., 2017) questionnaires, which the `/rate` panel uses unchanged, and Aalto Interface Metrics (visual complexity and colour measures, to be run unchanged from the published code; not yet integrated). SUS needs people to complete tasks, so it is planned for moderated sessions.
+- **Blind human panel:** raters see sites without tool names, in random order, and answer VisAWI-S (4 items) and UEQ-S (8 items) for each, then pick the one they would choose. Preferences will be combined with a Bradley–Terry model with confidence intervals, the method used by Arena.
 
 ## 4. Held-out briefs and repeated runs
 

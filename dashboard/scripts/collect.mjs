@@ -1,13 +1,14 @@
 // Copies benchmark results into the dashboard as one compact JSON file.
 import { cp, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
+import { hardFailures } from "../../runner/gate.ts";
 
 const root = new URL("../../", import.meta.url).pathname;
 const briefs = {};
 for (const file of await readdir(join(root, "briefs"))) {
   if (!file.endsWith(".json")) continue;
   const brief = JSON.parse(await readFile(join(root, "briefs", file), "utf8"));
-  briefs[brief.id] = { id: brief.id, title: brief.title, version: brief.version, prompt: brief.prompt, requiredPages: brief.requiredPages, requiredFacts: brief.requiredFacts, heldOut: Boolean(brief.heldOut) };
+  briefs[brief.id] = { id: brief.id, title: brief.title, version: brief.version, prompt: brief.prompt, requiredPages: brief.requiredPages, requiredFacts: brief.requiredFacts, heldOut: Boolean(brief.heldOut), difficulty: brief.difficulty ?? null };
 }
 
 const avg = (values) => {
@@ -38,6 +39,9 @@ for (const brief of await readdir(join(root, "results")).catch(() => [])) {
   for (const file of await readdir(join(root, "results", brief))) {
     if (!file.endsWith(".json") || file === "design.json" || file.endsWith(".functional.json")) continue;
     const result = JSON.parse(await readFile(join(root, "results", brief, file), "utf8"));
+    const functionalRaw = await readFile(join(root, "results", brief, file.replace(/\.json$/, ".functional.json")), "utf8").then(JSON.parse).catch(() => null);
+    // Every stored site is published so the dashboard can open it; blind rating uses the separate anonymous copies.
+    await cp(join(root, "sites", `${brief}--${result.tool}`), new URL(`../public/sites/${brief}--${result.tool}/`, import.meta.url), { recursive: true }).catch(() => {});
     const lighthouse = {};
     for (const formFactor of ["mobile", "desktop"]) {
       const rows = result.lighthouse.filter((row) => row.formFactor === formFactor);
@@ -68,11 +72,12 @@ for (const brief of await readdir(join(root, "results")).catch(() => [])) {
       validator: { name: result.validator.validator, errors: result.validator.errors, warnings: result.validator.warnings,
         top: [...new Map(result.validator.messages.filter((m) => m.type === "error").map((m) => [m.message, m])).values()].slice(0, 8).map((m) => ({ page: m.page, message: m.message })) },
       content: result.content,
-      functional: await readFile(join(root, "results", brief, file.replace(/\.json$/, ".functional.json")), "utf8").then((t) => { const f = JSON.parse(t); return { score: f.score, engines: f.engines, byCategory: f.byCategory, checks: f.checks }; }).catch(() => null),
+      functional: functionalRaw && { score: functionalRaw.score, engines: functionalRaw.engines, byCategory: functionalRaw.byCategory, checks: functionalRaw.checks },
+      hardFailures: hardFailures(result, functionalRaw),
     });
   }
 }
 
 await mkdir(new URL("../src/data/", import.meta.url), { recursive: true });
-await writeFile(new URL("../src/data/results.json", import.meta.url), JSON.stringify({ collectedAt: new Date().toISOString(), briefs, runs, design, rubric: { id: rubric.id, criteria: rubric.criteria }, panel }, null, 2));
+await writeFile(new URL("../src/data/results.json", import.meta.url), JSON.stringify({ collectedAt: new Date().toISOString(), briefs, runs, design, gate: { sets: JSON.parse(await readFile(join(root, "gate", "sets.json"), "utf8")), baselines: Object.fromEntries(await Promise.all((await readdir(join(root, "gate"))).filter((f) => f.startsWith("baseline-")).map(async (f) => [f.slice(9, -5), JSON.parse(await readFile(join(root, "gate", f), "utf8")).label]))) }, rubric: { id: rubric.id, criteria: rubric.criteria }, panel }, null, 2));
 console.log(`collected ${runs.length} runs across ${Object.keys(briefs).length} briefs`);

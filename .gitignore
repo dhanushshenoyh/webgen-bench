@@ -4,3 +4,5 @@ dashboard/.next/
 dashboard/out/
 dashboard/next-env.d.ts
 .DS_Store
+dashboard/public/sites/*--*/
+.cache/

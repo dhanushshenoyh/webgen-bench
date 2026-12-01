@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SiteHeader } from "@/components/site-header";
 
 export const metadata: Metadata = { title: "What we check · webgen-bench", description: "Every check in webgen-bench, the standard it comes from, and what is not covered." };
 
@@ -77,15 +78,9 @@ export default function Page() {
   const count = (s: keyof typeof STATUS) => all.filter((c) => c.status === s).length;
   return (
     <>
+      <SiteHeader current="coverage" />
       <div className="wb-hero text-white">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-5 sm:px-6">
-          <a href="/" className="wb-display flex items-center gap-2 text-lg font-bold tracking-tight">
-            <svg aria-hidden viewBox="0 0 24 24" className="size-6"><rect x="2" y="4" width="20" height="3" rx="1.5" fill="#ffd23f" /><rect x="2" y="10.5" width="14" height="3" rx="1.5" fill="#ff5e3a" /><rect x="2" y="17" width="17" height="3" rx="1.5" fill="#16b39e" /></svg>
-            webgen-bench
-          </a>
-          <a href="/" className="text-sm text-white/75 hover:text-white">Back to results</a>
-        </div>
-        <div className="mx-auto grid max-w-6xl gap-4 px-4 pb-14 pt-6 sm:px-6">
+        <div className="mx-auto grid max-w-6xl gap-4 px-4 pb-14 pt-12 sm:px-6">
           <h1 className="wb-display text-[clamp(2rem,4.6vw,3.6rem)] font-extrabold leading-tight tracking-tight">What we check, and what we don&apos;t</h1>
           <p className="max-w-3xl text-lg text-white/75">
             Coverage is organised by the ISO/IEC 25010:2023 software quality model, tested the way W3C WCAG-EM 2.0 recommends, across the browser engines GOV.UK guidance calls for, with brief-derived task tests modelled on WebGen-Bench (NeurIPS 2025).

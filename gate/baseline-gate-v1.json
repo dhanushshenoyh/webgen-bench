@@ -1,93 +1,89 @@
 {
   "set": "gate-v1",
-  "label": "radialpulse-rt125",
+  "label": "radialpulse-rt137",
   "total": 12,
-  "passed": 8,
-  "passRate": 0.6666666666666666,
+  "passed": 10,
+  "passRate": 0.8333333333333334,
   "generations": [
     {
       "brief": "little-steps",
-      "run": "radialpulse-rt125-r1",
+      "run": "radialpulse-rt137-r1",
       "passed": true,
       "failures": []
     },
     {
       "brief": "little-steps",
-      "run": "radialpulse-rt125-r2",
+      "run": "radialpulse-rt137-r2",
       "passed": true,
       "failures": []
     },
     {
       "brief": "stride-physio",
-      "run": "radialpulse-rt125-r1",
+      "run": "radialpulse-rt137-r1",
       "passed": true,
       "failures": []
     },
     {
       "brief": "stride-physio",
-      "run": "radialpulse-rt125-r2",
+      "run": "radialpulse-rt137-r2",
+      "passed": false,
+      "failures": [
+        "reflow"
+      ]
+    },
+    {
+      "brief": "sunrise-dental",
+      "run": "radialpulse-rt137-r1",
       "passed": true,
       "failures": []
     },
     {
       "brief": "sunrise-dental",
-      "run": "radialpulse-rt125-r1",
-      "passed": true,
-      "failures": []
-    },
-    {
-      "brief": "sunrise-dental",
-      "run": "radialpulse-rt125-r2",
+      "run": "radialpulse-rt137-r2",
       "passed": true,
       "failures": []
     },
     {
       "brief": "harbour-dental",
-      "run": "radialpulse-rt125-r1",
-      "passed": true,
-      "failures": []
+      "run": "radialpulse-rt137-r1",
+      "passed": false,
+      "failures": [
+        "html-errors"
+      ]
     },
     {
       "brief": "harbour-dental",
-      "run": "radialpulse-rt125-r2",
+      "run": "radialpulse-rt137-r2",
       "passed": true,
       "failures": []
     },
     {
       "brief": "saffron-table",
-      "run": "radialpulse-rt125-r1",
-      "passed": false,
-      "failures": [
-        "generation-missing"
-      ]
+      "run": "radialpulse-rt137-r1",
+      "passed": true,
+      "failures": []
     },
     {
       "brief": "saffron-table",
-      "run": "radialpulse-rt125-r2",
-      "passed": false,
-      "failures": [
-        "task-menu"
-      ]
+      "run": "radialpulse-rt137-r2",
+      "passed": true,
+      "failures": []
     },
     {
       "brief": "vasavi-eye-care",
-      "run": "radialpulse-rt125-r1",
-      "passed": false,
-      "failures": [
-        "generation-missing"
-      ]
+      "run": "radialpulse-rt137-r1",
+      "passed": true,
+      "failures": []
     },
     {
       "brief": "vasavi-eye-care",
-      "run": "radialpulse-rt125-r2",
-      "passed": false,
-      "failures": [
-        "generation-missing"
-      ]
+      "run": "radialpulse-rt137-r2",
+      "passed": true,
+      "failures": []
     }
   ],
   "failuresByCheck": {
-    "generation-missing": 3,
-    "task-menu": 1
+    "reflow": 1,
+    "html-errors": 1
   }
 }

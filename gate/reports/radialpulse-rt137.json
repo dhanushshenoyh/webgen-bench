@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "evaluatedAt": "2026-12-01T18:17:48.441Z",
+  "regression": [],
+  "set": "gate-v1",
+  "label": "radialpulse-rt137",
+  "total": 12,
+  "passed": 10,
+  "passRate": 0.8333333333333334,
+  "generations": [
+    {
+      "brief": "little-steps",
+      "run": "radialpulse-rt137-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "little-steps",
+      "run": "radialpulse-rt137-r2",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "stride-physio",
+      "run": "radialpulse-rt137-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "stride-physio",
+      "run": "radialpulse-rt137-r2",
+      "passed": false,
+      "failures": [
+        "reflow"
+      ]
+    },
+    {
+      "brief": "sunrise-dental",
+      "run": "radialpulse-rt137-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "sunrise-dental",
+      "run": "radialpulse-rt137-r2",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "harbour-dental",
+      "run": "radialpulse-rt137-r1",
+      "passed": false,
+      "failures": [
+        "html-errors"
+      ]
+    },
+    {
+      "brief": "harbour-dental",
+      "run": "radialpulse-rt137-r2",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "saffron-table",
+      "run": "radialpulse-rt137-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "saffron-table",
+      "run": "radialpulse-rt137-r2",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "vasavi-eye-care",
+      "run": "radialpulse-rt137-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "vasavi-eye-care",
+      "run": "radialpulse-rt137-r2",
+      "passed": true,
+      "failures": []
+    }
+  ],
+  "failuresByCheck": {
+    "reflow": 1,
+    "html-errors": 1
+  }
+}

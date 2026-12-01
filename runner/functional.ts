@@ -163,6 +163,8 @@ async function engineChecks(engine: EngineName, origin: string, pages: string[])
         const wide = await t.page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
         if (wide > 2) overflow.push(`${p}@${width}px +${wide}px`);
         // Clipping the page edge hides overflow from scrollWidth, so also look for readable text cut off at the viewport edge.
+        // Measured after entrance animations settle, since a sliding element is off-screen only for a moment.
+        await t.page.waitForTimeout(1000);
         const cut = await t.page.evaluate(() => {
           const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
           for (let node = walker.nextNode(); node; node = walker.nextNode()) {
@@ -173,9 +175,17 @@ async function engineChecks(engine: EngineName, origin: string, pages: string[])
             range.selectNodeContents(node);
             const box = range.getBoundingClientRect();
             if (!box.width || !box.height || (box.left >= -2 && box.right <= window.innerWidth + 2)) continue;
-            // Skip links and similar controls sit wholly off-screen, absolutely positioned, until focused; that is intended.
+            // Intended patterns, not lost content: skip links and screen-reader-only text are positioned wholly off-screen,
+            // and text inside a sideways-scrolling region (a card strip) is reached by scrolling that region.
             const offCanvas = box.right <= 0 || box.left >= window.innerWidth || box.bottom <= 0;
-            if (offCanvas && parent.closest("a, button") && ["absolute", "fixed"].includes(getComputedStyle(parent.closest("a, button")!).position)) continue;
+            let positioned = false;
+            let scrollable = false;
+            for (let element: Element | null = parent; element && element !== document.body; element = element.parentElement) {
+              const style = getComputedStyle(element);
+              if (style.position === "absolute") positioned = true;
+              if (["auto", "scroll"].includes(style.overflowX) && element.scrollWidth > element.clientWidth) { scrollable = true; break; }
+            }
+            if ((offCanvas && positioned) || scrollable) continue;
             return node.textContent.trim().slice(0, 30);
           }
           return null;

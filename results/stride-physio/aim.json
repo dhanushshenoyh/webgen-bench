@@ -3,7 +3,7 @@
   "tool": "Aalto Interface Metrics",
   "commit": "89cee07f5809a7fb26d11d16822ed0738318b377",
   "screenshot": "home page, first 1280 x 800 screen, reduced motion",
-  "evaluatedAt": "2026-12-01T14:29:25.475Z",
+  "evaluatedAt": "2026-12-01T17:50:35.189Z",
   "sites": {
     "radialpulse-rt125-r1": {
       "pngFileSize": 484706,
@@ -41,6 +41,24 @@
       "luminanceSd": 75.70321908271177,
       "colorfulness": 36.273892847069945
     },
+    "radialpulse-rt131-r1": {
+      "pngFileSize": 366261,
+      "contourDensity": 0.039490234375,
+      "figureGroundContrast": 0.6650140977443609,
+      "subbandEntropy": 3.1033635219025277,
+      "featureCongestion": 4.994000645701199,
+      "luminanceSd": 59.63525016642768,
+      "colorfulness": 25.165797461811472
+    },
+    "radialpulse-rt131-r2": {
+      "pngFileSize": 332255,
+      "contourDensity": 0.038533203125,
+      "figureGroundContrast": 0.5918809734949257,
+      "subbandEntropy": 3.008503982601832,
+      "featureCongestion": 5.022879497845083,
+      "luminanceSd": 94.30198760778804,
+      "colorfulness": 28.13983406142169
+    },
     "replit-r1": {
       "pngFileSize": 868485,
       "contourDensity": 0.046912109375,
@@ -51,13 +69,13 @@
       "colorfulness": 46.79425957665808
     },
     "replit-r2": {
-      "pngFileSize": 1081276,
-      "contourDensity": 0.047853515625,
-      "figureGroundContrast": 0.4721162377994677,
-      "subbandEntropy": 3.8429095054992026,
-      "featureCongestion": 6.286089093759031,
-      "luminanceSd": 71.14624916108019,
-      "colorfulness": 43.87743439100742
+      "pngFileSize": 1081278,
+      "contourDensity": 0.0478505859375,
+      "figureGroundContrast": 0.47136700875205484,
+      "subbandEntropy": 3.8430213670289826,
+      "featureCongestion": 6.283795163121216,
+      "luminanceSd": 71.13843186238466,
+      "colorfulness": 43.89171608233863
     }
   }
 }

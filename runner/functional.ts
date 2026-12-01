@@ -172,7 +172,11 @@ async function engineChecks(engine: EngineName, origin: string, pages: string[])
             const range = document.createRange();
             range.selectNodeContents(node);
             const box = range.getBoundingClientRect();
-            if (box.width && box.height && (box.left < -2 || box.right > window.innerWidth + 2)) return node.textContent.trim().slice(0, 30);
+            if (!box.width || !box.height || (box.left >= -2 && box.right <= window.innerWidth + 2)) continue;
+            // Skip links and similar controls sit wholly off-screen, absolutely positioned, until focused; that is intended.
+            const offCanvas = box.right <= 0 || box.left >= window.innerWidth || box.bottom <= 0;
+            if (offCanvas && parent.closest("a, button") && ["absolute", "fixed"].includes(getComputedStyle(parent.closest("a, button")!).position)) continue;
+            return node.textContent.trim().slice(0, 30);
           }
           return null;
         });

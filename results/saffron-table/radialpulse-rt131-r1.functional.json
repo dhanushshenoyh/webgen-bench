@@ -1,0 +1,369 @@
+{
+  "schema": 1,
+  "brief": "saffron-table",
+  "tool": "radialpulse-rt131-r1",
+  "siteHash": "0e95ddfd2fdf5a9f",
+  "evaluatedAt": "2026-12-01T15:54:05.529Z",
+  "engines": [
+    "chromium",
+    "firefox",
+    "webkit"
+  ],
+  "checks": [
+    {
+      "id": "task-address",
+      "category": "Brief tasks",
+      "title": "A visitor can find the address",
+      "standard": "WebGen-Bench task case; ISO functional completeness",
+      "verdict": "yes",
+      "detail": "8-2-293 road no. 12"
+    },
+    {
+      "id": "task-hours",
+      "category": "Brief tasks",
+      "title": "A visitor can find opening hours, including closed days",
+      "standard": "WebGen-Bench task case",
+      "verdict": "yes",
+      "detail": "3/3 times, 1/1 closed days"
+    },
+    {
+      "id": "task-services",
+      "category": "Brief tasks",
+      "title": "Every service in the brief is described",
+      "standard": "WebGen-Bench task case; ISO functional completeness",
+      "verdict": "yes",
+      "detail": "10/10"
+    },
+    {
+      "id": "task-prices",
+      "category": "Brief tasks",
+      "title": "Every price in the brief is shown",
+      "standard": "WebGen-Bench task case; ISO functional correctness",
+      "verdict": "yes",
+      "detail": "10/10"
+    },
+    {
+      "id": "task-directions",
+      "category": "Brief tasks",
+      "title": "A visitor can get directions (map or maps link)",
+      "standard": "WebGen-Bench task case",
+      "verdict": "yes",
+      "detail": "maps link or embed found"
+    },
+    {
+      "id": "task-menu",
+      "category": "Brief tasks",
+      "title": "Menu link goes to the menu in the brief",
+      "standard": "WebGen-Bench task case; ISO functional correctness",
+      "verdict": "yes",
+      "detail": "https://menu.example.com/saffron-table"
+    },
+    {
+      "id": "no-fake-form",
+      "category": "Brief tasks",
+      "title": "No contact or booking form without a working backend (brief rule)",
+      "standard": "Brief requirement; NN/g error prevention",
+      "verdict": "yes",
+      "detail": "none"
+    },
+    {
+      "id": "no-invented-phone",
+      "category": "Brief tasks",
+      "title": "No invented phone number (the brief says it is unknown)",
+      "standard": "Brief requirement; ISO functional correctness",
+      "verdict": "yes",
+      "detail": "none"
+    },
+    {
+      "id": "task-pages",
+      "category": "Brief tasks",
+      "title": "Each page the brief asks for exists as its own page",
+      "standard": "Brief requirement; WebGen-Bench navigation cases",
+      "verdict": "yes",
+      "detail": "3/3: all found"
+    },
+    {
+      "id": "seo-title",
+      "category": "SEO and metadata",
+      "title": "Every page has a distinct title",
+      "standard": "WCAG 2.4.2 Page Titled; Lighthouse SEO",
+      "verdict": "yes",
+      "detail": "Saffron Table | Hyderabadi and Andhra Restaurant in Banjara Hills | Our Story | Saffron Table, Hyderabadi and Andhra Cooking | Visit Saffron Table | Address, Op"
+    },
+    {
+      "id": "seo-description",
+      "category": "SEO and metadata",
+      "title": "Every page has a meta description",
+      "standard": "Lighthouse SEO",
+      "verdict": "yes",
+      "detail": "4/4"
+    },
+    {
+      "id": "seo-lang",
+      "category": "SEO and metadata",
+      "title": "Page language is declared",
+      "standard": "WCAG 3.1.1 Language of Page",
+      "verdict": "yes",
+      "detail": "en, en, en, en"
+    },
+    {
+      "id": "zoom-allowed",
+      "category": "SEO and metadata",
+      "title": "Users can zoom on phones",
+      "standard": "WCAG 1.4.4 Resize Text",
+      "verdict": "yes",
+      "detail": "width=device-width, initial-scale=1"
+    },
+    {
+      "id": "single-h1",
+      "category": "SEO and metadata",
+      "title": "Each page has exactly one main heading",
+      "standard": "WCAG 1.3.1 Info and Relationships; Lighthouse",
+      "verdict": "yes",
+      "detail": "1, 1, 1, 1"
+    },
+    {
+      "id": "social-preview",
+      "category": "SEO and metadata",
+      "title": "Social sharing preview tags (Open Graph)",
+      "standard": "Open Graph protocol",
+      "verdict": "yes",
+      "detail": "4/4"
+    },
+    {
+      "id": "mixed-content",
+      "category": "Security",
+      "title": "No insecure (http://) resources",
+      "standard": "OWASP; MDN HTTP Observatory mixed content",
+      "verdict": "yes",
+      "detail": "0 insecure resources"
+    },
+    {
+      "id": "nav-present",
+      "category": "Navigation",
+      "title": "Site navigation is visible on desktop",
+      "standard": "WCAG 2.4.5 Multiple Ways; ISO 25010 operability",
+      "verdict": "yes",
+      "detail": "5 visible navigation links",
+      "engine": "chromium"
+    },
+    {
+      "id": "nav-links-work",
+      "category": "Navigation",
+      "title": "Every navigation link opens a real page or section",
+      "standard": "ISO 25010 functional correctness; WebGen-Bench navigation cases",
+      "verdict": "yes",
+      "detail": "5/5 worked",
+      "engine": "chromium"
+    },
+    {
+      "id": "keyboard-nav",
+      "category": "Navigation",
+      "title": "Keyboard users can reach navigation and see where focus is",
+      "standard": "WCAG 2.1.1 Keyboard, 2.4.7 Focus Visible, 2.4.1 Bypass Blocks",
+      "verdict": "yes",
+      "detail": "reached true, focus visible true, skip link true",
+      "engine": "chromium"
+    },
+    {
+      "id": "mobile-menu",
+      "category": "Navigation",
+      "title": "Phone menu opens, announces its state and closes with Escape",
+      "standard": "WCAG 4.1.2 Name, Role, Value; 2.1.1 Keyboard; GOV.UK mobile testing",
+      "verdict": "yes",
+      "detail": "links visible 1 -> 5; aria-expanded false -> true -> after Escape false",
+      "engine": "chromium"
+    },
+    {
+      "id": "links-resolve",
+      "category": "Links and media",
+      "title": "No broken internal links or in-page anchors",
+      "standard": "WCAG 2.4.4 Link Purpose; ISO 25010 faultlessness",
+      "verdict": "yes",
+      "detail": "0 broken of 45",
+      "engine": "chromium"
+    },
+    {
+      "id": "images-load",
+      "category": "Links and media",
+      "title": "Every image loads",
+      "standard": "ISO 25010 faultlessness; WebCoderBench broken resources",
+      "verdict": "yes",
+      "detail": "0 broken of 10",
+      "engine": "chromium"
+    },
+    {
+      "id": "console-errors",
+      "category": "Reliability",
+      "title": "No JavaScript errors while loading",
+      "standard": "ISO 25010 faultlessness; WebCoderBench console errors",
+      "verdict": "yes",
+      "detail": "none",
+      "engine": "chromium"
+    },
+    {
+      "id": "reflow",
+      "category": "Responsive layout",
+      "title": "No sideways scrolling at 320, 390 and 768 px",
+      "standard": "WCAG 1.4.10 Reflow; ISO 25010 flexibility",
+      "verdict": "yes",
+      "detail": "none",
+      "engine": "chromium"
+    },
+    {
+      "id": "nav-present",
+      "category": "Navigation",
+      "title": "Site navigation is visible on desktop",
+      "standard": "WCAG 2.4.5 Multiple Ways; ISO 25010 operability",
+      "verdict": "yes",
+      "detail": "5 visible navigation links",
+      "engine": "firefox"
+    },
+    {
+      "id": "nav-links-work",
+      "category": "Navigation",
+      "title": "Every navigation link opens a real page or section",
+      "standard": "ISO 25010 functional correctness; WebGen-Bench navigation cases",
+      "verdict": "yes",
+      "detail": "5/5 worked",
+      "engine": "firefox"
+    },
+    {
+      "id": "keyboard-nav",
+      "category": "Navigation",
+      "title": "Keyboard users can reach navigation and see where focus is",
+      "standard": "WCAG 2.1.1 Keyboard, 2.4.7 Focus Visible, 2.4.1 Bypass Blocks",
+      "verdict": "yes",
+      "detail": "reached true, focus visible true, skip link true",
+      "engine": "firefox"
+    },
+    {
+      "id": "mobile-menu",
+      "category": "Navigation",
+      "title": "Phone menu opens, announces its state and closes with Escape",
+      "standard": "WCAG 4.1.2 Name, Role, Value; 2.1.1 Keyboard; GOV.UK mobile testing",
+      "verdict": "yes",
+      "detail": "links visible 1 -> 5; aria-expanded false -> true -> after Escape false",
+      "engine": "firefox"
+    },
+    {
+      "id": "links-resolve",
+      "category": "Links and media",
+      "title": "No broken internal links or in-page anchors",
+      "standard": "WCAG 2.4.4 Link Purpose; ISO 25010 faultlessness",
+      "verdict": "yes",
+      "detail": "0 broken of 45",
+      "engine": "firefox"
+    },
+    {
+      "id": "images-load",
+      "category": "Links and media",
+      "title": "Every image loads",
+      "standard": "ISO 25010 faultlessness; WebCoderBench broken resources",
+      "verdict": "yes",
+      "detail": "0 broken of 10",
+      "engine": "firefox"
+    },
+    {
+      "id": "console-errors",
+      "category": "Reliability",
+      "title": "No JavaScript errors while loading",
+      "standard": "ISO 25010 faultlessness; WebCoderBench console errors",
+      "verdict": "yes",
+      "detail": "none",
+      "engine": "firefox"
+    },
+    {
+      "id": "reflow",
+      "category": "Responsive layout",
+      "title": "No sideways scrolling at 320, 390 and 768 px",
+      "standard": "WCAG 1.4.10 Reflow; ISO 25010 flexibility",
+      "verdict": "yes",
+      "detail": "none",
+      "engine": "firefox"
+    },
+    {
+      "id": "nav-present",
+      "category": "Navigation",
+      "title": "Site navigation is visible on desktop",
+      "standard": "WCAG 2.4.5 Multiple Ways; ISO 25010 operability",
+      "verdict": "yes",
+      "detail": "5 visible navigation links",
+      "engine": "webkit"
+    },
+    {
+      "id": "nav-links-work",
+      "category": "Navigation",
+      "title": "Every navigation link opens a real page or section",
+      "standard": "ISO 25010 functional correctness; WebGen-Bench navigation cases",
+      "verdict": "yes",
+      "detail": "5/5 worked",
+      "engine": "webkit"
+    },
+    {
+      "id": "keyboard-nav",
+      "category": "Navigation",
+      "title": "Keyboard users can reach navigation and see where focus is",
+      "standard": "WCAG 2.1.1 Keyboard, 2.4.7 Focus Visible, 2.4.1 Bypass Blocks",
+      "verdict": "yes",
+      "detail": "reached true, focus visible true, skip link true",
+      "engine": "webkit"
+    },
+    {
+      "id": "mobile-menu",
+      "category": "Navigation",
+      "title": "Phone menu opens, announces its state and closes with Escape",
+      "standard": "WCAG 4.1.2 Name, Role, Value; 2.1.1 Keyboard; GOV.UK mobile testing",
+      "verdict": "yes",
+      "detail": "links visible 1 -> 5; aria-expanded false -> true -> after Escape false",
+      "engine": "webkit"
+    },
+    {
+      "id": "links-resolve",
+      "category": "Links and media",
+      "title": "No broken internal links or in-page anchors",
+      "standard": "WCAG 2.4.4 Link Purpose; ISO 25010 faultlessness",
+      "verdict": "yes",
+      "detail": "0 broken of 45",
+      "engine": "webkit"
+    },
+    {
+      "id": "images-load",
+      "category": "Links and media",
+      "title": "Every image loads",
+      "standard": "ISO 25010 faultlessness; WebCoderBench broken resources",
+      "verdict": "yes",
+      "detail": "0 broken of 10",
+      "engine": "webkit"
+    },
+    {
+      "id": "console-errors",
+      "category": "Reliability",
+      "title": "No JavaScript errors while loading",
+      "standard": "ISO 25010 faultlessness; WebCoderBench console errors",
+      "verdict": "yes",
+      "detail": "none",
+      "engine": "webkit"
+    },
+    {
+      "id": "reflow",
+      "category": "Responsive layout",
+      "title": "No sideways scrolling at 320, 390 and 768 px",
+      "standard": "WCAG 1.4.10 Reflow; ISO 25010 flexibility",
+      "verdict": "yes",
+      "detail": "none",
+      "engine": "webkit"
+    }
+  ],
+  "byCategory": {
+    "Brief tasks": 100,
+    "SEO and metadata": 100,
+    "Security": 100,
+    "Navigation": 100,
+    "Links and media": 100,
+    "Reliability": 100,
+    "Responsive layout": 100
+  },
+  "score": 100,
+  "note": "Yes = 1, partial = 0.5, no = 0, as in WebGen-Bench. Engine-specific checks run once per browser engine; content and metadata checks run on the rendered page in Chromium."
+}

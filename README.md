@@ -12,7 +12,7 @@ Give several AI website builders the same brief, keep every output, and score ea
 | HTML conformance | W3C Nu HTML Checker (offline) |
 | Brief coverage | required pages and facts from the brief |
 
-Design quality is scored blind by AI judges from three vendors against `rubric/design-v1.json` (`pnpm bench design`), and by people on the dashboard's `/rate` page.
+Design quality is scored blind by AI judges from two vendors (a supporting signal, never a gate) against `rubric/design-v1.json` (`pnpm bench design`), and by people on the dashboard's `/rate` page.
 
 ## Run a benchmark
 

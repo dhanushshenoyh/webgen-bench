@@ -4,8 +4,7 @@
   "rubric": "design-v1",
   "judges": [
     "anthropic/claude-opus-5.5",
-    "openai/gpt-5.5",
-    "google/gemini-3.1-pro-preview"
+    "openai/gpt-5.5"
   ],
   "evaluatedAt": "2026-11-27T16:44:58.412Z",
   "sites": {
@@ -125,49 +124,6 @@
             "output": 1216,
             "costUsd": 0.114635
           }
-        },
-        {
-          "judge": "google/gemini-3.1-pro-preview",
-          "scores": {
-            "hierarchy": 4,
-            "typography": 5,
-            "color": 5,
-            "layout": 4,
-            "spacing": 4,
-            "imagery": 5,
-            "mobile": 4,
-            "consistency": 5,
-            "polish": 4,
-            "fit": 5
-          },
-          "notes": {
-            "hierarchy": "The visual hierarchy is generally strong and guides the eye logically, though tight spacing in the mobile footer slightly blurs the grouping of links.",
-            "typography": "The typography is distinctive, highly readable, and maintains a consistent, deliberate scale across all breakpoints.",
-            "color": "The palette is confident, coherent, and perfectly suited to a medical clinic, providing excellent contrast and a calming tone.",
-            "layout": "Layouts are varied and balanced, successfully adapting the source inspiration, though the side-by-side cards on the Contact page lack equal height.",
-            "spacing": "Spacing is mostly consistent and establishes a good rhythm, but minor padding imbalances in lists and tight mobile footer gaps detract slightly.",
-            "imagery": "The selected images are high-quality, relevant to the clinic's services, and beautifully integrated into the rounded-corner layout.",
-            "mobile": "The mobile layout is thoughtfully composed and comfortable to use, with only minor spacing refinements needed in the footer.",
-            "consistency": "The visual language, including components, colors, and typography, is exceptionally coherent across both pages and all screen sizes.",
-            "polish": "The design is very clean and professional overall, though a few minor details like card heights and list padding could be refined.",
-            "fit": "The design perfectly captures the required professional and reassuring tone, and handles the requested placeholders gracefully."
-          },
-          "strengths": [
-            "The color palette is cohesive, calming, and highly appropriate for a healthcare setting, providing excellent contrast for readability.",
-            "The typography system is well-defined, using scale and weight effectively to establish a clear visual hierarchy across all screen sizes.",
-            "The adaptation to mobile is deliberate and well-executed, ensuring that complex desktop layouts stack logically and remain easy to interact with.",
-            "The builder successfully implemented graceful placeholders for missing information (like hours and phone number) without breaking the design or sounding unprofessional."
-          ],
-          "issues": [
-            "On the desktop Contact page, the 'Where to find us' and 'How to get in touch' cards are placed side-by-side but have unequal heights, disrupting the horizontal balance.",
-            "In the 'Three visits you can ask about' list on the Contact page, the vertical padding within each row appears slightly unbalanced, with more space below the link than above the title.",
-            "In the mobile footer, the vertical spacing between the section headings (e.g., 'PAGES') and their corresponding links is very tight, making the groupings feel slightly cramped."
-          ],
-          "usage": {
-            "input": 17620,
-            "output": 5157,
-            "costUsd": 0.097124
-          }
         }
       ],
       "errors": []
@@ -286,56 +242,14 @@
             "output": 1162,
             "costUsd": 0.043895
           }
-        },
-        {
-          "judge": "google/gemini-3.1-pro-preview",
-          "scores": {
-            "hierarchy": 5,
-            "typography": 5,
-            "color": 5,
-            "layout": 5,
-            "spacing": 5,
-            "imagery": 5,
-            "mobile": 4,
-            "consistency": 5,
-            "polish": 4,
-            "fit": 5
-          },
-          "notes": {
-            "hierarchy": "The use of scale, color, and layout creates an unmistakable reading order and clear focal points on every screen.",
-            "typography": "The pairing of a refined serif for headings with a clean sans-serif for body text is highly readable and sets a premium tone.",
-            "color": "The soft purple and beige palette is calming and appropriate, with darker tones providing excellent contrast for text and interactive elements.",
-            "layout": "Sections are varied and well-balanced, using columns and cards effectively to organize complex information without feeling cluttered.",
-            "spacing": "There is a rigorous and consistent spacing system that gives the content room to breathe and establishes a clear rhythm.",
-            "imagery": "The custom vector illustrations are high-quality, fit the clinic's approachable tone, and are perfectly integrated into the layouts.",
-            "mobile": "While the visible mobile components are beautifully adapted, the apparent omission of key sections in the homepage flow slightly impacts the overall experience.",
-            "consistency": "The visual language is flawlessly maintained across all pages, components, and screen sizes.",
-            "polish": "The design is extremely refined overall, though minor details like text-based arrows and default link underlines offer slight room for improvement.",
-            "fit": "The design perfectly captures the required tone and handles the brief's constraints regarding missing information with elegance and clarity."
-          },
-          "strengths": [
-            "The color palette and typography establish a highly professional, calming, and trustworthy tone perfectly suited for a medical practice.",
-            "The requirement for 'graceful placeholders' is executed brilliantly, using styled cards that clearly communicate missing information without looking like errors.",
-            "Custom illustrations and a rigorous spacing system create a cohesive, premium visual language across all viewports."
-          ],
-          "issues": [
-            "The mobile homepage screenshots omit the 'Preparing for a visit' and main CTA sections, creating an abrupt jump in the user journey.",
-            "The 'Full visit preparation ->' link uses a basic text arrow (hyphen and greater-than sign) rather than a polished vector icon.",
-            "Footer navigation links rely on default browser underlines that sit tight against the text, missing a final touch of typographic refinement."
-          ],
-          "usage": {
-            "input": 17620,
-            "output": 6799,
-            "costUsd": 0.116828
-          }
         }
       ],
       "errors": []
     }
   },
   "agreement": {
-    "allJudges": -0.13461538461538458,
-    "withoutAnthropic": -0.2297297297297296
+    "allJudges": -0.09718670076726355,
+    "withoutAnthropic": null
   },
   "note": "Each site is scored on its own (absolute), from screenshots, with tool names hidden. Radial Pulse generates with an Anthropic model, so scores are also reported without the Anthropic judge."
 }

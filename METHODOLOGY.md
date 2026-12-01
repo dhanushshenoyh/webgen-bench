@@ -28,7 +28,8 @@ Every site is served by the same local static server, so hosting differences do 
 ## 3. Design quality (rubric and people) — in progress
 
 - **Absolute rubric per site:** each site is scored on its own against a fixed checklist, using screenshots at desktop, tablet and phone widths. The method follows ArtifactsBench (Tencent Hunyuan, 2025), which reported over 90% agreement with human experts.
-- **Several judges:** three models from different vendors. A judge from the same vendor as a tool's own model is reported separately. Agreement between judges is reported as Krippendorff's alpha.
+- **Several judges:** models from different vendors (currently Claude and GPT). A judge from the same vendor as a tool's own model is reported separately. Agreement between judges is reported as Krippendorff's alpha. Gemini was dropped as a judge on 2026-12-01: it gave near-identical high scores to every site, so it added no signal.
+- **Supporting signal only:** model-judge scores never gate a build and are not the headline. Design claims rest on outside instruments: Aalto Interface Metrics (computational visual complexity and colour measures, run unchanged from the published code), and the standard VisAWI-S, UEQ-S and SUS questionnaires for people.
 - **Blind human panel:** raters see sites without tool names, in random order, and score them with the 4-item VisAWI-S visual aesthetics scale plus a short task check. Pairwise preferences are combined with a Bradley–Terry model with confidence intervals, the method used by Arena.
 
 ## 4. Held-out briefs and repeated runs
@@ -37,7 +38,7 @@ Briefs marked `heldOut` were written after the generator under test was last tun
 
 ## 5. Headline metric and build gate
 
-The headline number is the share of generations, across a fixed set of held-out briefs (`gate/sets.json`), that pass every hard check: all brief facts present, no serious or critical axe-core violations, no HTML errors, and no failed or partial result on any hard functional check (navigation, phone menu, keyboard, links, images, console errors, reflow, every brief task, titles, language, zoom, one main heading, no insecure resources). Meta descriptions and Open Graph tags are reported but do not gate. A generation that fails to produce a site counts as a failure.
+The headline number is the share of generations, across a fixed set of held-out briefs (`gate/sets.json`), that pass every hard check: all brief facts present, no serious or critical axe-core violations, no HTML errors, and no failed or partial result on any hard functional check (navigation, phone menu, keyboard, links, images, console errors, reflow including readable text pushed off-screen, every brief task, titles, language, zoom, one main heading, no insecure resources). Meta descriptions and Open Graph tags are reported but do not gate. A generation that fails to produce a site counts as a failure.
 
 `pnpm bench gate --tool <run prefix>` computes it and compares it with the stored baseline. It reports a regression, and exits with an error, when the pass count drops by more than one generation, or when a hard check that never failed in the baseline fails in more than one generation. The one-generation allowance absorbs normal run-to-run variation; it is not a significance test.
 

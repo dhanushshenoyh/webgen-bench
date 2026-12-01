@@ -162,6 +162,21 @@ async function engineChecks(engine: EngineName, origin: string, pages: string[])
         const t = await open(browser, pageUrl(origin, p), width);
         const wide = await t.page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
         if (wide > 2) overflow.push(`${p}@${width}px +${wide}px`);
+        // Clipping the page edge hides overflow from scrollWidth, so also look for readable text cut off at the viewport edge.
+        const cut = await t.page.evaluate(() => {
+          const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+          for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+            const parent = node.parentElement;
+            if (!node.textContent?.trim() || !parent || parent.closest("[aria-hidden=true],script,style,noscript")) continue;
+            if (!parent.checkVisibility({ opacityProperty: true, visibilityProperty: true }) || getComputedStyle(parent).position === "fixed") continue;
+            const range = document.createRange();
+            range.selectNodeContents(node);
+            const box = range.getBoundingClientRect();
+            if (box.width && box.height && (box.left < -2 || box.right > window.innerWidth + 2)) return node.textContent.trim().slice(0, 30);
+          }
+          return null;
+        });
+        if (cut) overflow.push(`${p}@${width}px text off-screen "${cut}"`);
         await t.close();
       }
     }

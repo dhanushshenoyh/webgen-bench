@@ -69,7 +69,7 @@ async function run() {
   }
 }
 
-const DEFAULT_JUDGES = ["anthropic/claude-opus-5.5", "openai/gpt-5.5", "google/gemini-3.1-pro-preview"];
+const DEFAULT_JUDGES = ["anthropic/claude-opus-5.5", "openai/gpt-5.5"];
 
 /** Scores every stored site for a brief with several judge models on the design rubric, blind and absolute. */
 async function design() {

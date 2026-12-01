@@ -41,7 +41,8 @@ async function run() {
     const reuse = previous?.siteHash === siteHash && previous?.lighthouseUrl === "root" && previous?.lighthouse?.length && previous.lighthouse[0].runs === runs;
     const lighthouse = reuse ? previous.lighthouse : [];
     if (reuse) console.log("  lighthouse: reusing results for identical site files");
-    for (const page of reuse ? [] : pages) {
+    else if (runs === 0) console.log("  lighthouse: skipped (--runs 0)");
+    for (const page of reuse || runs === 0 ? [] : pages) {
       for (const formFactor of ["mobile", "desktop"] as const) {
         lighthouse.push({ page, ...(await runLighthouse(pageUrl(server.origin, page), formFactor, runs)) });
         console.log(`  lighthouse ${page} ${formFactor} done`);

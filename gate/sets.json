@@ -1,7 +1,14 @@
 {
   "gate-v1": {
     "note": "Held-out briefs for the build gate. Never used to tune a generator. Demo Clinic A is a tuning brief and is excluded.",
-    "briefs": ["little-steps", "stride-physio", "sunrise-dental", "harbour-dental", "saffron-table", "vasavi-eye-care"],
-    "runs": 1
+    "briefs": [
+      "little-steps",
+      "stride-physio",
+      "sunrise-dental",
+      "harbour-dental",
+      "saffron-table",
+      "vasavi-eye-care"
+    ],
+    "runs": 2
   }
 }

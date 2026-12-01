@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "evaluatedAt": "2026-12-01T09:41:26.209Z",
+  "regression": [],
+  "set": "gate-v1",
+  "label": "radialpulse-rt125",
+  "total": 12,
+  "passed": 8,
+  "passRate": 0.6666666666666666,
+  "generations": [
+    {
+      "brief": "little-steps",
+      "run": "radialpulse-rt125-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "little-steps",
+      "run": "radialpulse-rt125-r2",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "stride-physio",
+      "run": "radialpulse-rt125-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "stride-physio",
+      "run": "radialpulse-rt125-r2",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "sunrise-dental",
+      "run": "radialpulse-rt125-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "sunrise-dental",
+      "run": "radialpulse-rt125-r2",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "harbour-dental",
+      "run": "radialpulse-rt125-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "harbour-dental",
+      "run": "radialpulse-rt125-r2",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "saffron-table",
+      "run": "radialpulse-rt125-r1",
+      "passed": false,
+      "failures": [
+        "generation-missing"
+      ]
+    },
+    {
+      "brief": "saffron-table",
+      "run": "radialpulse-rt125-r2",
+      "passed": false,
+      "failures": [
+        "task-menu"
+      ]
+    },
+    {
+      "brief": "vasavi-eye-care",
+      "run": "radialpulse-rt125-r1",
+      "passed": false,
+      "failures": [
+        "generation-missing"
+      ]
+    },
+    {
+      "brief": "vasavi-eye-care",
+      "run": "radialpulse-rt125-r2",
+      "passed": false,
+      "failures": [
+        "generation-missing"
+      ]
+    }
+  ],
+  "failuresByCheck": {
+    "generation-missing": 3,
+    "task-menu": 1
+  }
+}

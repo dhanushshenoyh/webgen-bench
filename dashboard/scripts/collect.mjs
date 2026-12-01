@@ -34,6 +34,12 @@ for (const brief of await readdir(join(root, "results")).catch(() => [])) {
   }
 }
 
+const aim = {};
+for (const brief of await readdir(join(root, "results")).catch(() => [])) {
+  const result = JSON.parse(await readFile(join(root, "results", brief, "aim.json"), "utf8").catch(() => "null"));
+  if (result) aim[brief] = { commit: result.commit, screenshot: result.screenshot, sites: result.sites };
+}
+
 const runs = [];
 for (const brief of await readdir(join(root, "results")).catch(() => [])) {
   for (const file of await readdir(join(root, "results", brief))) {
@@ -79,5 +85,5 @@ for (const brief of await readdir(join(root, "results")).catch(() => [])) {
 }
 
 await mkdir(new URL("../src/data/", import.meta.url), { recursive: true });
-await writeFile(new URL("../src/data/results.json", import.meta.url), JSON.stringify({ collectedAt: new Date().toISOString(), briefs, runs, design, gate: { sets: JSON.parse(await readFile(join(root, "gate", "sets.json"), "utf8")), baselines: Object.fromEntries(await Promise.all((await readdir(join(root, "gate"))).filter((f) => f.startsWith("baseline-")).map(async (f) => [f.slice(9, -5), JSON.parse(await readFile(join(root, "gate", f), "utf8")).label]))) }, rubric: { id: rubric.id, criteria: rubric.criteria }, panel }, null, 2));
+await writeFile(new URL("../src/data/results.json", import.meta.url), JSON.stringify({ collectedAt: new Date().toISOString(), briefs, runs, design, aim, gate: { sets: JSON.parse(await readFile(join(root, "gate", "sets.json"), "utf8")), baselines: Object.fromEntries(await Promise.all((await readdir(join(root, "gate"))).filter((f) => f.startsWith("baseline-")).map(async (f) => [f.slice(9, -5), JSON.parse(await readFile(join(root, "gate", f), "utf8")).label]))) }, rubric: { id: rubric.id, criteria: rubric.criteria }, panel }, null, 2));
 console.log(`collected ${runs.length} runs across ${Object.keys(briefs).length} briefs`);

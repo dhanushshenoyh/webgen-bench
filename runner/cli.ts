@@ -2,7 +2,10 @@ import { mkdir, mkdtemp, readFile, readdir, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { createHash } from "node:crypto";
 import { join, resolve } from "node:path";
-import { parseArgs } from "node:util";
+import { parseArgs, promisify } from "node:util";
+import { execFile } from "node:child_process";
+import { chromium } from "playwright-core";
+import { chromePath } from "./browser.ts";
 import { runAxe } from "./axe.ts";
 import { checkBrief, sitePages, type Brief } from "./brief.ts";
 import { runLighthouse } from "./lighthouse.ts";
@@ -17,6 +20,10 @@ const { values, positionals } = parseArgs({
   allowPositionals: true,
   options: { engines: { type: "string", default: "chromium,firefox,webkit" }, judges: { type: "string" }, rubric: { type: "string", default: "design-v1" }, brief: { type: "string" }, tool: { type: "string" }, site: { type: "string" }, runs: { type: "string", default: "5" }, generated: { type: "string" }, notes: { type: "string" }, set: { type: "string", default: "gate-v1" }, label: { type: "string" }, baseline: { type: "string" }, allow: { type: "string", default: "1" }, "write-baseline": { type: "boolean" } },
 });
+
+const execFileAsync = promisify(execFile);
+const AIM_COMMIT = "89cee07f5809a7fb26d11d16822ed0738318b377";
+const AIM_PACKAGES = ["numpy<2", "pillow", "opencv-python-headless<4.11", "scikit-image", "scipy", "pydantic<2", "pyrtools", "loguru", "python-resize-image"];
 
 async function hashDir(dir: string): Promise<string> {
   const hash = createHash("sha256");
@@ -160,7 +167,51 @@ async function gate() {
   if (reasons.length) { for (const reason of reasons) console.error(`  regression: ${reason}`); process.exit(1); }
 }
 
-const commands: Record<string, () => Promise<void>> = { run, design, functional, gate };
+/** Aalto Interface Metrics on the first desktop screen of every stored home page, using AIM's own code at a pinned commit. */
+async function aim() {
+  const dir = resolve(".cache/aim");
+  const head = await new Promise<string>((done) => execFile("git", ["-C", dir, "rev-parse", "HEAD"], (error, out) => done(error ? "" : out.trim())));
+  if (head !== AIM_COMMIT) {
+    await execFileAsync("git", ["clone", "--quiet", "https://github.com/aalto-ui/aim.git", dir]).catch(() => {});
+    await execFileAsync("git", ["-C", dir, "fetch", "--quiet", "origin", AIM_COMMIT]);
+    await execFileAsync("git", ["-C", dir, "checkout", "--quiet", AIM_COMMIT]);
+  }
+  const names = (await readdir("sites")).filter((name) => name.includes("--") && (!values.brief || name.startsWith(`${values.brief}--`))).sort();
+  const shots = await mkdtemp(join(tmpdir(), "wb-aim-"));
+  const manifest: Record<string, string> = {};
+  const browser = await chromium.launch({ executablePath: chromePath(), args: ["--no-sandbox"] });
+  try {
+    for (const name of names) {
+      const server = await serveSite(`sites/${name}`);
+      // AIM's reference data uses 1280 x 800 desktop screenshots of the first screen.
+      const context = await browser.newContext({ viewport: { width: 1280, height: 800 }, reducedMotion: "reduce", deviceScaleFactor: 1 });
+      const page = await context.newPage();
+      await page.goto(`${server.origin}/`, { waitUntil: "load", timeout: 30_000 });
+      await page.waitForTimeout(1500);
+      manifest[name] = join(shots, `${name}.png`);
+      await page.screenshot({ path: manifest[name] });
+      await context.close();
+      await server.close();
+    }
+  } finally {
+    await browser.close();
+  }
+  await writeFile(join(shots, "manifest.json"), JSON.stringify(manifest));
+  const python = ["run", "--quiet", "--python", "3.12", ...AIM_PACKAGES.flatMap((p) => ["--with", p]), "python", "runner/aim.py", dir, join(shots, "manifest.json")];
+  const { stdout } = await execFileAsync("uv", python, { maxBuffer: 64 * 1024 * 1024 });
+  const measured = JSON.parse(stdout) as Record<string, Record<string, number | null>>;
+  const byBrief: Record<string, Record<string, Record<string, number | null>>> = {};
+  for (const [name, metrics] of Object.entries(measured)) {
+    const [brief, tool] = name.split("--");
+    (byBrief[brief] ??= {})[tool] = metrics;
+  }
+  for (const [brief, tools] of Object.entries(byBrief)) {
+    await writeFile(`results/${brief}/aim.json`, JSON.stringify({ schema: 1, tool: "Aalto Interface Metrics", commit: AIM_COMMIT, screenshot: "home page, first 1280 x 800 screen, reduced motion", evaluatedAt: new Date().toISOString(), sites: tools }, null, 2));
+    console.log(`wrote results/${brief}/aim.json (${Object.keys(tools).length} sites)`);
+  }
+}
+
+const commands: Record<string, () => Promise<void>> = { run, design, functional, gate, aim };
 const command = commands[positionals[0] ?? ""];
 if (command) command().catch((error) => { console.error(error); process.exit(1); });
-else console.log("Commands: run, design, functional, gate");
+else console.log("Commands: run, design, functional, gate, aim");

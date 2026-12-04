@@ -183,6 +183,9 @@ async function engineChecks(engine: EngineName, origin: string, pages: string[])
             for (let element: Element | null = parent; element && element !== document.body; element = element.parentElement) {
               const style = getComputedStyle(element);
               if (style.position === "absolute") positioned = true;
+              // Screen-reader-only text: a 1px box that clips its contents is never seen, wherever it sits.
+              const rect = element.getBoundingClientRect();
+              if (rect.width <= 1 && rect.height <= 1 && style.overflow === "hidden") { scrollable = true; break; }
               if (["auto", "scroll"].includes(style.overflowX) && element.scrollWidth > element.clientWidth) { scrollable = true; break; }
             }
             if ((offCanvas && positioned) || scrollable) continue;

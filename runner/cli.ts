@@ -18,7 +18,7 @@ import { judgeSite, krippendorffAlpha, type Rubric, type Verdict } from "./judge
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { engines: { type: "string", default: "chromium,firefox,webkit" }, judges: { type: "string" }, rubric: { type: "string", default: "design-v1" }, brief: { type: "string" }, tool: { type: "string" }, site: { type: "string" }, runs: { type: "string", default: "5" }, generated: { type: "string" }, notes: { type: "string" }, set: { type: "string", default: "gate-v1" }, label: { type: "string" }, baseline: { type: "string" }, allow: { type: "string", default: "1" }, "write-baseline": { type: "boolean" } },
+  options: { engines: { type: "string", default: "chromium,firefox,webkit" }, judges: { type: "string" }, rubric: { type: "string", default: "design-v1" }, brief: { type: "string" }, tool: { type: "string" }, site: { type: "string" }, runs: { type: "string", default: "5" }, generated: { type: "string" }, notes: { type: "string" }, set: { type: "string", default: "gate-v1" }, label: { type: "string" }, baseline: { type: "string" }, allow: { type: "string", default: "1" }, "write-baseline": { type: "boolean" }, only: { type: "string" } },
 });
 
 const execFileAsync = promisify(execFile);
@@ -80,11 +80,11 @@ const DEFAULT_JUDGES = ["anthropic/claude-opus-5.5", "openai/gpt-5.5"];
 
 /** Scores every stored site for a brief with several judge models on the design rubric, blind and absolute. */
 async function design() {
-  if (!values.brief) throw new Error("Usage: pnpm bench design --brief <id> [--judges a,b,c] [--rubric design-v1]");
+  if (!values.brief) throw new Error("Usage: pnpm bench design --brief <id> [--judges a,b,c] [--rubric design-v1] [--only toolPrefix,toolPrefix]");
   const brief = JSON.parse(await readFile(`briefs/${values.brief}.json`, "utf8")) as Brief;
   const rubric = JSON.parse(await readFile(`rubric/${values.rubric}.json`, "utf8")) as Rubric;
   const judges = values.judges?.split(",").map((judge) => judge.trim()).filter(Boolean) ?? DEFAULT_JUDGES;
-  const tools = (await readdir("sites")).filter((name) => name.startsWith(`${brief.id}--`)).map((name) => name.slice(brief.id.length + 2)).sort();
+  const tools = (await readdir("sites")).filter((name) => name.startsWith(`${brief.id}--`)).map((name) => name.slice(brief.id.length + 2)).filter((tool) => !values.only || values.only.split(",").some((prefix) => tool.startsWith(prefix.trim()))).sort();
   type SiteDesign = { anonId: string; siteHash: string; shots: string[]; verdicts: Verdict[]; errors: string[] };
   const previous = JSON.parse(await readFile(`results/${brief.id}/design.json`, "utf8").catch(() => "{}")) as { rubric?: string; sites?: Record<string, SiteDesign>; judges?: string[] };
   const sites: Record<string, SiteDesign> = {};

@@ -12,9 +12,9 @@ This answers the "different sections" objection: content is fixed by the brief, 
 
 | Check | Tool and version | Standard it reports against | How it is run |
 | --- | --- | --- | --- |
-| Performance, Accessibility, Best Practices, SEO (0–100) | Google Lighthouse 13 | Lighthouse scoring (log-normal curves from HTTP Archive data) | Each page, mobile and desktop, 5 runs, median kept, runs never in parallel |
+| Performance, Accessibility, Best Practices, SEO (0–100) | Google Lighthouse 13 | Lighthouse scoring (log-normal curves from HTTP Archive data) | Each page, mobile and desktop, 5 runs, median kept, runs never in parallel (quick re-scores may use 1 run; the result file records the run count) |
 | Loading and stability (lab) | Lighthouse metrics | Core Web Vitals thresholds: LCP ≤ 2.5 s, CLS ≤ 0.1; TBT as the lab proxy for INP | From the same runs; labelled lab, not field data |
-| Accessibility rules | axe-core 4.14 (Deque) | WCAG 2.0, 2.1, 2.2 at levels A and AA | Each page at 1440 px and 390 px |
+| Accessibility rules | axe-core 4.14 (Deque) | WCAG 2.0, 2.1, 2.2 at levels A and AA | Each page at 1440 px and 390 px, with reduced motion on so animations finish before checking |
 | HTML conformance | W3C Nu HTML Checker (vnu.jar), offline | WHATWG HTML Living Standard | Each page |
 | Brief coverage | webgen-bench (our script) | The brief's required pages and facts | Visible text of all pages |
 | Functional checks: navigation, phone menu, keyboard, links, images, reflow, console errors | WCAG 2.1.1, 2.4.1, 2.4.4, 2.4.7, 4.1.2, 1.4.10; ISO/IEC 25010 | Pass / partial / fail, as in WebGen-Bench | Playwright in Chromium, Firefox and WebKit |
@@ -27,10 +27,12 @@ Every site is served by the same local static server, so hosting differences do 
 
 ## 3. Design quality (rubric and people) — in progress
 
-- **Absolute rubric per site:** each site is scored on its own against a fixed checklist, using screenshots at desktop, tablet and phone widths. The method follows ArtifactsBench (Tencent Hunyuan, 2025), which reported over 90% agreement with human experts.
-- **Several judges:** models from different vendors (currently Claude and GPT). A judge from the same vendor as a tool's own model is reported separately. Agreement between judges is reported as Krippendorff's alpha. Gemini was dropped as a judge on 2026-12-01: it gave near-identical high scores to every site, so it added no signal.
+- **Absolute rubric per site:** each site is scored on its own against a fixed checklist, using full-page screenshots at desktop (1440 px) and phone (390 px) widths. The method follows ArtifactsBench (Tencent Hunyuan, 2025), which reported over 90% agreement with human experts.
+- **Several judges:** models from different vendors (currently Claude Opus 5.5 and GPT-5.5, called through the Vercel AI Gateway; `pnpm bench design` needs `GATEWAY_API_KEY`). A judge from the same vendor as a tool's own model is reported separately. Agreement between judges is reported as Krippendorff's alpha. Gemini was dropped as a judge on 2026-12-01: it gave near-identical high scores to every site, so it added no signal.
 - **Supporting signal only:** model-judge scores never gate a build and are not the headline. Design claims rest on outside instruments: the published VisAWI-S (Moshagen and Thielsch, 2013) and UEQ-S (Schrepp et al., 2017) questionnaires, which the `/rate` panel uses unchanged, and Aalto Interface Metrics (`pnpm bench aim`: seven screenshot-only measures of clutter, contrast and colour, run with AIM's own code at a pinned commit on the first 1280 x 800 screen of each home page; reported as measurements, since AIM sets no pass marks). SUS needs people to complete tasks, so it is planned for moderated sessions.
-- **Blind human panel:** raters see sites without tool names, in random order, and answer VisAWI-S (4 items) and UEQ-S (8 items) for each, then pick the one they would choose. Preferences will be combined with a Bradley–Terry model with confidence intervals, the method used by Arena.
+- **Blind human panel:** raters see sites without tool names, in random order, and answer VisAWI-S (4 items) and UEQ-S (8 items) for each, then pick the one they would choose. Preferences will be combined with a Bradley–Terry model with confidence intervals, the method used by Arena. As of 2026-12-05 no human ratings have been collected yet, so no human design result is reported.
+
+- **Status (2026-12-05):** model judges have scored one gate brief (Little Steps); the other five are pending. AIM has been run on earlier runtimes, not yet on the latest one.
 
 ## 4. Held-out briefs and repeated runs
 
@@ -38,7 +40,7 @@ Briefs marked `heldOut` were written after the generator under test was last tun
 
 ## 5. Headline metric and build gate
 
-The headline number is the share of generations, across a fixed set of held-out briefs (`gate/sets.json`), that pass every hard check: all brief facts present, no serious or critical axe-core violations, no HTML errors, and no failed or partial result on any hard functional check (navigation, phone menu, keyboard, links, images, console errors, reflow including readable text pushed off-screen, every brief task, titles, language, zoom, one main heading, no insecure resources). Meta descriptions and Open Graph tags are reported but do not gate. A generation that fails to produce a site counts as a failure.
+The headline number is the share of generations, across a fixed set of held-out briefs (`gate/sets.json`), that pass every hard check: all brief facts present, no serious or critical axe-core violations, no HTML errors, and no failed or partial result on any hard functional check (navigation, phone menu, keyboard, links, images, console errors, reflow including readable text pushed off-screen (visually hidden screen-reader text, clipped to 1 px, is exempt), every brief task, titles, language, zoom, one main heading, no insecure resources). Meta descriptions and Open Graph tags are reported but do not gate. A generation that fails to produce a site counts as a failure.
 
 `pnpm bench gate --tool <run prefix>` computes it and compares it with the stored baseline. It reports a regression, and exits with an error, when the pass count drops by more than one generation, or when a hard check that never failed in the baseline fails in more than one generation. The one-generation allowance absorbs normal run-to-run variation; it is not a significance test.
 

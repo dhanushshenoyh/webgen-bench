@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "evaluatedAt": "2026-12-04T08:25:54.566Z",
+  "regression": [
+    "pass count 5/12 is below baseline 10/12 minus 1",
+    "axe-serious now fails in 2 generations (0 in baseline)"
+  ],
+  "set": "gate-v1",
+  "label": "radialpulse-rt154kit6",
+  "total": 12,
+  "passed": 5,
+  "passRate": 0.4166666666666667,
+  "generations": [
+    {
+      "brief": "little-steps",
+      "run": "radialpulse-rt154kit6-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "little-steps",
+      "run": "radialpulse-rt154kit6-r2",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "stride-physio",
+      "run": "radialpulse-rt154kit6-r1",
+      "passed": false,
+      "failures": [
+        "axe-serious"
+      ]
+    },
+    {
+      "brief": "stride-physio",
+      "run": "radialpulse-rt154kit6-r2",
+      "passed": false,
+      "failures": [
+        "html-errors"
+      ]
+    },
+    {
+      "brief": "sunrise-dental",
+      "run": "radialpulse-rt154kit6-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "sunrise-dental",
+      "run": "radialpulse-rt154kit6-r2",
+      "passed": false,
+      "failures": [
+        "html-errors"
+      ]
+    },
+    {
+      "brief": "harbour-dental",
+      "run": "radialpulse-rt154kit6-r1",
+      "passed": false,
+      "failures": [
+        "html-errors"
+      ]
+    },
+    {
+      "brief": "harbour-dental",
+      "run": "radialpulse-rt154kit6-r2",
+      "passed": false,
+      "failures": [
+        "axe-serious",
+        "html-errors",
+        "reflow"
+      ]
+    },
+    {
+      "brief": "saffron-table",
+      "run": "radialpulse-rt154kit6-r1",
+      "passed": false,
+      "failures": [
+        "html-errors",
+        "reflow"
+      ]
+    },
+    {
+      "brief": "saffron-table",
+      "run": "radialpulse-rt154kit6-r2",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "vasavi-eye-care",
+      "run": "radialpulse-rt154kit6-r1",
+      "passed": false,
+      "failures": [
+        "console-errors"
+      ]
+    },
+    {
+      "brief": "vasavi-eye-care",
+      "run": "radialpulse-rt154kit6-r2",
+      "passed": true,
+      "failures": []
+    }
+  ],
+  "failuresByCheck": {
+    "axe-serious": 2,
+    "html-errors": 5,
+    "reflow": 2,
+    "console-errors": 1
+  }
+}

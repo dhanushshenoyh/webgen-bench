@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "evaluatedAt": "2026-12-04T16:18:38.522Z",
+  "regression": [
+    "pass count 0/12 is below baseline 10/12 minus 1",
+    "axe-serious now fails in 6 generations (0 in baseline)",
+    "generation-missing now fails in 6 generations (0 in baseline)"
+  ],
+  "set": "gate-v1",
+  "label": "replit",
+  "total": 12,
+  "passed": 0,
+  "passRate": 0,
+  "generations": [
+    {
+      "brief": "little-steps",
+      "run": "replit-r1",
+      "passed": false,
+      "failures": [
+        "axe-serious"
+      ]
+    },
+    {
+      "brief": "little-steps",
+      "run": "replit-r2",
+      "passed": false,
+      "failures": [
+        "axe-serious",
+        "reflow"
+      ]
+    },
+    {
+      "brief": "stride-physio",
+      "run": "replit-r1",
+      "passed": false,
+      "failures": [
+        "axe-serious",
+        "reflow"
+      ]
+    },
+    {
+      "brief": "stride-physio",
+      "run": "replit-r2",
+      "passed": false,
+      "failures": [
+        "axe-serious",
+        "zoom-allowed"
+      ]
+    },
+    {
+      "brief": "sunrise-dental",
+      "run": "replit-r1",
+      "passed": false,
+      "failures": [
+        "axe-serious"
+      ]
+    },
+    {
+      "brief": "sunrise-dental",
+      "run": "replit-r2",
+      "passed": false,
+      "failures": [
+        "axe-serious"
+      ]
+    },
+    {
+      "brief": "harbour-dental",
+      "run": "replit-r1",
+      "passed": false,
+      "failures": [
+        "generation-missing"
+      ]
+    },
+    {
+      "brief": "harbour-dental",
+      "run": "replit-r2",
+      "passed": false,
+      "failures": [
+        "generation-missing"
+      ]
+    },
+    {
+      "brief": "saffron-table",
+      "run": "replit-r1",
+      "passed": false,
+      "failures": [
+        "generation-missing"
+      ]
+    },
+    {
+      "brief": "saffron-table",
+      "run": "replit-r2",
+      "passed": false,
+      "failures": [
+        "generation-missing"
+      ]
+    },
+    {
+      "brief": "vasavi-eye-care",
+      "run": "replit-r1",
+      "passed": false,
+      "failures": [
+        "generation-missing"
+      ]
+    },
+    {
+      "brief": "vasavi-eye-care",
+      "run": "replit-r2",
+      "passed": false,
+      "failures": [
+        "generation-missing"
+      ]
+    }
+  ],
+  "failuresByCheck": {
+    "axe-serious": 6,
+    "reflow": 2,
+    "zoom-allowed": 1,
+    "generation-missing": 6
+  }
+}

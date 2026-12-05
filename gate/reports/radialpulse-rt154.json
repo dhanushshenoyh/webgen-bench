@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "evaluatedAt": "2026-12-04T07:42:08.380Z",
+  "regression": [
+    "pass count 4/12 is below baseline 10/12 minus 1",
+    "axe-serious now fails in 5 generations (0 in baseline)"
+  ],
+  "set": "gate-v1",
+  "label": "radialpulse-rt154",
+  "total": 12,
+  "passed": 4,
+  "passRate": 0.3333333333333333,
+  "generations": [
+    {
+      "brief": "little-steps",
+      "run": "radialpulse-rt154-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "little-steps",
+      "run": "radialpulse-rt154-r2",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "stride-physio",
+      "run": "radialpulse-rt154-r1",
+      "passed": false,
+      "failures": [
+        "axe-serious",
+        "html-errors"
+      ]
+    },
+    {
+      "brief": "stride-physio",
+      "run": "radialpulse-rt154-r2",
+      "passed": false,
+      "failures": [
+        "html-errors",
+        "nav-links-work"
+      ]
+    },
+    {
+      "brief": "sunrise-dental",
+      "run": "radialpulse-rt154-r1",
+      "passed": false,
+      "failures": [
+        "reflow"
+      ]
+    },
+    {
+      "brief": "sunrise-dental",
+      "run": "radialpulse-rt154-r2",
+      "passed": false,
+      "failures": [
+        "html-errors"
+      ]
+    },
+    {
+      "brief": "harbour-dental",
+      "run": "radialpulse-rt154-r1",
+      "passed": false,
+      "failures": [
+        "axe-serious",
+        "html-errors",
+        "reflow"
+      ]
+    },
+    {
+      "brief": "harbour-dental",
+      "run": "radialpulse-rt154-r2",
+      "passed": false,
+      "failures": [
+        "axe-serious",
+        "html-errors",
+        "reflow"
+      ]
+    },
+    {
+      "brief": "saffron-table",
+      "run": "radialpulse-rt154-r1",
+      "passed": false,
+      "failures": [
+        "axe-serious",
+        "html-errors",
+        "reflow"
+      ]
+    },
+    {
+      "brief": "saffron-table",
+      "run": "radialpulse-rt154-r2",
+      "passed": false,
+      "failures": [
+        "axe-serious",
+        "html-errors",
+        "reflow"
+      ]
+    },
+    {
+      "brief": "vasavi-eye-care",
+      "run": "radialpulse-rt154-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "vasavi-eye-care",
+      "run": "radialpulse-rt154-r2",
+      "passed": true,
+      "failures": []
+    }
+  ],
+  "failuresByCheck": {
+    "axe-serious": 5,
+    "html-errors": 7,
+    "nav-links-work": 1,
+    "reflow": 5
+  }
+}

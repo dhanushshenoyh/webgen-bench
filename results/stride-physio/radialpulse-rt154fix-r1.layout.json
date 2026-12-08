@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "brief": "stride-physio",
+  "tool": "radialpulse-rt154fix-r1",
+  "siteHash": "b3428689786ca57d",
+  "evaluatedAt": "2026-12-08T07:43:29.093Z",
+  "widths": [
+    390,
+    1440
+  ],
+  "defects": []
+}

@@ -13,6 +13,7 @@ import { pageUrl, serveSite } from "./serve.ts";
 import { runValidator } from "./validator.ts";
 import { runFunctional, type EngineName } from "./functional.ts";
 import { captureSite } from "./capture.ts";
+import { layoutDefects } from "./layout.ts";
 import { compare, loadGeneration, summarize, type GateSet } from "./gate.ts";
 import { judgeSite, krippendorffAlpha, type Rubric, type Verdict } from "./judge.ts";
 
@@ -148,6 +149,31 @@ async function functional() {
   }
 }
 
+/** Visible layout defects (squeezed columns, overlapping or clipped text, tiny tap targets) at phone and desktop widths. */
+async function layout() {
+  if (!values.brief || !values.tool || !values.site) throw new Error("Usage: pnpm bench layout --brief <id> --tool <name> --site <dir>");
+  const dir = resolve(values.site);
+  const server = await serveSite(dir);
+  const browser = await chromium.launch({ executablePath: chromePath(), args: ["--no-sandbox"] });
+  const defects: string[] = [];
+  try {
+    for (const width of [390, 1440]) for (const page of await sitePages(dir)) {
+      const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: "reduce" });
+      const tab = await context.newPage();
+      await tab.goto(pageUrl(server.origin, page), { waitUntil: "load", timeout: 30_000 }).catch(() => {});
+      await tab.waitForTimeout(1200);
+      for (const defect of await layoutDefects(tab)) defects.push(`${page}@${width}px ${defect}`);
+      await context.close();
+    }
+  } finally {
+    await browser.close();
+    await server.close();
+  }
+  await mkdir(`results/${values.brief}`, { recursive: true });
+  await writeFile(`results/${values.brief}/${values.tool}.layout.json`, JSON.stringify({ schema: 1, brief: values.brief, tool: values.tool, siteHash: await hashDir(dir), evaluatedAt: new Date().toISOString(), widths: [390, 1440], defects }, null, 2));
+  console.log(`  layout: ${defects.length ? defects.length + " defects: " + defects.slice(0, 4).join("; ") : "no defects"}`);
+}
+
 /** Headline metric: share of generations in a fixed held-out set that pass every hard check. Exits 1 on regression. */
 async function gate() {
   if (!values.tool) throw new Error("Usage: pnpm bench gate --tool <run prefix, e.g. radialpulse-b5142269> [--set gate-v1] [--label text] [--baseline gate/baseline-<set>.json] [--allow 1] [--write-baseline]");
@@ -219,7 +245,7 @@ async function aim() {
   }
 }
 
-const commands: Record<string, () => Promise<void>> = { run, design, functional, gate, aim };
+const commands: Record<string, () => Promise<void>> = { run, design, functional, layout, gate, aim };
 const command = commands[positionals[0] ?? ""];
 if (command) command().catch((error) => { console.error(error); process.exit(1); });
-else console.log("Commands: run, design, functional, gate, aim");
+else console.log("Commands: run, design, functional, layout, gate, aim");

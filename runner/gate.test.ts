@@ -11,6 +11,8 @@ test("hard failures", () => {
   assert.deepEqual(hardFailures(run, fn({ reflow: "partial", "task-prices": "no", "task-hours": "na" })), ["reflow", "task-prices"]);
   assert.deepEqual(hardFailures({ ...run, axe: { violations: [{ impact: "serious" }] } }, fn({})), ["axe-serious"]);
   assert.deepEqual(hardFailures(run, null), ["functional-missing"]);
+  assert.deepEqual(hardFailures(run, fn({}), { defects: ["contact.html@390px squeezed text \"Address\""] }), ["layout-defects"]);
+  assert.deepEqual(hardFailures(run, fn({}), { defects: [] }), []);
 });
 
 test("regression rules", () => {

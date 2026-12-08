@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "brief": "sunrise-dental",
+  "tool": "radialpulse-rt137-r1",
+  "siteHash": "63c0031de69c1f6b",
+  "evaluatedAt": "2026-12-08T07:40:05.682Z",
+  "widths": [
+    390,
+    1440
+  ],
+  "defects": [
+    "about.html@390px squeezed text \"Ask about her specialty at your \"",
+    "about.html@390px squeezed text \"Ask us which doctor is best plac\"",
+    "about.html@1440px squeezed text \"Ask about her specialty at your \"",
+    "about.html@1440px squeezed text \"Ask us which doctor is best plac\""
+  ]
+}

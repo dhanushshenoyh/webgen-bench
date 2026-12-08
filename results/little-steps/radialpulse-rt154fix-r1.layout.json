@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "brief": "little-steps",
+  "tool": "radialpulse-rt154fix-r1",
+  "siteHash": "a77d8fb201a7b954",
+  "evaluatedAt": "2026-12-08T07:42:20.306Z",
+  "widths": [
+    390,
+    1440
+  ],
+  "defects": [
+    "index.html@390px clipped text \"AI-generated illustrative image\""
+  ]
+}

@@ -2,8 +2,8 @@
   "set": "gate-v1",
   "label": "radialpulse-rt137",
   "total": 12,
-  "passed": 10,
-  "passRate": 0.8333333333333334,
+  "passed": 9,
+  "passRate": 0.75,
   "generations": [
     {
       "brief": "little-steps",
@@ -34,8 +34,10 @@
     {
       "brief": "sunrise-dental",
       "run": "radialpulse-rt137-r1",
-      "passed": true,
-      "failures": []
+      "passed": false,
+      "failures": [
+        "layout-defects"
+      ]
     },
     {
       "brief": "sunrise-dental",
@@ -84,6 +86,7 @@
   ],
   "failuresByCheck": {
     "reflow": 1,
+    "layout-defects": 1,
     "html-errors": 1
   }
 }

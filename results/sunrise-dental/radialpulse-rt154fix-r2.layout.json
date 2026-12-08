@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "brief": "sunrise-dental",
+  "tool": "radialpulse-rt154fix-r2",
+  "siteHash": "271d07d336f568cd",
+  "evaluatedAt": "2026-12-08T07:44:20.416Z",
+  "widths": [
+    390,
+    1440
+  ],
+  "defects": []
+}

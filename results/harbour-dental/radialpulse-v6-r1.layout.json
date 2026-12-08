@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "brief": "harbour-dental",
+  "tool": "radialpulse-v6-r1",
+  "siteHash": "b539f45898c92386",
+  "evaluatedAt": "2026-12-08T07:45:43.039Z",
+  "widths": [
+    390,
+    1440
+  ],
+  "defects": [
+    "contact.html@390px squeezed text \"Write down what you would like t\"",
+    "contact.html@390px squeezed text \"A short list on your phone or on\"",
+    "contact.html@390px squeezed text \"Bring earlier reports or scans\"",
+    "services.html@390px squeezed text \"Jot down what you would like to \"",
+    "services.html@390px squeezed text \"It helps us to have the full pic\"",
+    "services.html@390px squeezed text \"Bring earlier reports or scans\"",
+    "contact.html@1440px squeezed text \"Write down what you would like t\"",
+    "contact.html@1440px squeezed text \"A short list on your phone or on\"",
+    "contact.html@1440px squeezed text \"Bring earlier reports or scans\"",
+    "contact.html@1440px overlapping text \"Find us on the 2nd Floor of Mari\"",
+    "services.html@1440px squeezed text \"Jot down what you would like to \"",
+    "services.html@1440px squeezed text \"It helps us to have the full pic\"",
+    "services.html@1440px squeezed text \"Bring earlier reports or scans\""
+  ]
+}

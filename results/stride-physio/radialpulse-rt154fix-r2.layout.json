@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "brief": "stride-physio",
+  "tool": "radialpulse-rt154fix-r2",
+  "siteHash": "36db0a8a862224a3",
+  "evaluatedAt": "2026-12-08T07:43:46.295Z",
+  "widths": [
+    390,
+    1440
+  ],
+  "defects": [
+    "index.html@390px overlapping text \"Monday to Saturday / AI-generate\""
+  ]
+}

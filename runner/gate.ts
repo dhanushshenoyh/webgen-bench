@@ -12,7 +12,7 @@ export type GateReport = { set: string; label: string; total: number; passed: nu
 export type GateSet = { briefs: string[]; runs: number };
 
 /** One generation's hard failures from its stored run and functional results; a missing result is itself a failure. */
-export function hardFailures(run: any | null, functional: any | null): string[] {
+export function hardFailures(run: any | null, functional: any | null, layout: any | null = null): string[] {
   if (!run) return ["generation-missing"];
   const out: string[] = [];
   const c = run.content ?? {};
@@ -21,6 +21,8 @@ export function hardFailures(run: any | null, functional: any | null): string[] 
   if (c.forbiddenFound?.length) out.push("content-forbidden");
   if ((run.axe?.violations ?? []).some((v: any) => v.impact === "critical" || v.impact === "serious")) out.push("axe-serious");
   if ((run.validator?.errors ?? 0) > 0) out.push("html-errors");
+  // Layout results exist only for runs scored after the check was added (2026-12-08); older runs are not penalised.
+  if (layout?.defects?.length) out.push("layout-defects");
   if (!functional) out.push("functional-missing");
   else for (const check of functional.checks) if (isHard(check.id) && (check.verdict === "no" || check.verdict === "partial")) out.push(check.id);
   return [...new Set(out)];
@@ -49,6 +51,6 @@ export function compare(current: GateReport, baseline: GateReport | null, allow:
 
 export async function loadGeneration(brief: string, run: string): Promise<Generation> {
   const read = (path: string) => readFile(path, "utf8").then(JSON.parse).catch(() => null);
-  const failures = hardFailures(await read(`results/${brief}/${run}.json`), await read(`results/${brief}/${run}.functional.json`));
+  const failures = hardFailures(await read(`results/${brief}/${run}.json`), await read(`results/${brief}/${run}.functional.json`), await read(`results/${brief}/${run}.layout.json`));
   return { brief, run, passed: failures.length === 0, failures };
 }

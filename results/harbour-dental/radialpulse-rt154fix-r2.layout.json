@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "brief": "harbour-dental",
+  "tool": "radialpulse-rt154fix-r2",
+  "siteHash": "22c50db0bda424f4",
+  "evaluatedAt": "2026-12-08T07:42:03.154Z",
+  "widths": [
+    390,
+    1440
+  ],
+  "defects": [
+    "contact.html@390px squeezed text \"2nd Floor, Marine Tower, Shanmug\"",
+    "contact.html@390px squeezed text \"We do not publish an email addre\"",
+    "contact.html@390px overlapping text \"Address / 2nd Floor, Marine Towe\"",
+    "contact.html@1440px squeezed text \"2nd Floor, Marine Tower, Shanmug\"",
+    "contact.html@1440px squeezed text \"We do not publish an email addre\"",
+    "contact.html@1440px overlapping text \"Address / 2nd Floor, Marine Towe\""
+  ]
+}

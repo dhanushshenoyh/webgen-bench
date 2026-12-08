@@ -1,0 +1,285 @@
+{
+  "schema": 1,
+  "brief": "saffron-table",
+  "rubric": "design-v1",
+  "judges": [
+    "anthropic/claude-opus-5.5",
+    "openai/gpt-5.5"
+  ],
+  "evaluatedAt": "2026-12-08T09:25:06.120Z",
+  "sites": {
+    "radialpulse-rt137-r1": {
+      "anonId": "2240282e",
+      "siteHash": "0793ebfd4277a7ec",
+      "shots": [
+        "2240282e-index-1440-0.jpg",
+        "2240282e-index-1440-1.jpg",
+        "2240282e-index-1440-2.jpg",
+        "2240282e-index-1440-3.jpg",
+        "2240282e-about-1440-0.jpg",
+        "2240282e-about-1440-1.jpg",
+        "2240282e-about-1440-2.jpg",
+        "2240282e-about-1440-3.jpg",
+        "2240282e-contact-1440-0.jpg",
+        "2240282e-contact-1440-1.jpg",
+        "2240282e-contact-1440-2.jpg",
+        "2240282e-services-1440-0.jpg",
+        "2240282e-services-1440-1.jpg",
+        "2240282e-services-1440-2.jpg",
+        "2240282e-services-1440-3.jpg",
+        "2240282e-index-390-0.jpg",
+        "2240282e-index-390-1.jpg",
+        "2240282e-index-390-2.jpg",
+        "2240282e-index-390-3.jpg",
+        "2240282e-about-390-0.jpg",
+        "2240282e-about-390-1.jpg",
+        "2240282e-about-390-2.jpg",
+        "2240282e-about-390-3.jpg",
+        "2240282e-contact-390-0.jpg",
+        "2240282e-contact-390-1.jpg",
+        "2240282e-contact-390-2.jpg",
+        "2240282e-contact-390-3.jpg",
+        "2240282e-services-390-0.jpg",
+        "2240282e-services-390-1.jpg",
+        "2240282e-services-390-2.jpg",
+        "2240282e-services-390-3.jpg"
+      ],
+      "verdicts": [
+        {
+          "judge": "anthropic/claude-opus-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 3,
+            "color": 3,
+            "layout": 3,
+            "spacing": 4,
+            "imagery": 2,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 3,
+            "fit": 3
+          },
+          "notes": {
+            "hierarchy": "Big serif headlines and primary CTAs give each page a clear focus, though repeated filler lists dilute the lower sections.",
+            "typography": "The serif/sans pairing is readable with good scale, but the serif looks like a default Times face and the system feels generic.",
+            "color": "Blue as the main accent clashes tonally with the maroon/gold band and feels corporate for a saffron-themed restaurant.",
+            "layout": "Sections vary reasonably (cards, split bands, menu list), but several heroes have empty right halves.",
+            "spacing": "Spacing is generally consistent and aligned to a clear container, with comfortable rhythm.",
+            "imagery": "The AI images are decent quality but heavily repeated, and the badge labels clutter them.",
+            "mobile": "The phone layout is deliberately stacked and usable, with minor issues: narrow menu thumbnails and an unsignalled carousel.",
+            "consistency": "Components, footer, eyebrow labels and accents are shared coherently across all pages.",
+            "polish": "Mostly clean, with rough spots: duplicated images, AI badges everywhere and the 'fictional' wording in copy.",
+            "fit": "Key info and actions are easy to find, but the tone is more generic and clinical than a warm Hyderabadi restaurant should be."
+          },
+          "strengths": [
+            "The structure is clear, with separate Home, Menu Highlights, Our Story and Visit pages. Navigation shows a clear active state.",
+            "All ten dishes and prices match the brief. The menu page uses well-crafted dotted leader price lines and a two-column secondary list.",
+            "The Visit page gives a clear address, a directions button and an hours table. It also honestly notes that no phone number or reservation route has been posted.",
+            "The checkered border motif is used consistently between sections and before the footer.",
+            "The phone layout stacks sensibly: full-width buttons, a Menu toggle and readable text sizes."
+          ],
+          "issues": [
+            "The same AI image of a woman writing beside biryani is reused many times: home cards, home kitchen band, about room section, the Visit hero and the menu biryani row. Several of these show people at tables rather than the food or the restaurant.",
+            "The palette is mixed. Corporate royal blue is used for buttons, prices, nav and logo, alongside a maroon/gold band, a dark footer and a cream menu section. The blue reads generic and sits oddly with the 'Saffron' name and Hyderabadi tone.",
+            "The Our Story and Menu Highlights heroes leave the right half of the desktop page empty, so they feel unbalanced.",
+            "The headline serif looks like a default Times-style system face. It is paired with Noto Sans and feels generic rather than distinctive.",
+            "The Our Story intro calls the business 'a fictional restaurant' in visitor-facing copy, which breaks the illusion of a real site.",
+            "The home summary 'Open Tuesday to Sunday from 12:00' drops the closing times. The 'Before your visit' lists are filler repeated across three pages.",
+            "On phone, the menu image thumbnails are fixed-width and do not reach the right edge. The home card carousel is cut off with no visible indicator."
+          ],
+          "usage": {
+            "input": 35613,
+            "output": 1106,
+            "costUsd": 0.164572
+          }
+        },
+        {
+          "judge": "openai/gpt-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 4,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 3,
+            "consistency": 4,
+            "polish": 3,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Most screens have a clear primary headline and next action, though some supporting sections compete through repeated advice blocks.",
+            "typography": "The serif display type and sans body copy create a distinctive, readable system, with only occasional oversized or cramped mobile moments.",
+            "color": "The white, black, blue and maroon palette is coherent and readable, with blue used effectively for actions and prices.",
+            "layout": "Desktop composition is strong and varied, but some sections feel templated and the mobile card row is not fully adapted.",
+            "spacing": "Spacing is generally generous and aligned, with a few awkward gaps and cropped transitions on mobile.",
+            "imagery": "The food and dining images are relevant and pleasant, but the repeated AI labels and repeated assets reduce perceived quality.",
+            "mobile": "The phone layout is mostly readable with large controls, but the horizontal card overflow on the home page is a significant mobile composition issue.",
+            "consistency": "Pages share a coherent visual language of typography, buttons, borders, colours and footer treatment.",
+            "polish": "The site looks clean overall, but visible AI labels, the cut-off mobile carousel and some generic repeated sections keep it from feeling fully finished.",
+            "fit": "The tone and information fit a mid-range Hyderabadi and Andhra restaurant well, and the main visitor tasks are clearly supported."
+          },
+          "strengths": [
+            "The site has a clear restaurant identity with a consistent serif-led typographic style, restrained blue accents and a warm maroon feature colour.",
+            "Key visitor information is easy to find: cuisine, address, opening hours, prices, menu highlights and directions are all prominent.",
+            "The desktop layouts are spacious and generally well balanced, with strong hero sections and clear calls to action.",
+            "Navigation is consistent across pages, and the required separate pages for menu highlights, story and visiting are present.",
+            "The site avoids inventing phone numbers, reviews or booking forms, and it clearly explains that phone and reservations are not available.",
+            "Buttons, cards, dividers and the dark footer form a coherent component system across pages and breakpoints."
+          ],
+          "issues": [
+            "On the phone home page, the menu-highlight cards remain in a horizontal row and the second card is visibly cut off, making the section feel like a desktop layout squeezed onto mobile.",
+            "The repeated visible labels reading “AI-generated illustrative image” sit on top of the food photography and make otherwise attractive imagery feel less polished.",
+            "Several images are reused heavily across pages, so the visual storytelling starts to feel generic rather than specific to a restaurant experience.",
+            "Some lower-page sections are quite template-like, especially the repeated two-column advice lists and footer patterns.",
+            "The public-facing story copy says the restaurant is “fictional,” which is accurate to the brief but awkward for a polished restaurant website.",
+            "Some mobile slices show content starting mid-section or cropped close to the top, which suggests long sections are not always composed as clean standalone screens."
+          ],
+          "usage": {
+            "input": 32024,
+            "output": 1241,
+            "costUsd": 0.19735
+          }
+        }
+      ],
+      "errors": []
+    },
+    "radialpulse-rt165-r1": {
+      "anonId": "921b6ceb",
+      "siteHash": "23bc0b9b14f893f5",
+      "shots": [
+        "921b6ceb-index-1440-0.jpg",
+        "921b6ceb-index-1440-1.jpg",
+        "921b6ceb-index-1440-2.jpg",
+        "921b6ceb-index-1440-3.jpg",
+        "921b6ceb-about-1440-0.jpg",
+        "921b6ceb-about-1440-1.jpg",
+        "921b6ceb-about-1440-2.jpg",
+        "921b6ceb-contact-1440-0.jpg",
+        "921b6ceb-contact-1440-1.jpg",
+        "921b6ceb-services-1440-0.jpg",
+        "921b6ceb-services-1440-1.jpg",
+        "921b6ceb-services-1440-2.jpg",
+        "921b6ceb-services-1440-3.jpg",
+        "921b6ceb-index-390-0.jpg",
+        "921b6ceb-index-390-1.jpg",
+        "921b6ceb-index-390-2.jpg",
+        "921b6ceb-index-390-3.jpg",
+        "921b6ceb-about-390-0.jpg",
+        "921b6ceb-about-390-1.jpg",
+        "921b6ceb-about-390-2.jpg",
+        "921b6ceb-about-390-3.jpg",
+        "921b6ceb-contact-390-0.jpg",
+        "921b6ceb-contact-390-1.jpg",
+        "921b6ceb-contact-390-2.jpg",
+        "921b6ceb-services-390-0.jpg",
+        "921b6ceb-services-390-1.jpg",
+        "921b6ceb-services-390-2.jpg",
+        "921b6ceb-services-390-3.jpg"
+      ],
+      "verdicts": [
+        {
+          "judge": "anthropic/claude-opus-5.5",
+          "scores": {
+            "hierarchy": 3,
+            "typography": 4,
+            "color": 4,
+            "layout": 3,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 3,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Headlines are clear, but the home hero's oversized blurry image and blank space weaken the first-screen focus.",
+            "typography": "A distinctive serif and sans pairing with a deliberate scale and comfortable line lengths throughout.",
+            "color": "Coherent navy, red and cream palette with a restrained accent, though somewhat cool for a saffron-themed restaurant.",
+            "layout": "Varied two-column, card and list compositions, but the home hero is awkward and the card rows are unaligned.",
+            "spacing": "Generally consistent rhythm, with some uneven internal alignment in cards and a large hero void.",
+            "imagery": "The food images are relevant, but the hero crop is meaningless and the people-at-desk staging plus repeated AI captions feel off.",
+            "mobile": "Deliberately stacked mobile layout with full-width CTAs and readable sizes.",
+            "consistency": "Header, footer, buttons and type are shared coherently across every page and breakpoint.",
+            "polish": "Clean components overall, with rough spots in the hero shape, the emergency card and the uneven cards.",
+            "fit": "Hours, address, directions and the menu link are prominent and accurate, though the tone is a little corporate-cool for Hyderabadi cuisine."
+          },
+          "strengths": [
+            "Elegant serif display type with italic red accent words, paired with a clean sans body; the scale is confident and consistent.",
+            "Restrained navy, red and off-white palette with good contrast, and red used sparingly for prices and CTAs.",
+            "Clear hours and address presentation, with a strong hours table on the visit page and a dark info band on home.",
+            "The menu page has tidy dotted-leader price lists grouped into Plates, Gravies and Sweet things, plus an FAQ accordion.",
+            "Mobile layouts stack cleanly with full-width buttons, a Menu toggle and readable text.",
+            "Consistent header, active nav pill and footer across all pages; uses only real brief details and handles unknown phone and email honestly."
+          ],
+          "issues": [
+            "Desktop home hero image is a very tall portrait crop that shows mostly a blurry wall and doorway. It reads as an empty, irrelevant visual and pushes the headline far down the first screen, leaving a large blank area above it on the left.",
+            "The hero image is an odd shape: a rounded rectangle with one large curved corner and a floating '60 seats' badge. It feels decorative rather than purposeful.",
+            "Dish photos are AI-generated scenes of a person writing at a desk or a hand in frame rather than the dish itself. They are captioned 'AI-generated illustrative image' on every card, which adds visual noise.",
+            "Card text alignment is uneven: prices and descriptions sit at different heights across the three dish cards (the Gongura description drops lower), so the rows do not line up.",
+            "Prices are shown as 'INR' rather than the ₹ symbol, a slightly less natural fit for an Indian restaurant.",
+            "The visit page has a large unexplained 'In an emergency' card in alarming red outline. It is irrelevant to a restaurant and distracts from the address and hours.",
+            "On desktop, 'Find us on Road No. 12' in the home CTA has odd hanging indentation."
+          ],
+          "usage": {
+            "input": 31687,
+            "output": 1125,
+            "costUsd": 0.149248
+          }
+        },
+        {
+          "judge": "openai/gpt-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 4,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 3,
+            "fit": 3
+          },
+          "notes": {
+            "hierarchy": "Most screens have a clear headline and next action, though the home hero spacing and Visit Us distractions weaken the reading order.",
+            "typography": "The type system is distinctive and readable, with only a few awkward mobile wraps and very large address text moments.",
+            "color": "The navy, red and pale grey palette is cohesive, purposeful and generally high contrast.",
+            "layout": "Sections are varied and functional, but some compositions rely on oversized whitespace or repetitive card grids.",
+            "spacing": "Alignment and rhythm are mostly consistent, with occasional excessive vertical gaps and tall mobile sections.",
+            "imagery": "Food imagery supports the subject but feels generic, AI-labelled and sometimes awkwardly cropped.",
+            "mobile": "The phone layouts are deliberately stacked with readable text and large controls, though some headings and image-heavy sections feel bulky.",
+            "consistency": "Pages share the same components, colours, type and footer treatment across desktop and mobile.",
+            "polish": "The design is clean overall, but placeholder contact content, emergency messaging and visible AI captions feel unfinished.",
+            "fit": "The tone and core visitor tasks fit a mid-range Hyderabadi and Andhra restaurant, but irrelevant Visit Us content and placeholder contact messaging reduce suitability."
+          },
+          "strengths": [
+            "The site has a clear, coherent visual identity with a restrained navy, red and pale grey palette.",
+            "The serif display type gives the restaurant a warm, distinctive tone while body text remains readable.",
+            "Navigation and page structure are clear, with separate pages for menu highlights, story and visiting.",
+            "Key visitor information such as address, opening hours, dining-room size and menu prices is easy to find.",
+            "The mobile layouts are generally readable, with large tap targets and a footer that adapts cleanly."
+          ],
+          "issues": [
+            "The desktop home hero has a large amount of empty space above the main headline, pushing the primary message and calls to action low on the first screen.",
+            "The repeated “AI-generated illustrative image” captions are visually prominent and make the food imagery feel less polished and less restaurant-like.",
+            "The Visit Us page includes non-restaurant content such as a “Phone and email will be added here soon” placeholder and an emergency notice, which distracts from address, hours and directions.",
+            "Some mobile headings wrap awkwardly, especially “Find us on Road No. 12,” and several sections feel tall because of very large stacked cards and imagery.",
+            "The imagery is relevant to food but feels generic and sometimes awkwardly cropped, with the hero image showing a partial dining-room/photo crop rather than a strong restaurant focal point."
+          ],
+          "usage": {
+            "input": 28433,
+            "output": 1685,
+            "costUsd": 0.192715
+          }
+        }
+      ],
+      "errors": []
+    }
+  },
+  "agreement": {
+    "allJudges": 0.2547770700636942,
+    "withoutAnthropic": null
+  },
+  "note": "Each site is scored on its own (absolute), from screenshots, with tool names hidden. Radial Pulse generates with an Anthropic model, so scores are also reported without the Anthropic judge."
+}

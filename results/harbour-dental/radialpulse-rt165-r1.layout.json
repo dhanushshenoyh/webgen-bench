@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "brief": "harbour-dental",
+  "tool": "radialpulse-rt165-r1",
+  "siteHash": "682d462b3720ea01",
+  "evaluatedAt": "2026-12-08T08:43:44.824Z",
+  "widths": [
+    390,
+    1440
+  ],
+  "defects": []
+}

@@ -6,7 +6,7 @@
     "anthropic/claude-opus-5.5",
     "openai/gpt-5.5"
   ],
-  "evaluatedAt": "2026-12-04T06:44:49.141Z",
+  "evaluatedAt": "2026-12-08T09:19:04.899Z",
   "sites": {
     "radialpulse-rt137-r1": {
       "anonId": "f1e9a739",
@@ -50,46 +50,176 @@
             "typography": 3,
             "color": 4,
             "layout": 3,
-            "spacing": 4,
+            "spacing": 3,
             "imagery": 3,
             "mobile": 4,
-            "consistency": 4,
+            "consistency": 3,
             "polish": 3,
             "fit": 4
           },
           "notes": {
-            "hierarchy": "Strong headlines and clear primary CTAs give each screen a focus, though some sections, such as the About hero, feel sparse.",
-            "typography": "The serif/sans pairing is readable with good scale, but the serif looks like a default Times face.",
-            "color": "A restrained blue accent, the bold blue doctors band and the dark footer form a coherent palette, if slightly clinical.",
-            "layout": "Sections show reasonable variety (cards, list rows, split panels), but there are some empty areas on About and Services.",
-            "spacing": "The spacing rhythm is generally consistent, with some uneven column heights and gaps.",
-            "imagery": "The photos are decent quality but repetitive, off-subject for a clinic, and captioned with disclaimers.",
-            "mobile": "The phone layout is well adapted, with good controls and chip navigation; only minor issues such as the wrapped logo text.",
-            "consistency": "Pages share one visual language throughout.",
-            "polish": "Generally clean, but the image captions, repeated photos and empty zones detract.",
-            "fit": "The tone is calm and suitable, with the find-the-clinic action and hours prominent, but the imagery doesn't convey a paediatric clinic."
+            "hierarchy": "Strong headlines and clear CTAs give each page a focus, though some sections leave the eye drifting into empty space.",
+            "typography": "The serif-plus-sans pairing is readable with a good scale, but the headline serif feels default and the phone services page uses mismatched fonts.",
+            "color": "The coherent blue accent is used purposefully, and the blue band and dark footer give good contrast.",
+            "layout": "Layouts vary across sections, but several are lopsided with large empty areas on one side.",
+            "spacing": "Alignment to the content column is consistent, but some vertical gaps are erratic, such as the large gap after the home info strip.",
+            "imagery": "Photos are warm and good quality but generic, repeated across pages, mostly lack children or clinic context, and are cluttered by captions.",
+            "mobile": "The phone layout is composed well, with stacked content and full-width controls, apart from the clipped pill nav on Services.",
+            "consistency": "Components and colours are shared across pages, but the font change on the phone services page is a noticeable mismatch.",
+            "polish": "Clean overall, with rough details: caption bands in cards, the repetitive tick motif and the clipped scroller.",
+            "fit": "The calm, informative tone suits a paediatric clinic, and finding the clinic and its hours is easy and prominent."
           },
           "strengths": [
-            "Clear, calm blue/white/black palette, with blue used as the accent and good contrast.",
-            "Address and hours are surfaced immediately in the home hero info strip, the footer and the Contact page, which handles the brief's unknown phone and booking details gracefully.",
-            "The 'Start from your question' mapping and the per-service 'questions you could ask' lists are thoughtful, patient-centred content.",
-            "Consistent components across pages: eyebrow labels, pill buttons, emergency callout and footer.",
-            "The mobile layout is deliberately composed, with full-width buttons, a horizontal scroll chip nav on Services and readable text."
+            "The address and hours are clear and repeated in sensible places. 'Find the clinic' and 'Get directions' CTAs handle the missing phone and booking details gracefully, with a plain-language note explaining what is unavailable.",
+            "Navigation is clean, with a clear active state. The phone header has a visible, labelled Menu button.",
+            "The 'Start from your question' mapping and the per-service 'Questions you could ask' lists are thoughtful, patient-centred content design.",
+            "The restrained palette of royal blue, white, pale blue and near-black is applied consistently, with good contrast.",
+            "Emergency guidance is shown in clear callout boxes across the site.",
+            "The phone layouts stack cleanly, with full-width buttons and comfortable text sizes."
           ],
           "issues": [
-            "The same AI-generated image of a woman writing is reused across the home hero (variant), the newborn card, the About page and the Services page, and none show a clinic, child patient or clinician, so the imagery feels generic and repetitive.",
-            "Every image carries a visible 'AI-generated illustrative image' caption, which adds clutter under cards and photos.",
-            "On the About page desktop, the doctor list leaves a large empty area below Ms. Neha Kulkarni beside the tall image, and the hero has a big blank right half.",
-            "The hero headline 'Care for every size of little step.' is awkward phrasing.",
-            "The default-looking serif display face (Times-like) paired with Noto Sans feels generic rather than distinctive.",
-            "On desktop Services, the left sticky nav column is empty for long stretches, and the 04/05 two-column split leaves uneven heights, with the emergency box on one side only.",
-            "The phone header logo text wraps to two lines next to the Menu button.",
-            "The ruler tick motif is repeated often and adds little."
+            "The display serif looks close to default Times. On the phone services page the fonts switch to a different serif and sans, so that page looks out of step with the rest of the site.",
+            "The imagery is weak for a paediatric clinic. The hero shows an adult writing at a table with no child or clinic setting. The same woman-in-blue-cardigan photo is reused on Home, About and Services.",
+            "An 'AI-generated illustrative image' caption sits under every photo. This adds visual clutter, and inside the home service cards it creates an awkward extra bordered band.",
+            "Several areas have unbalanced empty space: the large gap after the home info strip, the empty right half of the About hero, and the dead space under the doctor list beside the tall image. The Services sidebar column is also empty below its list, and the Contact 'Not sure' block and the Services 'Ready to find us?' block are left-heavy.",
+            "The ruler-tick motif is repeated in the header area of every page and in the footer. It starts to feel decorative filler rather than meaningful.",
+            "On the phone services page, the horizontally scrolling pill nav is cut off at the screen edge ('Vaccinatio\u2026') with no clear scroll affordance."
           ],
           "usage": {
             "input": 33159,
-            "output": 1012,
-            "costUsd": 0.152876
+            "output": 1468,
+            "costUsd": 0.161996
+          }
+        },
+        {
+          "judge": "openai/gpt-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 4,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 5,
+            "polish": 4,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "The pages generally have a clear headline, supporting copy and primary action, though some lower sections become sparse and less directed.",
+            "typography": "The serif-and-sans type system is distinctive and readable, but the very editorial scale can feel a little formal for the clinic context.",
+            "color": "The blue, black, white and pale lavender palette is coherent and high contrast, though restrained to the point of feeling slightly austere for paediatrics.",
+            "layout": "Most layouts are balanced and varied, but some desktop sections have large empty areas and the mobile services tabs are not fully resolved.",
+            "spacing": "Spacing and alignment are largely consistent with a calm rhythm, with only occasional over-generous gaps in lower sections.",
+            "imagery": "The images are relevant and generally pleasant, but their AI-generated nature, repetition and occasional awkward crop keep them from feeling fully professional.",
+            "mobile": "The phone layouts are readable and mostly composed for small screens, but the clipped horizontal service navigation is a usability weakness.",
+            "consistency": "Components, navigation, footer, buttons, colour and typography remain coherent across the visible pages.",
+            "polish": "The site feels clean and finished overall, with roughness mainly in image treatment, captions and the mobile service navigation.",
+            "fit": "It suits a paediatric clinic well by foregrounding address, hours, services and emergency guidance, though the tone could be warmer and more child-oriented."
+          },
+          "strengths": [
+            "The main visitor tasks are clear: finding the clinic, checking hours, reading services and understanding what to bring before a visit.",
+            "The site respects the brief by not inventing phone, email, booking or prices, and it gives a graceful explanation on the contact page.",
+            "Typography, colour, buttons, borders and footer styling are cohesive across all visible pages and breakpoints.",
+            "Mobile layouts are mostly well adapted, with readable text, full-width primary actions and sensible stacking.",
+            "The services content is practical and patient-centred, with visit types, suggested questions and emergency guidance."
+          ],
+          "issues": [
+            "Imagery is repeatedly labelled as AI-generated and feels generic; the about-page image is also awkwardly cropped, cutting off part of the person rather than building trust in the clinicians.",
+            "The services page mobile category navigation is horizontally clipped, with the next pill cut off, which feels less deliberate and may be harder to use.",
+            "Several desktop sections feel quite sparse, especially the contact/service CTA areas and parts of the FAQ area, leaving large empty expanses rather than fully resolved compositions.",
+            "The refined editorial serif style and stark black/blue palette are polished but slightly formal for a children's clinic, with limited warmth or child-friendly cues.",
+            "Image captions appear very frequently and add visual clutter to otherwise clean card and service layouts."
+          ],
+          "usage": {
+            "input": 29828,
+            "output": 1685,
+            "costUsd": 0.19969
+          }
+        }
+      ],
+      "errors": []
+    },
+    "radialpulse-rt165-r1": {
+      "anonId": "5c46e8b4",
+      "siteHash": "39f4210c994107de",
+      "shots": [
+        "5c46e8b4-index-1440-0.jpg",
+        "5c46e8b4-index-1440-1.jpg",
+        "5c46e8b4-index-1440-2.jpg",
+        "5c46e8b4-index-1440-3.jpg",
+        "5c46e8b4-about-1440-0.jpg",
+        "5c46e8b4-about-1440-1.jpg",
+        "5c46e8b4-about-1440-2.jpg",
+        "5c46e8b4-contact-1440-0.jpg",
+        "5c46e8b4-contact-1440-1.jpg",
+        "5c46e8b4-services-1440-0.jpg",
+        "5c46e8b4-services-1440-1.jpg",
+        "5c46e8b4-services-1440-2.jpg",
+        "5c46e8b4-services-1440-3.jpg",
+        "5c46e8b4-index-390-0.jpg",
+        "5c46e8b4-index-390-1.jpg",
+        "5c46e8b4-index-390-2.jpg",
+        "5c46e8b4-index-390-3.jpg",
+        "5c46e8b4-about-390-0.jpg",
+        "5c46e8b4-about-390-1.jpg",
+        "5c46e8b4-about-390-2.jpg",
+        "5c46e8b4-about-390-3.jpg",
+        "5c46e8b4-contact-390-0.jpg",
+        "5c46e8b4-contact-390-1.jpg",
+        "5c46e8b4-contact-390-2.jpg",
+        "5c46e8b4-services-390-0.jpg",
+        "5c46e8b4-services-390-1.jpg",
+        "5c46e8b4-services-390-2.jpg",
+        "5c46e8b4-services-390-3.jpg"
+      ],
+      "verdicts": [
+        {
+          "judge": "anthropic/claude-opus-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 3,
+            "color": 4,
+            "layout": 3,
+            "spacing": 3,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 2,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Clear hero focus and an obvious reading order on most pages, though the home page closing CTA heading collapses into tiny text.",
+            "typography": "Distinctive display and body pairing with a good scale, marred by broken heading rendering and run-together credential text.",
+            "color": "Confident, coherent teal and yellow palette with good contrast and purposeful accents.",
+            "layout": "Varied sections on Services and Home, but the About page doctor rows are sparse and the service chip grid is thin.",
+            "spacing": "Generally consistent rhythm and alignment, with odd indentation in the CTA heading and the short footer rule.",
+            "imagery": "Relevant, warm AI images, honestly captioned, but few in number and absent from the About and Contact pages.",
+            "mobile": "Mobile is deliberately composed, with stacked cards, full-width controls and a menu button, but it carries the same broken elements.",
+            "consistency": "Header, footer, ruler motif, eyebrows and buttons are consistent across pages and breakpoints.",
+            "polish": "Several unfinished details: unstyled lists with concatenated text, a broken CTA heading and a partial footer rule.",
+            "fit": "Tone suits a paediatric clinic, and finding the clinic and its hours is prominent and honest per the brief."
+          },
+          "strengths": [
+            "Strong display typeface paired with a clean sans, with a confident hero headline and a highlighter accent.",
+            "Coherent deep teal, mint and warm yellow palette that suits a paediatric clinic without feeling childish; the accent is used with restraint.",
+            "Brief handled well: no invented phone or booking, a graceful 'will appear soon' note, an emergency notice, directions links and hours shown prominently everywhere.",
+            "Services page is well composed, with jump-to chips, cards with imagery and 'questions you can ask', a dark contrast section and an FAQ accordion.",
+            "Mobile layouts restack thoughtfully, with full-width buttons, a compact image beside text in the service cards and a readable footer.",
+            "AI images are labelled honestly and fit the subject."
+          ],
+          "issues": [
+            "Home page closing CTA section shows a broken heading: '3rd Floor, / Orchid Plaza, / Baner Road.' renders as tiny, oddly indented body-size text instead of a heading, on both desktop and phone.",
+            "About page credential lists are unstyled: bullet dots sit beside check icons, labels run into descriptions with no space ('MBBSMedical degree', 'MD (Paediatrics)Postgraduate qualification'), and the icon sits on its own line above the text.",
+            "About page doctor section leaves a large empty right half on desktop and repeats the credentials redundantly, so the layout feels thin.",
+            "The 'Find the right visit' service chips on the About page look like buttons but have no descriptions or affordance; the 5-item grid leaves an orphan gap.",
+            "The footer divider line spans only about half the width, which looks accidental.",
+            "The home page 'Five reasons to visit us' heading is a slightly odd framing for a list of services."
+          ],
+          "usage": {
+            "input": 31422,
+            "output": 1068,
+            "costUsd": 0.147048
           }
         },
         {
@@ -103,39 +233,39 @@
             "imagery": 3,
             "mobile": 4,
             "consistency": 4,
-            "polish": 4,
+            "polish": 3,
             "fit": 4
           },
           "notes": {
-            "hierarchy": "Large headings, clear CTAs and structured sections create a strong reading order, though some sparse desktop areas dilute focus.",
-            "typography": "The type system is elegant and readable with a strong editorial feel, but the very large serif headings occasionally dominate smaller content.",
-            "color": "The black, white, pale blue and vivid blue palette is coherent, accessible-looking and used with reasonable restraint.",
-            "layout": "Most sections are balanced and varied, but the Services page side navigation and some large blank areas feel less resolved.",
-            "spacing": "Spacing is generally consistent and generous, with a few overly airy desktop sections that interrupt rhythm.",
-            "imagery": "Images are relevant in mood but generic, repeated and sometimes awkwardly cropped, with captions that reduce refinement.",
-            "mobile": "The phone layout is mostly deliberate and readable, though the horizontally clipped service pills are a usability weakness.",
-            "consistency": "Pages share a cohesive visual language, repeated components and matching navigation, buttons and footer treatment.",
-            "polish": "The site feels clean and finished overall, but repeated AI captions, some crops and a few sparse compositions keep it from being fully refined.",
-            "fit": "The tone suits a paediatric clinic and helps visitors find services, clinicians, address and hours without inventing unavailable contact options."
+            "hierarchy": "Most screens have a clear primary message and next action, though a few lower sections and info blocks compete or feel less resolved.",
+            "typography": "The type system is bold, readable and consistent, but awkward line breaks and the About page spacing errors reduce polish.",
+            "color": "The teal, off-white and yellow palette is coherent, warm and readable, with accents used purposefully.",
+            "layout": "Layouts are varied and generally balanced, but some sections have awkward empty space or cramped mobile card compositions.",
+            "spacing": "Alignment and rhythm are mostly strong, with a few uneven gaps and odd address/qualification arrangements.",
+            "imagery": "Images fit the paediatric clinic context and are integrated into cards, but they feel generic and explicitly AI-generated.",
+            "mobile": "The phone layouts are usable and intentionally stacked, though some headings and service cards become cramped.",
+            "consistency": "Pages share a very coherent component, colour, type and footer system across desktop and mobile.",
+            "polish": "The design is clean overall, but visible text-joining mistakes, awkward bullets and line breaks keep it from feeling fully finished.",
+            "fit": "The tone is caring and professional, and the site helps visitors find services, hours and directions without inventing unknown contact details."
           },
           "strengths": [
-            "The site has a calm, polished visual identity with a consistent serif/sans typography pairing and restrained blue accent.",
-            "Key clinic information from the brief is easy to find, including address, hours, services, clinicians and emergency guidance.",
-            "The design avoids inventing phone, email, pricing or booking details and explains their absence gracefully.",
-            "Navigation, active states, buttons and footer are consistent across pages.",
-            "The mobile layouts are mostly well composed with readable text, full-width calls to action and comfortable spacing."
+            "The site has a strong, coherent visual identity with a calm clinic-appropriate palette, rounded components, and consistent dark teal/yellow accents.",
+            "Key visitor needs are well supported: services, clinicians, address, hours, directions, and the absence of phone/email/booking are handled gracefully without fake forms.",
+            "Desktop hierarchy is generally strong, with clear page titles, prominent CTAs, and useful summary panels for hours, location, and age range.",
+            "The mobile layout is mostly deliberate and readable, with large tap targets, stacked sections, and a clear footer/navigation structure.",
+            "The footer, service lists, opening-hours tables, and CTA components are consistent across pages and feel largely production-ready."
           ],
           "issues": [
-            "Several images feel generic and are reused across pages, and the repeated “AI-generated illustrative image” captions are visually distracting.",
-            "Some image crops are awkward, especially on the About page where the clinician photo is cut off on desktop.",
-            "A few desktop sections are overly spacious or sparse, leaving large blank areas that weaken the composition.",
-            "The Services page mobile category pills appear horizontally clipped, so the navigation is less immediately clear.",
-            "The desktop Services layout has an in-page navigation column that feels underweighted compared with the large empty margin around it."
+            "The About page qualifications are visibly unpolished, with missing spaces such as \u201cMBBSMedical degree\u201d and \u201cMD (Paediatrics)Postgraduate qualification,\u201d plus awkward bullet/check icon alignment.",
+            "Several text blocks have awkward line breaks or hyphenation, including the mobile home headline breaking \u201cnew-borns\u201d and the home location snippet stacking \u201c3rd Floor, Orchid Plaza, Baner Road\u201d in an odd shape.",
+            "The services cards on mobile feel cramped: thumbnail images sit beside narrow text columns, causing headings like \u201cGrowth and nutri-tion advice\u201d to break awkwardly.",
+            "Some sections have excess vertical breathing room or uneven composition, especially around the doctor/about sections and the transition into lower CTA/footer areas.",
+            "The imagery is relevant but clearly generic/AI-styled, and the repeated \u201cAI-generated illustrative image\u201d captions add a slightly prototype-like feel."
           ],
           "usage": {
-            "input": 29828,
-            "output": 1128,
-            "costUsd": 0.18298
+            "input": 28249,
+            "output": 1133,
+            "costUsd": 0.175235
           }
         }
       ],
@@ -411,7 +541,7 @@
             "Mobile stacks content sensibly, with readable text and large tap targets."
           ],
           "issues": [
-            "Phone header is cramped: the 'Find us' pill wraps onto two lines and sits tight against the hamburger and the wrapping 'CHILDREN'S CLINIC · BANER' subtitle.",
+            "Phone header is cramped: the 'Find us' pill wraps onto two lines and sits tight against the hamburger and the wrapping 'CHILDREN'S CLINIC \u00b7 BANER' subtitle.",
             "Large empty band of decorative footprints between the hero and the services section on desktop adds scroll without content.",
             "Team cards rely on initials avatars only, and the second card's staggered offset looks slightly arbitrary next to the first.",
             "Decorative grey footprint in the 'Coming to see us?' card is clipped awkwardly at the card corner and looks muddy against the cream.",
@@ -524,7 +654,7 @@
           ],
           "issues": [
             "The desktop team cards are misaligned. Dr. Joshi's card is taller and starts about 50px higher than Ms. Kulkarni's card, so the pair looks accidentally staggered rather than balanced.",
-            "The service rows have no shared internal grid. Title columns start at slightly different x positions (about 357–366px), and the descriptions also drift row to row, so the columns visibly wobble.",
+            "The service rows have no shared internal grid. Title columns start at slightly different x positions (about 357\u2013366px), and the descriptions also drift row to row, so the columns visibly wobble.",
             "The desktop hero headline wraps to leave 'time.' alone on the last line. This creates an awkward rag and a lot of vertical bulk.",
             "The rotated 'At a glance' card skews the address and hours text. That is charming but slightly harder to read for the most important information.",
             "The Hours section on desktop leaves a large empty area under the heading in the left column.",
@@ -588,7 +718,7 @@
     }
   },
   "agreement": {
-    "allJudges": 0.15296640457469612,
+    "allJudges": 0.10687022900763354,
     "withoutAnthropic": null
   },
   "note": "Each site is scored on its own (absolute), from screenshots, with tool names hidden. Radial Pulse generates with an Anthropic model, so scores are also reported without the Anthropic judge."

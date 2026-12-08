@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "brief": "harbour-dental",
+  "rubric": "design-v1",
+  "judges": [
+    "anthropic/claude-opus-5.5",
+    "openai/gpt-5.5"
+  ],
+  "evaluatedAt": "2026-12-08T09:23:38.586Z",
+  "sites": {
+    "radialpulse-rt137-r1": {
+      "anonId": "c900600b",
+      "siteHash": "aab98fa5d3333b27",
+      "shots": [
+        "c900600b-index-1440-0.jpg",
+        "c900600b-index-1440-1.jpg",
+        "c900600b-index-1440-2.jpg",
+        "c900600b-index-1440-3.jpg",
+        "c900600b-about-1440-0.jpg",
+        "c900600b-about-1440-1.jpg",
+        "c900600b-about-1440-2.jpg",
+        "c900600b-contact-1440-0.jpg",
+        "c900600b-contact-1440-1.jpg",
+        "c900600b-contact-1440-2.jpg",
+        "c900600b-services-1440-0.jpg",
+        "c900600b-services-1440-1.jpg",
+        "c900600b-services-1440-2.jpg",
+        "c900600b-services-1440-3.jpg",
+        "c900600b-index-390-0.jpg",
+        "c900600b-index-390-1.jpg",
+        "c900600b-index-390-2.jpg",
+        "c900600b-index-390-3.jpg",
+        "c900600b-about-390-0.jpg",
+        "c900600b-about-390-1.jpg",
+        "c900600b-about-390-2.jpg",
+        "c900600b-contact-390-0.jpg",
+        "c900600b-contact-390-1.jpg",
+        "c900600b-contact-390-2.jpg",
+        "c900600b-services-390-0.jpg",
+        "c900600b-services-390-1.jpg",
+        "c900600b-services-390-2.jpg",
+        "c900600b-services-390-3.jpg"
+      ],
+      "verdicts": [
+        {
+          "judge": "anthropic/claude-opus-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 3,
+            "spacing": 4,
+            "imagery": 2,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 3,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Strong headline-led screens with clear CTAs, though the empty right halves weaken the hero composition on inner pages.",
+            "typography": "The serif/sans pairing is deliberate and readable, with a good scale and comfortable line lengths.",
+            "color": "The coherent white, grey, blue and black palette has good contrast and restrained use of the accent.",
+            "layout": "Layouts are mostly varied and editorial, but the empty hero areas and the uneven services columns show some imbalance.",
+            "spacing": "Spacing rhythm is generally consistent, with minor oddities such as the isolated arrows and the gap in the children column.",
+            "imagery": "Images are generic AI lifestyle shots that are irrelevant to dentistry and carry visible AI badges.",
+            "mobile": "The phone layout is deliberately stacked with full-width CTAs and readable, comfortable text.",
+            "consistency": "Header, footer, buttons and type are shared consistently across all pages and both breakpoints.",
+            "polish": "Clean overall, but rough details remain: the INR formatting, the AI badges, the floating arrows and the odd tick border.",
+            "fit": "The calm, trustworthy tone suits a dental clinic, and booking, calling and prices are obvious throughout."
+          },
+          "strengths": [
+            "The serif display face paired with a clean sans gives an editorial, calm tone with a clear hierarchy.",
+            "The restrained palette of white, light grey, one strong blue and a dark footer is used consistently, and the blue is kept for actions.",
+            "Book online and Call buttons are prominent on every page, and all real details (hours, address, prices, FAQ) are accurate and easy to scan.",
+            "The services price list uses dot leaders and an 'Ask:' prompt per entry, which is thoughtful and readable.",
+            "The mobile layout stacks well, with full-width buttons, a Menu button and readable text.",
+            "Components, footer and section headers stay consistent across all pages."
+          ],
+          "issues": [
+            "The services page uses irrelevant AI-generated lifestyle photos (a woman writing, hands holding a pouch, arranged pebbles) for check-ups, X-rays and fillings. Each carries an 'AI-generated illustrative image' badge, which reads as unfinished and off-subject.",
+            "The home hero image of a woman sitting in a garden has no connection to dentistry or Kochi.",
+            "Several desktop heroes (team, visit, services) leave the right half of the first screen empty, so the top of each page feels unbalanced.",
+            "Prices are shown as 'INR 6500' with no thousands separator instead of '₹6,500' as the brief gives them, which looks less polished.",
+            "On the 'Where to find us' block, the arrow links sit awkwardly on their own line below each description.",
+            "On the home services grid, the 'For children' column has only one item plus a stray description, which unbalances the four columns.",
+            "The ruler-tick decoration above the footer is an odd motif with an unclear purpose."
+          ],
+          "usage": {
+            "input": 33281,
+            "output": 1032,
+            "costUsd": 0.153764
+          }
+        },
+        {
+          "judge": "openai/gpt-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 4,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 4,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Major headings, section labels and CTAs establish a clear reading order, though some sparse desktop sections have less obvious secondary emphasis.",
+            "typography": "The serif display type and sans-serif body create a distinctive system with generally comfortable sizing, with occasional cramped mobile list text.",
+            "color": "The black, white, pale grey and saturated blue palette is coherent and readable, though the blue is used in large blocks that feel a bit generic.",
+            "layout": "Compositions are balanced and varied across hero, cards, lists and CTA sections, but some pages rely on sparse text-only layouts and large empty areas.",
+            "spacing": "Alignment and rhythm are mostly precise, with consistent margins and rules, aside from a few cramped mobile grids and oversized desktop gaps.",
+            "imagery": "Images are technically clean but feel generic and often unrelated to dentistry, and the AI labels reduce integration.",
+            "mobile": "The phone layout is mostly deliberate and usable with readable text and large buttons, but some two-column content feels squeezed.",
+            "consistency": "Pages share a strong common component language, navigation, footer, typography and color treatment across desktop and mobile.",
+            "polish": "Buttons, dividers, cards and footer are clean, but the image labels, ruler strip and sparse areas keep it from feeling fully refined.",
+            "fit": "The calm, professional tone and clear booking/call/directions paths suit a dental clinic, though the non-dental imagery weakens trust and specificity."
+          },
+          "strengths": [
+            "The site has a clear, elegant visual identity with consistent serif headings, blue accents, thin rules and restrained components.",
+            "Primary visitor actions such as booking online, calling and getting directions are visible and repeated in useful places.",
+            "The required separate pages for services and prices, the team, and visiting the clinic are present and visually coherent.",
+            "The desktop layouts have strong hierarchy, generous whitespace and a professional editorial feel.",
+            "Mobile pages are largely readable, with full-width action buttons and a simplified header menu button.",
+            "All supplied dentists, services, prices, address, phone number, hours, parking and FAQ topics appear to be represented without obvious invented claims."
+          ],
+          "issues": [
+            "The imagery is mostly generic lifestyle or craft-like AI illustration rather than clearly dental or clinic-related, which weakens the subject fit.",
+            "The repeated visible 'AI-generated illustrative image' labels are honest but visually distracting and make the site feel less polished.",
+            "The mobile homepage treatment categories stay in a two-column grid, causing some headings and lists to feel cramped on a 390px screen.",
+            "Several sections are very sparse or text-only, especially the team page and FAQ area, leaving large blank areas on desktop.",
+            "The ruler-like decorative strip above the footer looks a little like a rendering/debug artifact rather than an intentional brand detail.",
+            "Prices are shown as 'INR' rather than the rupee symbol used in the brief, which is understandable but slightly less locally natural."
+          ],
+          "usage": {
+            "input": 29764,
+            "output": 1243,
+            "costUsd": 0.18611
+          }
+        }
+      ],
+      "errors": []
+    },
+    "radialpulse-rt165-r1": {
+      "anonId": "212342fa",
+      "siteHash": "682d462b3720ea01",
+      "shots": [
+        "212342fa-index-1440-0.jpg",
+        "212342fa-index-1440-1.jpg",
+        "212342fa-index-1440-2.jpg",
+        "212342fa-index-1440-3.jpg",
+        "212342fa-about-1440-0.jpg",
+        "212342fa-about-1440-1.jpg",
+        "212342fa-about-1440-2.jpg",
+        "212342fa-contact-1440-0.jpg",
+        "212342fa-contact-1440-1.jpg",
+        "212342fa-services-1440-0.jpg",
+        "212342fa-services-1440-1.jpg",
+        "212342fa-services-1440-2.jpg",
+        "212342fa-services-1440-3.jpg",
+        "212342fa-index-390-0.jpg",
+        "212342fa-index-390-1.jpg",
+        "212342fa-index-390-2.jpg",
+        "212342fa-index-390-3.jpg",
+        "212342fa-about-390-0.jpg",
+        "212342fa-about-390-1.jpg",
+        "212342fa-about-390-2.jpg",
+        "212342fa-about-390-3.jpg",
+        "212342fa-contact-390-0.jpg",
+        "212342fa-contact-390-1.jpg",
+        "212342fa-contact-390-2.jpg",
+        "212342fa-services-390-0.jpg",
+        "212342fa-services-390-1.jpg",
+        "212342fa-services-390-2.jpg",
+        "212342fa-services-390-3.jpg"
+      ],
+      "verdicts": [
+        {
+          "judge": "anthropic/claude-opus-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 3,
+            "spacing": 4,
+            "imagery": 2,
+            "mobile": 3,
+            "consistency": 4,
+            "polish": 3,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Strong headlines and clear CTAs give each page an obvious focus, though some sections feel half-empty.",
+            "typography": "Deliberate serif/sans pairing with italic accents and a good scale; price figures lack formatting.",
+            "color": "Restrained navy, off-white and red palette, with the accent used purposefully and good contrast throughout.",
+            "layout": "Hero and home sections are balanced, but several pages rely on left-heavy text blocks with empty right halves and repetitive lists.",
+            "spacing": "Spacing rhythm and alignment are mostly consistent, apart from the services card image areas.",
+            "imagery": "The home hero image is good, but the service images are generic, carry duplicated captions and collapse badly on phone.",
+            "mobile": "Mobile is mostly well composed, but the services cards break into odd thumbnail-plus-caption layouts.",
+            "consistency": "Components, colours and type are shared coherently across pages and breakpoints.",
+            "polish": "Clean overall, with rough details: duplicate captions, unformatted prices and broken phone image cards.",
+            "fit": "Calm, trustworthy tone suits a dental clinic, and booking, calling and directions are easy to find."
+          },
+          "strengths": [
+            "Distinctive serif display type with red italic accents, paired with a clean sans body, gives a confident and consistent typographic voice.",
+            "The navy, off-white and brick-red palette is restrained, coherent and has good contrast, including in the dark bands.",
+            "Key actions (Book online, Call, Get directions) are prominent and repeated sensibly. The phone number sits in the header.",
+            "The hours table, address block and FAQ accordion are clear and well structured.",
+            "The mobile header and menu button are clean, and hero CTAs become full-width buttons on phone.",
+            "The footer is consistent and complete across all pages."
+          ],
+          "issues": [
+            "Services page 'Everyday visits' cards show the 'AI-generated illustrative image' caption twice, stacked one above the other on desktop.",
+            "On phone, the services card images collapse into small thumbnails with a stray caption beside them. Each card is left with an awkward empty grey band.",
+            "Service imagery (a woman writing, a man holding a card, pebbles on a tray) is generic lifestyle stock with little connection to dental treatments.",
+            "Prices read 'INR 12000' and 'INR 1500' with no ₹ symbol or thousands separator, which is harder to scan than the brief's ₹12,000 format.",
+            "Several hero and statement sections (team hero, services hero, the dark 'What we cover' band) leave the right half of the screen empty, so the compositions feel lopsided.",
+            "The insurance FAQ sits on the services page rather than the visit page. The services FAQ also adds questions ('Are these the final prices?', 'Which treatment do I need?') the brief did not supply.",
+            "The team page is a plain text list with no visual differentiation, so it feels sparse for a dedicated page."
+          ],
+          "usage": {
+            "input": 31996,
+            "output": 1605,
+            "costUsd": 0.160084
+          }
+        },
+        {
+          "judge": "openai/gpt-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 4,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 3,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Most screens have a clear primary heading and obvious next action, though some FAQ and service-list sections compete slightly with secondary content.",
+            "typography": "The type system is distinctive and readable with strong contrast between display and body text, but a few mobile service areas feel less controlled.",
+            "color": "The navy, pale blue-grey and red palette is coherent, accessible-looking and purposeful, with the red accent mostly used sparingly.",
+            "layout": "The desktop composition is varied and balanced, while the mobile service-card image treatment is noticeably weaker.",
+            "spacing": "Spacing and alignment are mostly precise with a steady rhythm, aside from some awkward caption and image spacing in service cards.",
+            "imagery": "Images are relevant enough but generic AI-generated visuals and duplicated captions reduce perceived quality.",
+            "mobile": "The phone layouts are largely usable and readable, but the services cards feel squeezed compared with the stronger desktop composition.",
+            "consistency": "Pages share a coherent visual language across headers, cards, buttons, colours and footers.",
+            "polish": "The site feels clean overall, but duplicated captions, generic AI image labels and some content mismatches keep it from feeling fully finished.",
+            "fit": "The tone is calm, professional and appropriate for a dental clinic, with strong visitor actions, though some brief compliance details are imperfect."
+          },
+          "strengths": [
+            "The site has a strong, memorable visual identity with confident editorial typography, a restrained navy/red palette and clear calls to action.",
+            "Desktop pages are well structured with clear hero sections, strong section breaks, useful navigation and repeated footer information.",
+            "Key visitor tasks are easy to find: booking, calling, directions, opening hours, services/prices and team details are all prominent.",
+            "The layout uses varied components such as hero panels, cards, lists, accordions and dark feature bands while remaining visually coherent.",
+            "Mobile text and controls are generally large, readable and comfortable, with booking and phone actions given strong prominence."
+          ],
+          "issues": [
+            "Service-card image captions appear twice, and on mobile the captions sit awkwardly beside thumbnail images, making the imagery areas feel unfinished.",
+            "The visit/FAQ content shown is not perfectly aligned with the brief: the page shows only the emergency and parking FAQs, while the insurance FAQ appears under a separate cost section alongside additional invented questions.",
+            "Several visuals are labelled as AI-generated and feel generic rather than clinic-specific, which slightly weakens trust and polish for a healthcare site.",
+            "The mobile services cards feel less deliberately composed than the rest of the site, with cramped image/caption treatment and some long stacked content.",
+            "Prices are styled as “INR 900” rather than the rupee format given in the brief, which is understandable but less locally natural."
+          ],
+          "usage": {
+            "input": 28618,
+            "output": 1718,
+            "costUsd": 0.19463
+          }
+        }
+      ],
+      "errors": []
+    }
+  },
+  "agreement": {
+    "allJudges": 0.5282258064516129,
+    "withoutAnthropic": null
+  },
+  "note": "Each site is scored on its own (absolute), from screenshots, with tool names hidden. Radial Pulse generates with an Anthropic model, so scores are also reported without the Anthropic judge."
+}

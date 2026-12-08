@@ -1,0 +1,15 @@
+(function(){
+  var btn=document.querySelector('.nav-toggle');
+  var nav=document.getElementById('site-nav');
+  if(!btn||!nav)return;
+  function set(open){
+    nav.classList.toggle('open',open);
+    btn.setAttribute('aria-expanded',open?'true':'false');
+  }
+  btn.addEventListener('click',function(){set(btn.getAttribute('aria-expanded')!=='true');});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&btn.getAttribute('aria-expanded')==='true'){set(false);btn.focus();}
+  });
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A')set(false);});
+  window.addEventListener('resize',function(){if(window.innerWidth>900)set(false);});
+})();

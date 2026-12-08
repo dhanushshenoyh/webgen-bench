@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "evaluatedAt": "2026-12-08T09:28:44.170Z",
+  "regression": [],
+  "set": "gate-v1-r1",
+  "label": "radialpulse-rt165",
+  "total": 6,
+  "passed": 6,
+  "passRate": 1,
+  "generations": [
+    {
+      "brief": "little-steps",
+      "run": "radialpulse-rt165-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "stride-physio",
+      "run": "radialpulse-rt165-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "sunrise-dental",
+      "run": "radialpulse-rt165-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "harbour-dental",
+      "run": "radialpulse-rt165-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "saffron-table",
+      "run": "radialpulse-rt165-r1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "brief": "vasavi-eye-care",
+      "run": "radialpulse-rt165-r1",
+      "passed": true,
+      "failures": []
+    }
+  ],
+  "failuresByCheck": {}
+}

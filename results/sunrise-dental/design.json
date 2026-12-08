@@ -1,0 +1,281 @@
+{
+  "schema": 1,
+  "brief": "sunrise-dental",
+  "rubric": "design-v1",
+  "judges": [
+    "anthropic/claude-opus-5.5",
+    "openai/gpt-5.5"
+  ],
+  "evaluatedAt": "2026-12-08T09:22:12.078Z",
+  "sites": {
+    "radialpulse-rt137-r1": {
+      "anonId": "813e976f",
+      "siteHash": "63c0031de69c1f6b",
+      "shots": [
+        "813e976f-index-1440-0.jpg",
+        "813e976f-index-1440-1.jpg",
+        "813e976f-index-1440-2.jpg",
+        "813e976f-index-1440-3.jpg",
+        "813e976f-about-1440-0.jpg",
+        "813e976f-about-1440-1.jpg",
+        "813e976f-about-1440-2.jpg",
+        "813e976f-contact-1440-0.jpg",
+        "813e976f-contact-1440-1.jpg",
+        "813e976f-contact-1440-2.jpg",
+        "813e976f-services-1440-0.jpg",
+        "813e976f-services-1440-1.jpg",
+        "813e976f-services-1440-2.jpg",
+        "813e976f-services-1440-3.jpg",
+        "813e976f-index-390-0.jpg",
+        "813e976f-index-390-1.jpg",
+        "813e976f-index-390-2.jpg",
+        "813e976f-index-390-3.jpg",
+        "813e976f-about-390-0.jpg",
+        "813e976f-about-390-1.jpg",
+        "813e976f-about-390-2.jpg",
+        "813e976f-about-390-3.jpg",
+        "813e976f-contact-390-0.jpg",
+        "813e976f-contact-390-1.jpg",
+        "813e976f-contact-390-2.jpg",
+        "813e976f-contact-390-3.jpg",
+        "813e976f-services-390-0.jpg",
+        "813e976f-services-390-1.jpg",
+        "813e976f-services-390-2.jpg",
+        "813e976f-services-390-3.jpg"
+      ],
+      "verdicts": [
+        {
+          "judge": "anthropic/claude-opus-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 3,
+            "color": 4,
+            "layout": 3,
+            "spacing": 3,
+            "imagery": 3,
+            "mobile": 3,
+            "consistency": 3,
+            "polish": 2,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Clear focal points on most screens, though the broken About cards undermine that page.",
+            "typography": "Large serif headings are readable, but they rely on a generic Times-like face, Contact uses a different family, and the About text wraps word by word.",
+            "color": "Coherent blue accent on neutrals with good contrast, if somewhat safe.",
+            "layout": "Varied split sections on Home and Contact, but the About doctor cards are broken and the Services image placement is uneven.",
+            "spacing": "Generally consistent rhythm, with empty left columns in places and broken spacing inside the doctor cards.",
+            "imagery": "Polished but generic AI lifestyle images, weakly tied to dentistry and double-labelled on Home.",
+            "mobile": "Mostly well composed for phone, but the About doctor cards collapse into an unreadable narrow column.",
+            "consistency": "Shared components and footer, but Contact's font change and the mixed service card styles create noticeable mismatches.",
+            "polish": "Many refined details, offset by the broken About cards and duplicate image labels.",
+            "fit": "Calm, trustworthy tone suits a family clinic, and finding the address and hours is easy."
+          },
+          "strengths": [
+            "Clear hero with a strong headline and obvious 'Find the clinic' CTA; address and hours appear in a strip near the top, which fits the brief's no-phone constraint.",
+            "Restrained palette of blue, white, light grey and near-black, with good contrast and the accent used purposefully.",
+            "Handles unknown details gracefully: a 'Phone and email' notice, an emergency callout and the opening-hours week bar on Contact.",
+            "Phone layouts stack sensibly with full-width buttons and readable text, and a Menu button is present.",
+            "Consistent footer with address, hours, directions and the AI-image disclosure."
+          ],
+          "issues": [
+            "About page doctor cards are badly broken on both desktop and phone: names and descriptions are crushed into a narrow column, breaking 'Anjali', 'Menon' and 'Varghese' mid-word, while most of each card sits empty.",
+            "Contact page uses a different type system (Garamond-style serif and grotesque sans) from Home, Services and About (Times-like serif and Noto Sans), so it looks like a different site.",
+            "Home service cards repeat the 'AI-generated illustrative image' label twice: once overlaid on the photo and again as a dot caption below it.",
+            "Service imagery is AI lifestyle stock (a woman lounging, hands holding a bowl, a table with herbs) with no clear link to dentistry, and only three of the five services have images, so the Services page rhythm is uneven.",
+            "Home services grid mixes three image cards with two numbered grey strip cards, and the numbers start at 4 with no visible 1–3, which feels inconsistent.",
+            "The headline serif looks like a default Times fallback, which reads generic, and some section intros leave large empty left columns (Before your visit, Common questions)."
+          ],
+          "usage": {
+            "input": 33610,
+            "output": 1033,
+            "costUsd": 0.1551
+          }
+        },
+        {
+          "judge": "openai/gpt-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 3,
+            "color": 4,
+            "layout": 3,
+            "spacing": 3,
+            "imagery": 3,
+            "mobile": 3,
+            "consistency": 4,
+            "polish": 3,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Most pages have a clear headline and next action, but the broken doctor cards disrupt the reading order on the About page.",
+            "typography": "The serif/sans pairing is attractive and generally readable, but the doctor-card wrapping makes important text unreadable in places.",
+            "color": "The blue, black, white and pale grey palette is coherent, accessible-looking and appropriately restrained.",
+            "layout": "The layouts are varied and mostly balanced, but the About page clinician cards are structurally broken and create large unusable empty areas.",
+            "spacing": "Spacing is generally consistent and generous, though the doctor cards waste space and force cramped text columns.",
+            "imagery": "Images are clean and consistently treated, but they feel generic and sometimes unrelated to dental treatment.",
+            "mobile": "The phone layout is mostly comfortable, but the doctor cards fail badly and the visible screenshots do not demonstrate the open mobile menu.",
+            "consistency": "Pages share a coherent system of typography, buttons, cards, blue accents and footer treatment.",
+            "polish": "Many details are refined, but the broken doctor cards and duplicate image labels are too rough for a fully polished result.",
+            "fit": "The tone and information architecture suit the clinic brief well, with clear directions and hours, but the clinician presentation undermines trust."
+          },
+          "strengths": [
+            "The overall visual language is calm, restrained and suitable for a gentle family dental clinic.",
+            "The home, services and contact pages have clear primary actions such as finding the clinic, directions, and reading services.",
+            "The site correctly avoids inventing a phone number, email, booking form, prices or reviews, and gives a graceful explanation on the contact page.",
+            "Address and opening hours are repeated clearly across the home page, contact page and footer.",
+            "The typography and palette give the site a polished editorial feel, with strong blue accents and mostly comfortable reading sizes."
+          ],
+          "issues": [
+            "The About page doctor cards are visibly broken: names wrap into one- or two-letter columns on both desktop and phone while most of each card is empty.",
+            "Clinician information is therefore hard to scan, which is a significant problem because the brief specifically names the doctors and their qualifications.",
+            "Several images feel generic or only loosely related to dentistry, especially the lifestyle and still-life shots used for treatment cards.",
+            "Image labelling is cluttered in places, with an AI-generated label over the image and then another caption immediately below.",
+            "The mobile screenshots only show a closed Menu button, so the expanded mobile navigation and its accessibility cannot be verified from the visible evidence."
+          ],
+          "usage": {
+            "input": 30265,
+            "output": 1164,
+            "costUsd": 0.186245
+          }
+        }
+      ],
+      "errors": []
+    },
+    "radialpulse-rt165-r1": {
+      "anonId": "9aeccc02",
+      "siteHash": "cb43300cd55b5166",
+      "shots": [
+        "9aeccc02-index-1440-0.jpg",
+        "9aeccc02-index-1440-1.jpg",
+        "9aeccc02-index-1440-2.jpg",
+        "9aeccc02-index-1440-3.jpg",
+        "9aeccc02-about-1440-0.jpg",
+        "9aeccc02-about-1440-1.jpg",
+        "9aeccc02-about-1440-2.jpg",
+        "9aeccc02-contact-1440-0.jpg",
+        "9aeccc02-contact-1440-1.jpg",
+        "9aeccc02-services-1440-0.jpg",
+        "9aeccc02-services-1440-1.jpg",
+        "9aeccc02-services-1440-2.jpg",
+        "9aeccc02-services-1440-3.jpg",
+        "9aeccc02-index-390-0.jpg",
+        "9aeccc02-index-390-1.jpg",
+        "9aeccc02-index-390-2.jpg",
+        "9aeccc02-index-390-3.jpg",
+        "9aeccc02-about-390-0.jpg",
+        "9aeccc02-about-390-1.jpg",
+        "9aeccc02-about-390-2.jpg",
+        "9aeccc02-about-390-3.jpg",
+        "9aeccc02-contact-390-0.jpg",
+        "9aeccc02-contact-390-1.jpg",
+        "9aeccc02-contact-390-2.jpg",
+        "9aeccc02-services-390-0.jpg",
+        "9aeccc02-services-390-1.jpg",
+        "9aeccc02-services-390-2.jpg",
+        "9aeccc02-services-390-3.jpg"
+      ],
+      "verdicts": [
+        {
+          "judge": "anthropic/claude-opus-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 3,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 3,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Clear headline-led focus on each page, though some secondary sections are visually weak.",
+            "typography": "Distinctive serif/sans pairing with confident scale, comfortable line lengths and a consistent system.",
+            "color": "Coherent navy/red palette with restrained accent and good contrast, plus a tasteful gradient band.",
+            "layout": "Varied compositions overall, but some heroes and bands leave half the width empty and the service grid breaks pattern awkwardly.",
+            "spacing": "Generally consistent rhythm, with a few large gaps and the odd indent on 'Lotus Lane.'",
+            "imagery": "Pleasant, consistent AI photos, but generic and only loosely dental, with doctors shown as initials only.",
+            "mobile": "Deliberately stacked with good controls, minor image width mismatch inside cards.",
+            "consistency": "Shared components and type across pages, with small mismatches like the nav vs footer Contact link.",
+            "polish": "Clean, finished details overall, with a few rough edges such as the image gaps and the sparse doctor copy.",
+            "fit": "Calm, gentle tone suits a family dental clinic, and finding the clinic and its hours is obvious throughout."
+          },
+          "strengths": [
+            "A strong serif display face with italic red accents, paired with a clean sans. The type hierarchy is clear and distinctive.",
+            "A restrained navy, warm red and pale blue palette that is used consistently. The red is reserved for CTAs and accents.",
+            "The brief is handled gracefully: no invented phone or email, a clear note that these will be added, Get directions links, and hours repeated prominently.",
+            "Consistent components across pages: eyebrows with icons, cards, footer and active nav underline.",
+            "The phone layout stacks sensibly, with full-width CTAs, readable text and a Menu button.",
+            "Services page uses numbered entries with 'questions to ask' and an FAQ accordion, which is useful patient-centred content."
+          ],
+          "issues": [
+            "On phone, the service images do not fill the card width. They stop about 30px short of the right edge, leaving a visible gap (home service cards, services page images).",
+            "The top nav has no Contact item, yet the footer lists 'Contact'. The 'Find the clinic' pill stands in for Contact, which is slightly inconsistent wayfinding.",
+            "The 'Lotus Lane.' italic line in the home 'Find us on' band is indented oddly. The band's right half is an empty gradient, so the section feels unbalanced.",
+            "The home services section switches from three image cards to two text-only items with top rules. Clear aligners and Children's dentistry look like an afterthought.",
+            "The doctors section on About is sparse and repetitive ('sees patients… alongside Dr. X'), with large empty areas. The home doctor cards use initials avatars rather than any visual.",
+            "The services page hero and the contact hero leave the right half of the screen empty on desktop.",
+            "AI imagery is generic lifestyle (pebbles, a cup) and only loosely connected to dental treatments."
+          ],
+          "usage": {
+            "input": 31420,
+            "output": 1059,
+            "costUsd": 0.14686
+          }
+        },
+        {
+          "judge": "openai/gpt-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 4,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 4,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Major messages and calls to action are clear on most screens, though a few content blocks and service treatments receive uneven emphasis.",
+            "typography": "The serif and sans-serif pairing feels intentional and readable, with only occasional very large headings and long text blocks softening the system.",
+            "color": "The palette is cohesive, calm and high-contrast, with the red accent used effectively but somewhat frequently in emphasis text and buttons.",
+            "layout": "Pages are composed with useful variety, but some sections feel a little sparse or unevenly weighted.",
+            "spacing": "Alignment and spacing are generally consistent, although some desktop vertical gaps and section transitions feel oversized.",
+            "imagery": "The images are visually pleasant and integrated, but their AI-labelled and sometimes generic subject matter keeps them from feeling fully clinic-specific.",
+            "mobile": "The phone layout is comfortable and deliberately stacked, with large buttons and readable text, despite long scrolling content.",
+            "consistency": "The visual language is cohesive across pages and breakpoints, with minor inconsistencies in service card treatment and header/footer navigation.",
+            "polish": "Buttons, cards, borders and footer are clean, but AI captions and placeholder-like contact wording prevent a fully finished feel.",
+            "fit": "The tone, information architecture and graceful handling of unknown contact details suit the dental clinic brief well, with directions and hours easy to find."
+          },
+          "strengths": [
+            "The site has a calm, professional identity with a coherent navy, off-white and red palette that suits a gentle family dental clinic.",
+            "Key visitor needs are well served: location, opening hours and directions are prominent, repeated and not replaced by invented booking or contact details.",
+            "Typography is distinctive and readable, with strong serif headings balanced by clear body text.",
+            "Mobile layouts are thoughtfully stacked with large tap targets, readable text and clear section order.",
+            "The services, clinicians, address and hours from the brief are all visible and presented in patient-friendly language."
+          ],
+          "issues": [
+            "Several visuals are labelled AI-generated and some feel only loosely related to dentistry, such as still-life stones and plant imagery, which weakens clinical relevance and trust.",
+            "The home services area gives three treatments full image cards while the remaining two are reduced to flatter text rows, creating uneven emphasis among services that should feel equally available.",
+            "A few desktop sections feel underfilled, with large blank areas around the services intro, contact follow-up panel and some section transitions.",
+            "The contact page's 'Phone and email will be added here soon' wording is transparent but reads slightly placeholder-like for a polished clinic site.",
+            "Navigation is mostly clear, but 'Contact' appears in the footer while the header relies on 'Find the clinic', making the page structure a little less consistent."
+          ],
+          "usage": {
+            "input": 28253,
+            "output": 1610,
+            "costUsd": 0.189565
+          }
+        }
+      ],
+      "errors": []
+    }
+  },
+  "agreement": {
+    "allJudges": 0.6722689075630253,
+    "withoutAnthropic": null
+  },
+  "note": "Each site is scored on its own (absolute), from screenshots, with tool names hidden. Radial Pulse generates with an Anthropic model, so scores are also reported without the Anthropic judge."
+}

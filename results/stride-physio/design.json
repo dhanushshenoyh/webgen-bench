@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "brief": "stride-physio",
+  "rubric": "design-v1",
+  "judges": [
+    "anthropic/claude-opus-5.5",
+    "openai/gpt-5.5"
+  ],
+  "evaluatedAt": "2026-12-08T09:20:47.006Z",
+  "sites": {
+    "radialpulse-rt137-r1": {
+      "anonId": "f3c282b8",
+      "siteHash": "d6647d1b12848a56",
+      "shots": [
+        "f3c282b8-index-1440-0.jpg",
+        "f3c282b8-index-1440-1.jpg",
+        "f3c282b8-index-1440-2.jpg",
+        "f3c282b8-index-1440-3.jpg",
+        "f3c282b8-about-1440-0.jpg",
+        "f3c282b8-about-1440-1.jpg",
+        "f3c282b8-about-1440-2.jpg",
+        "f3c282b8-contact-1440-0.jpg",
+        "f3c282b8-contact-1440-1.jpg",
+        "f3c282b8-contact-1440-2.jpg",
+        "f3c282b8-services-1440-0.jpg",
+        "f3c282b8-services-1440-1.jpg",
+        "f3c282b8-services-1440-2.jpg",
+        "f3c282b8-services-1440-3.jpg",
+        "f3c282b8-index-390-0.jpg",
+        "f3c282b8-index-390-1.jpg",
+        "f3c282b8-index-390-2.jpg",
+        "f3c282b8-index-390-3.jpg",
+        "f3c282b8-about-390-0.jpg",
+        "f3c282b8-about-390-1.jpg",
+        "f3c282b8-about-390-2.jpg",
+        "f3c282b8-about-390-3.jpg",
+        "f3c282b8-contact-390-0.jpg",
+        "f3c282b8-contact-390-1.jpg",
+        "f3c282b8-contact-390-2.jpg",
+        "f3c282b8-services-390-0.jpg",
+        "f3c282b8-services-390-1.jpg",
+        "f3c282b8-services-390-2.jpg",
+        "f3c282b8-services-390-3.jpg"
+      ],
+      "verdicts": [
+        {
+          "judge": "anthropic/claude-opus-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 3,
+            "color": 4,
+            "layout": 3,
+            "spacing": 3,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 3,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Headlines and primary CTAs are clearly dominant, though some empty right columns weaken the focus on the inner pages.",
+            "typography": "The large serif headings with a sans body read well but the serif looks default and tightly tracked.",
+            "color": "A coherent blue accent on white, grey and black with good contrast and a purposeful red emergency callout.",
+            "layout": "The home page has some variety, but the inner pages lean on left-aligned single columns with large empty right halves.",
+            "spacing": "The section rhythm is mostly consistent, but the caption strips and duplicated captions on the service cards break alignment.",
+            "imagery": "The AI images are calm and relevant but generic, sparse beyond the hero and services, and the duplicate captions look sloppy.",
+            "mobile": "The phone layout is deliberately stacked, with full-width buttons, a menu toggle and comfortable text.",
+            "consistency": "Shared header, footer, motif and buttons tie the pages together, despite the mismatched service card styles.",
+            "polish": "Clean overall, but the doubled captions and the unpadded caption strips are visible craft errors.",
+            "fit": "The calm clinical tone suits a physio clinic, and finding the clinic and its hours is prominent and graceful."
+          },
+          "strengths": [
+            "Clear hero with a strong headline and two obvious CTAs ('Find the clinic', 'See our services') on the home page.",
+            "The blue info band under the hero puts the address, hours and directions immediately in view, handling the unknown phone and booking details gracefully.",
+            "The contact page's 'Phone and booking' note and emergency callout are honest and patient-friendly, and no form is invented.",
+            "The numbered service list on the home page is clean and scannable with good rhythm.",
+            "The phone layouts stack sensibly, with full-width buttons, a proper Menu button and readable text.",
+            "A restrained blue, black and grey palette is used consistently, with a sensible red for the emergency callout."
+          ],
+          "issues": [
+            "Services page cards show a duplicated 'AI-generated illustrative image' caption: one in a grey strip under the photo and again inside the card body, on both desktop and phone.",
+            "The image caption strip on the services cards is left-aligned flush to the card edge with no padding, misaligned with the card content.",
+            "About, Contact and Services heroes plus the dark statement bands leave the right half of the desktop screen empty, so many sections feel lopsided.",
+            "The headline serif looks like a default Times-style fallback with tight negative tracking, which feels generic next to the Noto Sans body.",
+            "On the Services page, the dry needling and posture cards are a different component (left blue border, no image) from the first three, breaking card consistency.",
+            "The repeated ruler-tick motif above every heading becomes monotonous.",
+            "On the about page, the 'Where to find us' section repeats the contact information already shown in the dark band directly above it and in the footer."
+          ],
+          "usage": {
+            "input": 33191,
+            "output": 1006,
+            "costUsd": 0.152884
+          }
+        },
+        {
+          "judge": "openai/gpt-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 4,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 3,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Primary headings and calls to action are clear on most screens, though some secondary sections compete less effectively because of repeated large headings and broad empty areas.",
+            "typography": "The serif display and sans body pairing is readable and distinctive, but some large headings and addresses break awkwardly on narrow screens.",
+            "color": "The palette is coherent and accessible-looking, with blue used consistently for actions and emphasis without becoming chaotic.",
+            "layout": "The pages are functional and varied enough, but some sections feel template-like and a few desktop areas are under-composed.",
+            "spacing": "Spacing and alignment are mostly consistent with a clear rhythm, though there are occasional oversized gaps and uneven-feeling empty columns.",
+            "imagery": "The visuals are clean and integrated, but they feel generic and the duplicated AI captions noticeably reduce craft.",
+            "mobile": "The phone layout is deliberately stacked, readable and touch-friendly, with only minor awkward line breaks and cropped-looking screenshot moments.",
+            "consistency": "Components, colors, typography, cards, buttons and footers remain coherent across pages and breakpoints.",
+            "polish": "Most details are clean, but the duplicated image captions, generic imagery and some sparse desktop compositions keep it from feeling fully finished.",
+            "fit": "The site suits a physiotherapy clinic well and prioritizes services, clinicians, address and hours while handling unknown contact and booking details gracefully."
+          },
+          "strengths": [
+            "The site has a clear, calm clinical tone with a restrained blue, black and white palette.",
+            "Core visitor tasks are well supported: finding the clinic, seeing opening hours, understanding services and checking the clinicians.",
+            "Navigation, active-page states, footer links and repeated address information are consistent across pages.",
+            "Mobile layouts are readable, with large tap targets and sensible single-column stacking.",
+            "The brief is respected by not inventing phone numbers, booking systems, prices or forms, while still giving visitors directions and hours."
+          ],
+          "issues": [
+            "Several illustrative images feel generic or wellness-oriented rather than specifically physiotherapy or sports rehabilitation.",
+            "The services cards show awkward duplicated AI-image captions, including a small overlay caption and a second caption line below the image.",
+            "Some desktop sections leave large unused areas, especially the FAQ area on the services page and parts of the contact page composition.",
+            "Large serif headings create occasional awkward line breaks on mobile, such as the about-page hero and long address blocks.",
+            "The visual treatment is polished but quite template-like in places, with repeated cards, divider marks and section structures doing most of the design work."
+          ],
+          "usage": {
+            "input": 29838,
+            "output": 1158,
+            "costUsd": 0.18393
+          }
+        }
+      ],
+      "errors": []
+    },
+    "radialpulse-rt165-r1": {
+      "anonId": "712c0cb6",
+      "siteHash": "69a114ea82d2ff55",
+      "shots": [
+        "712c0cb6-index-1440-0.jpg",
+        "712c0cb6-index-1440-1.jpg",
+        "712c0cb6-index-1440-2.jpg",
+        "712c0cb6-index-1440-3.jpg",
+        "712c0cb6-about-1440-0.jpg",
+        "712c0cb6-about-1440-1.jpg",
+        "712c0cb6-about-1440-2.jpg",
+        "712c0cb6-contact-1440-0.jpg",
+        "712c0cb6-contact-1440-1.jpg",
+        "712c0cb6-services-1440-0.jpg",
+        "712c0cb6-services-1440-1.jpg",
+        "712c0cb6-services-1440-2.jpg",
+        "712c0cb6-services-1440-3.jpg",
+        "712c0cb6-index-390-0.jpg",
+        "712c0cb6-index-390-1.jpg",
+        "712c0cb6-index-390-2.jpg",
+        "712c0cb6-index-390-3.jpg",
+        "712c0cb6-about-390-0.jpg",
+        "712c0cb6-about-390-1.jpg",
+        "712c0cb6-about-390-2.jpg",
+        "712c0cb6-about-390-3.jpg",
+        "712c0cb6-contact-390-0.jpg",
+        "712c0cb6-contact-390-1.jpg",
+        "712c0cb6-contact-390-2.jpg",
+        "712c0cb6-services-390-0.jpg",
+        "712c0cb6-services-390-1.jpg",
+        "712c0cb6-services-390-2.jpg",
+        "712c0cb6-services-390-3.jpg"
+      ],
+      "verdicts": [
+        {
+          "judge": "anthropic/claude-opus-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 4,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 3,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Clear headlines and a single primary CTA, though the oversized desktop hero delays the key hours/address info.",
+            "typography": "A distinctive serif/sans pairing with a consistent scale; the hero size is slightly excessive.",
+            "color": "A coherent warm palette with good contrast and a restrained terracotta accent.",
+            "layout": "Varied sections, though a few areas have empty columns or unbalanced splits.",
+            "spacing": "Mostly consistent rhythm, with minor misalignment in the two-column dark bands.",
+            "imagery": "Relevant, warm, locally appropriate images, but the repetitive AI captions and the lack of doctor imagery weaken them.",
+            "mobile": "Deliberately stacked and comfortable, apart from the overflowing chip row.",
+            "consistency": "Shared components, colours and footer across every page and breakpoint.",
+            "polish": "Generally refined, with rough details like the duplicate captions, the tick scale and non-obvious card links.",
+            "fit": "The tone suits a physio clinic and the find-the-clinic action is obvious and honest about missing contact details."
+          },
+          "strengths": [
+            "A warm cream, terracotta and dark-brown palette with restrained accent use suits a calm clinic.",
+            "An elegant serif display face is paired with a clean sans for body text, with consistent eyebrow labels and icons.",
+            "Address and hours are repeated gracefully across pages, and 'Find the clinic' is a clear primary CTA, satisfying the brief without inventing contact details.",
+            "The 'Start with your problem' mapping list and the services 'Questions to ask' content are patient-centred and well structured.",
+            "The phone layouts stack cleanly, with full-width buttons, readable sizes and a consistent footer.",
+            "The visual system is coherent across all pages."
+          ],
+          "issues": [
+            "Repeated 'AI-generated illustrative image' captions under every image, plus a redundant plural caption below the service grid, add visual noise and feel unfinished.",
+            "The desktop home hero headline is set very large and wraps to four lines, so the hours/location band is pushed below the fold and starts abruptly at the bottom edge.",
+            "The home hours/address band has unbalanced columns: the 'Where to find us' column starts lower than 'When we are open', and the address heading wraps awkwardly.",
+            "The tick-mark scale under the hours bar is decorative and ambiguous; it reads as a rendering artefact.",
+            "Doctors are shown only as initial monograms or text cards with duplicated credentials (the text line and the chips repeat the same info on the About page), which feels thin.",
+            "The About page 'Find us in Indiranagar' section leaves a large empty left column on desktop.",
+            "The Contact page 'Look before you visit' cards have no visible link affordance and uneven internal height.",
+            "The services pill row overflows horizontally on phone with a cut-off chip and no visible scroll cue."
+          ],
+          "usage": {
+            "input": 31454,
+            "output": 1017,
+            "costUsd": 0.146156
+          }
+        },
+        {
+          "judge": "openai/gpt-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 4,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 5,
+            "polish": 4,
+            "fit": 5
+          },
+          "notes": {
+            "hierarchy": "Each page has a clear headline and next action, though some secondary service and list sections become more uniform.",
+            "typography": "The type system feels deliberate and distinctive, with only minor wrapping awkwardness on small screens.",
+            "color": "The restrained warm palette supports the health-clinic tone and maintains good readability.",
+            "layout": "The layouts are balanced and varied enough overall, but some sections feel repetitive or overly airy.",
+            "spacing": "Alignment and spacing are mostly consistent, with a few sparse desktop areas and mobile wraps reducing precision.",
+            "imagery": "Images fit the subject and are integrated neatly, but they read as generic AI illustrations rather than premium clinic visuals.",
+            "mobile": "The phone design is comfortable and composed overall, but the clipped service chips on the services page are a usability rough edge.",
+            "consistency": "Pages share a coherent visual system across navigation, cards, buttons, colours, type and footer.",
+            "polish": "Buttons, borders, icons and footer are cleanly finished, with a few small interaction and visual-noise issues.",
+            "fit": "The site suits the brief well by helping visitors understand services, clinicians, hours and location without inventing unavailable contact or booking details."
+          },
+          "strengths": [
+            "The site has a strong, calm clinic identity with a polished editorial feel and a clear primary action to find the clinic.",
+            "The hierarchy is generally excellent: large page titles, section labels, CTAs, hours and address information are easy to scan.",
+            "Typography is distinctive and readable, with an effective serif/sans pairing and confident scale changes between headings and body copy.",
+            "The warm cream, dark brown and terracotta palette is coherent, professional and appropriate for a physiotherapy clinic.",
+            "The brief is handled responsibly: real clinic details, opening hours, clinicians and services are present, and unknown phone/email/booking details are not invented.",
+            "Mobile layouts are mostly thoughtfully stacked with large tap targets, readable text and consistent footer/navigation treatment."
+          ],
+          "issues": [
+            "On the services page at phone width, the service filter/chip row is visibly cut off on the right, making the horizontal interaction unclear.",
+            "The imagery is relevant but clearly generic AI illustration; repeated “AI-generated illustrative image” captions add visual noise and the doctors have no portraits or distinctive visual treatment.",
+            "Several sections rely on similar card/list patterns, and a few desktop transitions feel overly spacious or sparse rather than tightly composed.",
+            "Some long labels on mobile, especially service names in the about-page matching list, wrap into slightly awkward multi-line rows."
+          ],
+          "usage": {
+            "input": 28259,
+            "output": 1680,
+            "costUsd": 0.191695
+          }
+        }
+      ],
+      "errors": []
+    }
+  },
+  "agreement": {
+    "allJudges": 0.4375,
+    "withoutAnthropic": null
+  },
+  "note": "Each site is scored on its own (absolute), from screenshots, with tool names hidden. Radial Pulse generates with an Anthropic model, so scores are also reported without the Anthropic judge."
+}

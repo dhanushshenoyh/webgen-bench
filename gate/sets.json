@@ -10,5 +10,17 @@
       "vasavi-eye-care"
     ],
     "runs": 2
+  },
+  "gate-v1-r1": {
+    "note": "gate-v1 briefs, one run each: a cheaper (~$7) check between full gate runs. Compare with the baseline pass rate, not counts.",
+    "briefs": [
+      "little-steps",
+      "stride-physio",
+      "sunrise-dental",
+      "harbour-dental",
+      "saffron-table",
+      "vasavi-eye-care"
+    ],
+    "runs": 1
   }
 }

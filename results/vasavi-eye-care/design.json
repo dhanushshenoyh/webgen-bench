@@ -1,0 +1,345 @@
+{
+  "schema": 1,
+  "brief": "vasavi-eye-care",
+  "rubric": "design-v1",
+  "judges": [
+    "anthropic/claude-opus-5.5",
+    "openai/gpt-5.5"
+  ],
+  "evaluatedAt": "2026-12-08T09:27:08.700Z",
+  "sites": {
+    "radialpulse-rt137-r1": {
+      "anonId": "ff2297dd",
+      "siteHash": "34f357f72d9c1b21",
+      "shots": [
+        "ff2297dd-index-1440-0.jpg",
+        "ff2297dd-index-1440-1.jpg",
+        "ff2297dd-index-1440-2.jpg",
+        "ff2297dd-index-1440-3.jpg",
+        "ff2297dd-about-1440-0.jpg",
+        "ff2297dd-about-1440-1.jpg",
+        "ff2297dd-about-1440-2.jpg",
+        "ff2297dd-contact-1440-0.jpg",
+        "ff2297dd-contact-1440-1.jpg",
+        "ff2297dd-services-1440-0.jpg",
+        "ff2297dd-services-1440-1.jpg",
+        "ff2297dd-services-1440-2.jpg",
+        "ff2297dd-services-1440-3.jpg",
+        "ff2297dd-te-about-1440-0.jpg",
+        "ff2297dd-te-about-1440-1.jpg",
+        "ff2297dd-te-about-1440-2.jpg",
+        "ff2297dd-te-contact-1440-0.jpg",
+        "ff2297dd-te-contact-1440-1.jpg",
+        "ff2297dd-te-contact-1440-2.jpg",
+        "ff2297dd-te-index-1440-0.jpg",
+        "ff2297dd-te-index-1440-1.jpg",
+        "ff2297dd-te-index-1440-2.jpg",
+        "ff2297dd-te-index-1440-3.jpg",
+        "ff2297dd-te-services-1440-0.jpg",
+        "ff2297dd-te-services-1440-1.jpg",
+        "ff2297dd-te-services-1440-2.jpg",
+        "ff2297dd-te-services-1440-3.jpg",
+        "ff2297dd-index-390-0.jpg",
+        "ff2297dd-index-390-1.jpg",
+        "ff2297dd-index-390-2.jpg",
+        "ff2297dd-index-390-3.jpg",
+        "ff2297dd-about-390-0.jpg",
+        "ff2297dd-about-390-1.jpg",
+        "ff2297dd-about-390-2.jpg",
+        "ff2297dd-about-390-3.jpg",
+        "ff2297dd-contact-390-0.jpg",
+        "ff2297dd-contact-390-1.jpg",
+        "ff2297dd-contact-390-2.jpg",
+        "ff2297dd-contact-390-3.jpg",
+        "ff2297dd-services-390-0.jpg",
+        "ff2297dd-services-390-1.jpg",
+        "ff2297dd-services-390-2.jpg",
+        "ff2297dd-services-390-3.jpg",
+        "ff2297dd-te-about-390-0.jpg",
+        "ff2297dd-te-about-390-1.jpg",
+        "ff2297dd-te-about-390-2.jpg",
+        "ff2297dd-te-about-390-3.jpg",
+        "ff2297dd-te-contact-390-0.jpg",
+        "ff2297dd-te-contact-390-1.jpg",
+        "ff2297dd-te-contact-390-2.jpg",
+        "ff2297dd-te-contact-390-3.jpg",
+        "ff2297dd-te-index-390-0.jpg",
+        "ff2297dd-te-index-390-1.jpg",
+        "ff2297dd-te-index-390-2.jpg",
+        "ff2297dd-te-index-390-3.jpg",
+        "ff2297dd-te-services-390-0.jpg",
+        "ff2297dd-te-services-390-1.jpg",
+        "ff2297dd-te-services-390-2.jpg",
+        "ff2297dd-te-services-390-3.jpg"
+      ],
+      "verdicts": [
+        {
+          "judge": "anthropic/claude-opus-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 3,
+            "color": 4,
+            "layout": 3,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 3,
+            "consistency": 3,
+            "polish": 3,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Clear large headlines and primary CTAs give each screen a focus, though some sections, such as the repeated doctors on the about page, dilute it.",
+            "typography": "The desktop serif-plus-grotesk pairing is elegant, but phone font fallbacks and clunky Telugu and Latin mixing undermine it.",
+            "color": "A restrained blue accent with black, white and grey, plus a red emergency box, is coherent and readable.",
+            "layout": "Compositions are clean and somewhat varied, but there is empty space in the contact hero and an uneven services grid.",
+            "spacing": "Generally consistent rhythm and alignment on the 140px grid, with loose Telugu heading line-height creating odd gaps.",
+            "imagery": "The AI photos are soft and pleasant but generic, culturally vague and partly reused.",
+            "mobile": "Phone layouts are stacked deliberately with good tap targets, but the wrapping logo and fallback fonts feel unrefined.",
+            "consistency": "Components carry across pages and languages, but the font rendering differs noticeably between phone pages.",
+            "polish": "Footer, hours table and buttons are tidy, but the font fallbacks, tiny Telugu labels and translation inconsistencies are rough.",
+            "fit": "The tone suits an eye clinic, and finding the clinic and its hours is obvious in both languages."
+          },
+          "strengths": [
+            "Calm editorial aesthetic with a refined serif display face, a restrained blue accent and dark sections suits a medical clinic.",
+            "Address, hours and doctors appear high on the home page in a clear three-column strip, and the contact page has a clean day-by-day hours table and a directions button.",
+            "The brief is followed honestly: there is no invented phone number or booking form, there is a graceful note about the missing phone, an emergency notice, and an EN/TE switch with active nav state on every page.",
+            "Services are presented with useful 'questions you might ask' content and numbered sections.",
+            "Phone layouts stack sensibly, with full-width buttons and readable body text."
+          ],
+          "issues": [
+            "On phone, the English index, about and contact pages render headings and the logo in a fallback Times-like serif, while the phone services page shows the intended Garamond-style face, so the type system breaks across pages at the same breakpoint.",
+            "The phone header logo wraps to 'Vasavi Eye / Care' on two loosely spaced lines, making the header tall and awkward.",
+            "On Telugu pages, mixed Latin and Telugu headings ('Vasavi Eye / Careలో కంటి సేవలు', 'Vasavi Eye Care / ను కనుగొనండి') break awkwardly, with very loose line-height that leaves large gaps in the desktop heroes.",
+            "Telugu eyebrow labels and small captions are tiny and heavy, so they are hard to read in Telugu script.",
+            "Imagery is AI-generated generic lifestyle scenes that do not obviously suggest a Vijayawada eye clinic. The same image of a woman writing is reused on the home page and the about hero.",
+            "Only three of the six service cards on the home page have images, so the grid feels uneven.",
+            "The desktop contact hero leaves a large empty area at the right, and the about page repeats the doctor cards with little added content.",
+            "The Telugu service name for cataract is rendered inconsistently: the home card uses 'కంటి ముదురు' while its link reads 'కంటి పచారు' and the hero text says 'కంటిపాప'."
+          ],
+          "usage": {
+            "input": 63392,
+            "output": 1703,
+            "costUsd": 0.287628
+          }
+        },
+        {
+          "judge": "openai/gpt-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 4,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 4,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Primary messages and calls to action are clear on most screens, though some long informational sections become repetitive and sparse.",
+            "typography": "The English type system is elegant and readable, but Telugu/Latin mixing and some large Telugu line breaks reduce refinement.",
+            "color": "The restrained black, white and blue palette is coherent, accessible-looking and supports calls to action well.",
+            "layout": "Layouts are balanced and responsive overall, but several sections rely on repeated grids or large empty areas.",
+            "spacing": "Spacing and alignment are mostly consistent with a strong rhythm, with only occasional over-generous gaps on long pages.",
+            "imagery": "Images are high quality enough visually but feel generic, repeated and not specifically connected to an eye clinic.",
+            "mobile": "Phone pages are readable, stacked well and controls are comfortable, though the header brand wrap is slightly awkward.",
+            "consistency": "Pages share a coherent component system, palette, footer, buttons and spacing across English, Telugu, desktop and mobile.",
+            "polish": "The site feels clean and finished overall, but the placeholder phone note, generic AI labels and some sparse sections prevent top-tier polish.",
+            "fit": "The calm professional tone suits a clinic and helps visitors find services and hours, but generic imagery and minor brief/content issues weaken the fit slightly."
+          },
+          "strengths": [
+            "The site has a clear, calm visual identity with strong blue accents, black rules, generous whitespace and a refined editorial feel.",
+            "Key visitor needs are easy to find: services, doctors, address, opening hours and directions are all prominent.",
+            "Typography is generally elegant and readable, with a strong contrast between large serif headings and clean body text.",
+            "The mobile layouts are deliberately stacked, readable and have large, usable call-to-action buttons.",
+            "English and Telugu versions are available from the header on the visible pages, with consistent navigation and footer structure."
+          ],
+          "issues": [
+            "The imagery is generic AI lifestyle photography rather than clearly eye-clinic, doctor or patient-care imagery, and the same images repeat across pages.",
+            "Several Telugu pages visibly mix prominent Latin text into Telugu headings, such as “Vasavi Eye Careలో” and “Vijayawada,” which weakens the sense of a full Telugu-script version.",
+            "The contact page includes the placeholder-style line “A contact phone number will be added here soon,” which feels unfinished and draws attention to an unknown detail.",
+            "Some long desktop sections, especially services and about, have very large areas of white space and repeated section patterns, making parts feel sparse and template-like.",
+            "On mobile the brand wraps to two lines in the header, which is usable but consumes valuable space and looks a little less refined."
+          ],
+          "usage": {
+            "input": 57614,
+            "output": 1192,
+            "costUsd": 0.32383
+          }
+        }
+      ],
+      "errors": []
+    },
+    "radialpulse-rt165-r1": {
+      "anonId": "8c30091f",
+      "siteHash": "5860920d5656ad40",
+      "shots": [
+        "8c30091f-index-1440-0.jpg",
+        "8c30091f-index-1440-1.jpg",
+        "8c30091f-index-1440-2.jpg",
+        "8c30091f-index-1440-3.jpg",
+        "8c30091f-about-1440-0.jpg",
+        "8c30091f-about-1440-1.jpg",
+        "8c30091f-about-1440-2.jpg",
+        "8c30091f-contact-1440-0.jpg",
+        "8c30091f-contact-1440-1.jpg",
+        "8c30091f-contact-1440-2.jpg",
+        "8c30091f-services-1440-0.jpg",
+        "8c30091f-services-1440-1.jpg",
+        "8c30091f-services-1440-2.jpg",
+        "8c30091f-services-1440-3.jpg",
+        "8c30091f-te-about-1440-0.jpg",
+        "8c30091f-te-about-1440-1.jpg",
+        "8c30091f-te-about-1440-2.jpg",
+        "8c30091f-te-contact-1440-0.jpg",
+        "8c30091f-te-contact-1440-1.jpg",
+        "8c30091f-te-contact-1440-2.jpg",
+        "8c30091f-te-index-1440-0.jpg",
+        "8c30091f-te-index-1440-1.jpg",
+        "8c30091f-te-index-1440-2.jpg",
+        "8c30091f-te-index-1440-3.jpg",
+        "8c30091f-te-services-1440-0.jpg",
+        "8c30091f-te-services-1440-1.jpg",
+        "8c30091f-te-services-1440-2.jpg",
+        "8c30091f-te-services-1440-3.jpg",
+        "8c30091f-index-390-0.jpg",
+        "8c30091f-index-390-1.jpg",
+        "8c30091f-index-390-2.jpg",
+        "8c30091f-index-390-3.jpg",
+        "8c30091f-about-390-0.jpg",
+        "8c30091f-about-390-1.jpg",
+        "8c30091f-about-390-2.jpg",
+        "8c30091f-about-390-3.jpg",
+        "8c30091f-contact-390-0.jpg",
+        "8c30091f-contact-390-1.jpg",
+        "8c30091f-contact-390-2.jpg",
+        "8c30091f-contact-390-3.jpg",
+        "8c30091f-services-390-0.jpg",
+        "8c30091f-services-390-1.jpg",
+        "8c30091f-services-390-2.jpg",
+        "8c30091f-services-390-3.jpg",
+        "8c30091f-te-about-390-0.jpg",
+        "8c30091f-te-about-390-1.jpg",
+        "8c30091f-te-about-390-2.jpg",
+        "8c30091f-te-about-390-3.jpg",
+        "8c30091f-te-contact-390-0.jpg",
+        "8c30091f-te-contact-390-1.jpg",
+        "8c30091f-te-contact-390-2.jpg",
+        "8c30091f-te-contact-390-3.jpg",
+        "8c30091f-te-index-390-0.jpg",
+        "8c30091f-te-index-390-1.jpg",
+        "8c30091f-te-index-390-2.jpg",
+        "8c30091f-te-index-390-3.jpg",
+        "8c30091f-te-services-390-0.jpg",
+        "8c30091f-te-services-390-1.jpg",
+        "8c30091f-te-services-390-2.jpg",
+        "8c30091f-te-services-390-3.jpg"
+      ],
+      "verdicts": [
+        {
+          "judge": "anthropic/claude-opus-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 3,
+            "color": 4,
+            "layout": 4,
+            "spacing": 4,
+            "imagery": 4,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 4,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "Each page has a clear hero heading and an obvious primary action, though the very large Telugu headings dominate and push content down.",
+            "typography": "The English serif/sans pairing is distinctive, but the Telugu pages fall back to a generic sans with loose leading and small, thin body text.",
+            "color": "A restrained, coherent teal and mustard palette with good contrast and purposeful dark bands.",
+            "layout": "Sections vary well between split heroes, dark strips, grids and cards, but some areas are left awkwardly empty.",
+            "spacing": "Generally a consistent rhythm and alignment, with oversized gaps in Telugu headings and in some cards.",
+            "imagery": "Relevant, warm AI images that fit the subject and are cropped well inside framed panels, with only a few images in total.",
+            "mobile": "Phone layouts are composed for the small screen with usable controls, apart from the cramped two-line logo in the header.",
+            "consistency": "The component system is shared across all pages, but the Telugu typography noticeably diverges from the English.",
+            "polish": "Buttons, the hours table, the FAQ and the footer are finished, though the Telugu typesetting and empty panels feel less refined.",
+            "fit": "The tone suits a clinic well, and finding the address and hours is obvious, as the brief required."
+          },
+          "strengths": [
+            "Calm, trustworthy palette of deep teal-green, pale mint and a restrained mustard accent that suits an eye clinic.",
+            "Elegant serif display paired with a clean sans on the English pages, giving a clear hierarchy.",
+            "Hours and address are surfaced prominently: hero badge, dark info strip, contact page hours table and footer, which handles the unknown phone, email and booking gracefully.",
+            "Honest note that phone, email and booking are not yet available, plus an emergency guidance notice.",
+            "Consistent components across pages: eyebrow labels, numbered service grid, doctor cards, FAQ accordion and footer.",
+            "Warm, relevant illustrative imagery with honest AI-generated captions.",
+            "The phone layout stacks cleanly, with full-width buttons and a well-adapted numbered service list."
+          ],
+          "issues": [
+            "The Telugu pages swap the refined serif display face for a generic sans (Noto-style), and Latin names ('Vasavi Eye Care', doctor names) render in that sans inside Telugu headings, so the type system breaks between languages.",
+            "Telugu display headings have very loose line-height, leaving large gaps between lines (e.g. the te-index 'Find us' heading runs to four tall lines, and 'About Vasavi Eye Care' splits awkwardly across two lines).",
+            "Telugu body text and small labels render visually small and thin (eyebrows, list items, footer labels), which hurts readability.",
+            "On phone, the logo wordmark wraps to two lines ('Vasavi Eye / Care') beside the Menu button, making the header feel cramped.",
+            "Large empty areas on desktop: the right half of the home 'Find us' section and the empty lower part of the dark 'Visit us' card on Contact.",
+            "The About 'What are you looking for?' heading column sits beside a long list with a large void below it.",
+            "Some machine-like Telugu phrasing (e.g. 'మీరు ఏమి ఏమి వెతుకుతున్నారు?') hints at rushed translation."
+          ],
+          "usage": {
+            "input": 65337,
+            "output": 1163,
+            "costUsd": 0.284608
+          }
+        },
+        {
+          "judge": "openai/gpt-5.5",
+          "scores": {
+            "hierarchy": 4,
+            "typography": 4,
+            "color": 4,
+            "layout": 4,
+            "spacing": 4,
+            "imagery": 3,
+            "mobile": 4,
+            "consistency": 4,
+            "polish": 4,
+            "fit": 4
+          },
+          "notes": {
+            "hierarchy": "The main message and next actions are clear on most screens, though some large bilingual headings and repeated service blocks reduce focus slightly.",
+            "typography": "The English type system is elegant and readable, but Telugu pages show less controlled line breaking and mixed-script awkwardness.",
+            "color": "The palette is cohesive, calm and suitable for healthcare, with a restrained gold accent and generally good contrast.",
+            "layout": "Layouts are varied and professional overall, but a few areas feel over-spacious or templated.",
+            "spacing": "Spacing and alignment are mostly consistent, with occasional oversized gaps and tall cards that leave content floating.",
+            "imagery": "Images fit the calm clinic mood but feel generic and AI-generated rather than specific or highly credible.",
+            "mobile": "The phone layout is deliberately stacked and readable, but the top navigation is a little cramped because the brand wraps.",
+            "consistency": "Pages share a clear system of colours, components, cards and footer design across languages and breakpoints.",
+            "polish": "Buttons, cards, dividers and footer details are clean, with only minor roughness in text wrapping and repetitive components.",
+            "fit": "The design suits an eye clinic and supports directions, hours and service discovery well, though the Telugu version is not visually fully Telugu-script throughout."
+          },
+          "strengths": [
+            "The overall visual system is calm, polished and appropriate for a healthcare clinic.",
+            "Key visitor needs are well served: services, doctors, address, directions and opening hours are prominent.",
+            "The site avoids inventing phone numbers, prices, reviews or booking forms and gives a graceful explanation where contact details are unavailable.",
+            "Colour use is coherent, with dark teal, pale mint and gold accents creating a professional and reassuring tone.",
+            "Desktop and mobile layouts are generally readable, well aligned and consistent across English and Telugu pages."
+          ],
+          "issues": [
+            "Telugu pages visibly mix Telugu with English/Latin text for the clinic name, doctors' names and address, and some bilingual headings break awkwardly across lines.",
+            "The mobile header feels cramped: the brand wraps onto two lines and competes with the Menu button and language switch.",
+            "Several desktop sections have more empty vertical space than needed, especially the contact card area and some page introductions.",
+            "Imagery is relevant but generic and AI-labelled, with lifestyle/glasses scenes rather than clinic-specific or ophthalmology-specific visuals.",
+            "Some content blocks feel template-like and repetitive, such as the repeated service cards, read-more rows and footer structure."
+          ],
+          "usage": {
+            "input": 59409,
+            "output": 1667,
+            "costUsd": 0.347055
+          }
+        }
+      ],
+      "errors": []
+    }
+  },
+  "agreement": {
+    "allJudges": 0.021505376344086113,
+    "withoutAnthropic": null
+  },
+  "note": "Each site is scored on its own (absolute), from screenshots, with tool names hidden. Radial Pulse generates with an Anthropic model, so scores are also reported without the Anthropic judge."
+}

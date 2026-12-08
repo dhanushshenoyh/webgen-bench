@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "brief": "little-steps",
+  "briefVersion": 1,
+  "tool": "radialpulse-rt165-r1",
+  "generated": "2026-12-08",
+  "notes": "dev radialpulse-rt165 (PR #102: layout scan + repair)",
+  "evaluatedAt": "2026-12-08T08:35:13.565Z",
+  "siteHash": "39f4210c994107de",
+  "pages": [
+    "index.html",
+    "about.html",
+    "contact.html",
+    "services.html"
+  ],
+  "lighthouse": [
+    {
+      "page": "index.html",
+      "formFactor": "mobile",
+      "runs": 1,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 96,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1955.652,
+        "fcpMs": 1516.496,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1533.281
+      },
+      "failedAudits": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "category": "best-practices"
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "formFactor": "desktop",
+      "runs": 1,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 96,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 522.516,
+        "fcpMs": 522.516,
+        "cls": 0.001,
+        "tbtMs": 0,
+        "speedIndexMs": 621.433
+      },
+      "failedAudits": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "category": "best-practices"
+        }
+      ]
+    },
+    {
+      "page": "about.html",
+      "formFactor": "mobile",
+      "runs": 1,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 95,
+        "accessibility": 100,
+        "best-practices": 96,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 2893.046,
+        "fcpMs": 1509.936,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1509.936
+      },
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "category": "performance"
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "category": "best-practices"
+        }
+      ]
+    },
+    {
+      "page": "about.html",
+      "formFactor": "desktop",
+      "runs": 1,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 96,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 865.02,
+        "fcpMs": 512.12,
+        "cls": 0.001,
+        "tbtMs": 0,
+        "speedIndexMs": 579.562
+      },
+      "failedAudits": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "category": "best-practices"
+        }
+      ]
+    },
+    {
+      "page": "contact.html",
+      "formFactor": "mobile",
+      "runs": 1,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 96,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1503.778,
+        "fcpMs": 1503.778,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1503.778
+      },
+      "failedAudits": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "category": "best-practices"
+        }
+      ]
+    },
+    {
+      "page": "contact.html",
+      "formFactor": "desktop",
+      "runs": 1,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 96,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 797.044,
+        "fcpMs": 516.295,
+        "cls": 0.041,
+        "tbtMs": 0,
+        "speedIndexMs": 581.14
+      },
+      "failedAudits": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "category": "best-practices"
+        }
+      ]
+    },
+    {
+      "page": "services.html",
+      "formFactor": "mobile",
+      "runs": 1,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 93,
+        "accessibility": 100,
+        "best-practices": 96,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 3126.419,
+        "fcpMs": 1508.469,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 1508.469
+      },
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "category": "performance"
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "category": "best-practices"
+        }
+      ]
+    },
+    {
+      "page": "services.html",
+      "formFactor": "desktop",
+      "runs": 1,
+      "lighthouseVersion": "13.6.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 96,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 562.364,
+        "fcpMs": 524.374,
+        "cls": 0,
+        "tbtMs": 0,
+        "speedIndexMs": 601.698
+      },
+      "failedAudits": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "category": "best-practices"
+        }
+      ]
+    }
+  ],
+  "axe": {
+    "axeVersion": "4.14.0",
+    "widths": [
+      1440,
+      390
+    ],
+    "pages": [
+      "index.html",
+      "about.html",
+      "contact.html",
+      "services.html"
+    ],
+    "violations": [],
+    "passes": 188,
+    "incomplete": 8
+  },
+  "validator": {
+    "validator": "W3C Nu HTML Checker 26.11.9 (524d973)",
+    "errors": 0,
+    "warnings": 0,
+    "messages": []
+  },
+  "content": {
+    "pages": [
+      "index.html",
+      "about.html",
+      "contact.html",
+      "services.html"
+    ],
+    "missingPages": [],
+    "missingFacts": [],
+    "forbiddenFound": []
+  },
+  "checkedOn": "rendered DOM (text and HTML) after JavaScript runs",
+  "lighthouseUrl": "root",
+  "environment": {
+    "node": "v22.23.1",
+    "platform": "linux"
+  }
+}

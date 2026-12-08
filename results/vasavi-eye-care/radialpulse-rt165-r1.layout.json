@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "brief": "vasavi-eye-care",
+  "tool": "radialpulse-rt165-r1",
+  "siteHash": "5860920d5656ad40",
+  "evaluatedAt": "2026-12-08T08:50:47.817Z",
+  "widths": [
+    390,
+    1440
+  ],
+  "defects": []
+}
